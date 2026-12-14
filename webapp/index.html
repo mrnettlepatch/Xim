@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de espalda diario</title>
+<meta name="claude:search" content="Diario de entrenamiento de 52 semanas para la espalda: cada día muestra la sesión de gimnasio y la rutina de noche que tocan. Se marcan las series y ejercicios hechos y se apuntan kilos y repeticiones, con historial y porcentaje de cumplimiento por semana. Banda azul cobalto con la tira de la semana, listas de comprobación y barras de progreso; parecido a una app de registro de gimnasio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#11141b,#eef0f4);--mute:light-dark(#5b6170,#9aa1b0);
+--band:light-dark(#1f4fd1,#173a9c);--bandink:#fff;--panel:light-dark(#f1efea,#181c24);--line:light-dark(#dcd8d0,#2a303c);
+--acc:#ff5a36;--ok:light-dark(#1f4fd1,#7fa2ff);--okbg:light-dark(#e6ecfb,#1a2547)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding-inline:max(16px,4vw)}
+header{background:var(--band);color:var(--bandink);padding-block:14px 18px}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+nav.tabs a{color:var(--bandink);text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:600;min-height:40px;display:inline-flex;align-items:center;opacity:.8}
+nav.tabs a[aria-current]{background:rgba(255,255,255,.18);opacity:1}
+.dayhead{display:flex;align-items:center;gap:10px}
+.dayhead h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0;font-weight:800;flex:1}
+.nav{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:none;color:#fff;font-size:20px}
+.sub{margin:6px 0 0;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{background:rgba(255,255,255,.16);padding:4px 10px;border-radius:6px;font-size:14px;font-weight:600}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:16px}
+.strip button{background:rgba(255,255,255,.1);border:0;border-radius:10px;padding:8px 2px;color:#fff;display:grid;justify-items:center;gap:2px;min-height:64px}
+.strip button[aria-current]{background:#fff;color:var(--band)}
+.strip b{font-size:13px;font-weight:600}.strip span{font-size:17px;font-weight:800}
+.strip i{display:block;width:70%;height:4px;border-radius:2px;background:rgba(255,255,255,.25);overflow:hidden;font-style:normal}
+.strip button[aria-current] i{background:var(--okbg)}
+.strip i u{display:block;height:100%;background:var(--acc);text-decoration:none}
+.today-btn{background:#fff;color:var(--band);border:0;border-radius:999px;padding:0 14px;min-height:36px;font-weight:700;font-size:14px}
+main{padding-block:20px 120px}
+section.block{margin-bottom:26px}
+.bh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.bh h2{margin:0;font-size:24px;font-weight:800}
+.bh small{color:var(--mute);font-size:14px}
+.intro{color:var(--mute);font-size:15px;margin:8px 0}
+.item{border-bottom:1px solid var(--line);padding:12px 0}
+.row{display:flex;gap:12px;align-items:flex-start}
+.tick{flex:none;width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);display:grid;place-items:center;font-size:22px;font-weight:800;color:transparent}
+.tick[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.nm{flex:1}
+.nm strong{display:block;font-weight:600;line-height:1.3}
+.nm .rx{color:var(--mute);font-size:15px}
+.nm .rx b{color:var(--ink)}
+details{margin-top:6px}
+summary{color:var(--ok);font-size:14px;font-weight:600;cursor:pointer;min-height:28px;display:inline-flex;align-items:center}
+details p{margin:6px 0 0;font-size:15px;background:var(--panel);padding:10px 12px;border-radius:8px}
+.sets{display:grid;gap:6px;margin:10px 0 0 56px}
+.set{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr) 44px;gap:6px;align-items:center}
+.set em{font-style:normal;color:var(--mute);font-size:14px;text-align:center}
+.set label{position:relative}
+.set input{width:100%;height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:14px 8px 2px;font-size:16px}
+.set label span{position:absolute;left:9px;top:3px;font-size:11px;color:var(--mute);pointer-events:none}
+.set .tick{width:44px;height:44px}
+.last{margin:6px 0 0 56px;font-size:14px;color:var(--mute)}
+.addset{margin:6px 0 0 56px;background:none;border:1px dashed var(--line);border-radius:8px;padding:6px 12px;color:var(--mute);font-size:14px;min-height:36px}
+.rest{color:var(--mute);font-style:italic}
+.extra{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+@media(max-width:560px){.extra{grid-template-columns:1fr}.sets,.last,.addset{margin-left:0}}
+.extra label{display:grid;gap:4px;font-weight:600;font-size:15px}
+select,textarea,input[type=date]{border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:10px;font-size:16px;min-height:44px}
+textarea{min-height:88px;resize:vertical}
+.off{background:var(--panel);border-radius:12px;padding:18px;margin-top:8px}
+.off h2{margin:0 0 6px;font-size:22px}
+.btn{background:var(--band);color:#fff;border:0;border-radius:10px;padding:0 18px;min-height:44px;font-weight:700}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0 22px}
+.stat{background:var(--panel);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:34px;line-height:1.1;font-weight:800}
+.stat span{color:var(--mute);font-size:14px}
+.wk{display:grid;grid-template-columns:44px minmax(0,1fr) 48px;gap:10px;align-items:center;padding:5px 0;border:0;background:none;width:100%;text-align:left;border-bottom:1px solid var(--line);min-height:40px}
+.wk .bar{height:12px;background:var(--panel);border-radius:6px;overflow:hidden}
+.wk .bar u{display:block;height:100%;background:var(--ok);text-decoration:none}
+.wk.cur{font-weight:800}.wk.cur .bar u{background:var(--acc)}
+.wk small{color:var(--mute);font-size:13px;display:block}
+.wk em{font-style:normal;text-align:right;font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+svg.chart{width:100%;height:170px;display:block;margin:8px 0 14px}
+.timer{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 8px 8px 18px;display:flex;gap:12px;align-items:center;font-weight:700;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.timer[hidden]{display:none}
+.timer button{background:var(--acc);color:#fff;border:0;border-radius:999px;min-height:36px;padding:0 12px;font-weight:700}
+.status{font-size:13px;color:var(--mute);margin-top:30px}
+.field{display:grid;gap:6px;margin-bottom:16px;font-weight:600}
+.gymdays{display:flex;gap:10px;flex-wrap:wrap}
+.gymdays label{display:grid;gap:4px;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="tabs" aria-label="Secciones">
+      <a href="#hoy" id="t-hoy">Día</a>
+      <a href="#progreso" id="t-progreso">Progreso</a>
+      <a href="#ajustes" id="t-ajustes">Ajustes</a>
+    </nav>
+    <div id="hd"></div>
+  </div>
+</header>
+<main class="wrap" id="main"><p>Cargando el plan…</p></main>
+<div class="timer" id="timer" hidden><span id="tleft">Descanso 1:30</span><button id="tstop" type="button">Saltar</button></div>
+<script>
+{
+const D = {"months": {"1": {"title": "Adaptación", "head": "Adaptación (semanas 1-4) — solo máquinas y poleas · RIR 4 · 12-15 repeticiones", "intro": "Objetivo: aprender a ajustar las máquinas, moverte sin dolor y crear el hábito. Pesos claramente fáciles. Sigue la escalera de tiempo.", "days": {"A": [{"name": "Jalón al pecho, agarre neutro", "rx": "3×12", "tk": "Jalón al pecho (agarre neutro, prono o supino)"}, {"name": "Remo en máquina con apoyo de pecho", "rx": "3×12", "tk": "Remo en máquina con apoyo de pecho"}, {"name": "Face pull en polea con cuerda", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Pullover en polea alta, brazos rectos", "rx": "3×12", "tk": "Pullover en polea alta (brazos rectos)"}, {"name": "Rotación externa en polea", "rx": "3×12/lado", "tk": "Rotación externa en polea"}, {"name": "Pallof press", "rx": "3×8/lado", "tk": "Pallof press"}, {"name": "Dead bug", "rx": "3×6/lado", "tk": "Dead bug"}], "B": [{"name": "Prensa de piernas", "rx": "3×12", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Curl femoral sentado", "rx": "3×12", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Hip thrust en máquina (o puente en suelo)", "rx": "3×12", "tk": "Hip thrust en máquina / con barra"}, {"name": "Abductores en máquina", "rx": "3×15", "tk": "Abductores en máquina"}, {"name": "Extensión de cuádriceps", "rx": "3×12", "tk": "Extensión de cuádriceps"}, {"name": "Gemelos en prensa", "rx": "3×15", "tk": "Gemelos en prensa / de pie"}, {"name": "Plancha lateral con rodillas", "rx": "3×15 s/lado", "tk": "Plancha lateral"}], "C": [{"name": "Press de pecho en máquina", "rx": "3×12", "tk": "Press de pecho en máquina"}, {"name": "Remo en polea baja, agarre neutro", "rx": "3×12", "tk": "Remo en polea baja (agarre neutro; agarre ancho con codos abiertos)"}, {"name": "Prensa de piernas", "rx": "3×12", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Face pull en polea", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Push-up plus en pared", "rx": "3×10", "tk": "Push-up plus en pared / de rodillas"}, {"name": "Curl femoral tumbado", "rx": "3×12", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Bird dog", "rx": "3×6/lado", "tk": "Bird dog"}]}}, "2": {"title": "Adaptación II", "head": "Adaptación II (semanas 5-8) — máquinas + primeros gestos libres · RIR 3-4 · 10-12 repeticiones", "intro": "Objetivo: llegar a los 60 minutos y aprender la bisagra de cadera sin peso.", "days": {"A": [{"name": "Jalón al pecho, agarre neutro", "rx": "3×10-12", "tk": "Jalón al pecho (agarre neutro, prono o supino)"}, {"name": "Remo en máquina con apoyo de pecho", "rx": "3×10-12", "tk": "Remo en máquina con apoyo de pecho"}, {"name": "Remo en polea baja a una mano", "rx": "3×12/lado", "tk": "Remo en polea baja a una mano"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Pullover en polea alta", "rx": "3×12", "tk": "Pullover en polea alta (brazos rectos)"}, {"name": "Rotación externa en polea", "rx": "3×12/lado", "tk": "Rotación externa en polea"}, {"name": "Dead bug", "rx": "3×8/lado", "tk": "Dead bug"}], "B": [{"name": "Prensa de piernas", "rx": "3×10-12", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Curl femoral sentado", "rx": "3×10-12", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Hip thrust en máquina, pausa 2 s", "rx": "3×10-12", "tk": "Hip thrust en máquina / con barra"}, {"name": "Abductores en máquina", "rx": "3×15", "tk": "Abductores en máquina"}, {"name": "Bisagra de cadera con pica (técnica)", "rx": "3×10", "tk": "Bisagra de cadera con pica"}, {"name": "Pallof press", "rx": "3×10/lado", "tk": "Pallof press"}, {"name": "Plancha lateral con rodillas", "rx": "3×20 s/lado", "tk": "Plancha lateral"}], "C": [{"name": "Press de pecho en máquina", "rx": "3×10-12", "tk": "Press de pecho en máquina"}, {"name": "Remo en polea baja", "rx": "3×10-12", "tk": "Remo en polea baja (agarre neutro; agarre ancho con codos abiertos)"}, {"name": "Sentadilla a cajón (sin peso o goblet muy ligera)", "rx": "3×10", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Push-up plus de rodillas", "rx": "3×10", "tk": "Push-up plus en pared / de rodillas"}, {"name": "Paseo de granjero ligero", "rx": "3×30 m", "tk": "Paseo de granjero"}, {"name": "Bird dog", "rx": "3×8/lado", "tk": "Bird dog"}]}}, "3": {"title": "Primeras mancuernas", "head": "Primeras mancuernas (semanas 9-12, descarga en la 13) · RIR 3 · 10-12 repeticiones", "intro": "Objetivo: pasar de máquinas a mancuernas ligeras y primer peso muerto rumano.", "days": {"A": [{"name": "Jalón al pecho, agarre prono medio", "rx": "3×10", "tk": "Jalón al pecho (agarre neutro, prono o supino)"}, {"name": "Remo con mancuerna a una mano en banco", "rx": "3×10/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Y en banco inclinado (mancuernas 1-3 kg)", "rx": "3×10", "tk": "Y, Y-T e Y-T-W en banco inclinado"}, {"name": "Pullover en polea alta", "rx": "3×12", "tk": "Pullover en polea alta (brazos rectos)"}, {"name": "Hiperextensión a 45°, recorrido corto, sin peso", "rx": "2×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Plancha frontal", "rx": "3×20 s", "tk": "Plancha frontal"}], "B": [{"name": "Prensa de piernas", "rx": "3×10", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Peso muerto rumano con mancuernas ligeras", "rx": "3×10", "tk": "Peso muerto rumano con mancuernas (y a una pierna)"}, {"name": "Hip thrust en máquina", "rx": "3×10", "tk": "Hip thrust en máquina / con barra"}, {"name": "Curl femoral", "rx": "3×10", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Step-up a cajón bajo", "rx": "3×8/lado", "tk": "Step-up a cajón (bajo / alto)"}, {"name": "Pallof press", "rx": "3×10/lado", "tk": "Pallof press"}, {"name": "Plancha lateral con piernas rectas", "rx": "3×15 s/lado", "tk": "Plancha lateral"}], "C": [{"name": "Press con mancuernas en banco plano", "rx": "3×10", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo en polea baja", "rx": "3×10", "tk": "Remo en polea baja (agarre neutro; agarre ancho con codos abiertos)"}, {"name": "Goblet squat a cajón", "rx": "3×10", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Rotación externa en polea", "rx": "2×12/lado", "tk": "Rotación externa en polea"}, {"name": "Paseo de granjero", "rx": "3×30 m", "tk": "Paseo de granjero"}, {"name": "Bird dog", "rx": "3×8/lado", "tk": "Bird dog"}]}}, "4": {"title": "Base de fuerza", "head": "Base de fuerza (semanas 14-17) · RIR 3 · 8-10 repeticiones", "intro": "Objetivo: primeros ejercicios de peso corporal asistido y sentadilla libre.", "days": {"A": [{"name": "Dominadas asistidas en máquina", "rx": "3×8-10", "tk": "Dominadas asistidas en máquina"}, {"name": "Remo con mancuerna", "rx": "3×10/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Jalón a un brazo en polea alta", "rx": "3×10/lado", "tk": "Jalón a un brazo en polea alta (de pie, sentado o de rodillas)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Y-T en banco inclinado", "rx": "2×10 de cada", "tk": "Y, Y-T e Y-T-W en banco inclinado"}, {"name": "Hiperextensión a 45°", "rx": "3×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Dead bug con banda o peso ligero", "rx": "3×8/lado", "tk": "Dead bug"}], "B": [{"name": "Goblet squat", "rx": "3×10", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Peso muerto rumano con mancuernas", "rx": "3×10", "tk": "Peso muerto rumano con mancuernas (y a una pierna)"}, {"name": "Hip thrust (máquina o barra)", "rx": "3×10", "tk": "Hip thrust en máquina / con barra"}, {"name": "Curl femoral", "rx": "3×10", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Zancada atrás con apoyo", "rx": "2×8/lado", "tk": "Zancada atrás (con apoyo, con mancuernas, en déficit)"}, {"name": "Abductores en máquina", "rx": "2×15", "tk": "Abductores en máquina"}, {"name": "Plancha lateral", "rx": "3×20 s/lado", "tk": "Plancha lateral"}], "C": [{"name": "Press con mancuernas en banco", "rx": "3×8-10", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo en máquina con apoyo de pecho", "rx": "3×8-10", "tk": "Remo en máquina con apoyo de pecho"}, {"name": "Press de hombro en máquina, agarre neutro", "rx": "3×10", "tk": "Press de hombro en máquina (agarre neutro)"}, {"name": "Prensa de piernas", "rx": "3×10", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Paseo de granjero", "rx": "3×40 m", "tk": "Paseo de granjero"}, {"name": "Bird dog", "rx": "3×8/lado", "tk": "Bird dog"}]}}, "5": {"title": "Base de fuerza II", "head": "Base de fuerza II (semanas 18-21) · RIR 2-3 · 8-10 repeticiones", "intro": "", "days": {"A": [{"name": "Dominadas asistidas (menos asistencia que el mes 4)", "rx": "3×6-8", "tk": "Dominadas asistidas en máquina"}, {"name": "Remo con mancuernas en banco inclinado (pecho apoyado)", "rx": "3×10", "tk": "Remo con mancuernas en banco inclinado (pecho apoyado)"}, {"name": "Jalón a un brazo en polea alta", "rx": "3×10/lado", "tk": "Jalón a un brazo en polea alta (de pie, sentado o de rodillas)"}, {"name": "Pájaros en máquina (contractora inversa)", "rx": "3×12", "tk": "Pájaros en máquina (contractora inversa) / en polea cruzada"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Hiperextensión a 45°, pausa 3 s arriba", "rx": "3×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Plancha con toque de hombro", "rx": "3×8/lado", "tk": "Plancha con toque de hombro"}], "B": [{"name": "Goblet squat", "rx": "3×8-10", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Peso muerto rumano con mancuernas", "rx": "3×8", "tk": "Peso muerto rumano con mancuernas (y a una pierna)"}, {"name": "Hip thrust con barra, pausa 2 s", "rx": "3×8-10", "tk": "Hip thrust en máquina / con barra"}, {"name": "Zancada atrás con mancuernas", "rx": "3×8/lado", "tk": "Zancada atrás (con apoyo, con mancuernas, en déficit)"}, {"name": "Curl femoral a una pierna", "rx": "2×10/lado", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Gemelos de pie", "rx": "3×12", "tk": "Gemelos en prensa / de pie"}, {"name": "Suitcase carry", "rx": "3×30 m/lado", "tk": "Suitcase carry"}], "C": [{"name": "Press de banca con mancuernas", "rx": "3×8", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo invertido en multipower (barra alta)", "rx": "3×8", "tk": "Remo invertido en multipower (barra alta / pies elevados)"}, {"name": "Press de hombro en máquina", "rx": "3×10", "tk": "Press de hombro en máquina (agarre neutro)"}, {"name": "Prensa a una pierna", "rx": "3×10/lado", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Pallof press", "rx": "3×10/lado", "tk": "Pallof press"}, {"name": "Paseo de granjero", "rx": "3×40 m", "tk": "Paseo de granjero"}]}}, "6": {"title": "Trabajo unilateral", "head": "Trabajo unilateral (semanas 22-25, descarga en la 26) · RIR 2-3 · 8 repeticiones", "intro": "", "days": {"A": [{"name": "Dominadas asistidas", "rx": "4×6", "tk": "Dominadas asistidas en máquina"}, {"name": "Remo con mancuerna", "rx": "3×8/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Jalón a un brazo en polea alta", "rx": "3×10/lado", "tk": "Jalón a un brazo en polea alta (de pie, sentado o de rodillas)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Y-T-W en banco inclinado", "rx": "2×8 de cada", "tk": "Y, Y-T e Y-T-W en banco inclinado"}, {"name": "Hiperextensión con disco al pecho", "rx": "3×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Dead bug con peso", "rx": "3×8/lado", "tk": "Dead bug"}], "B": [{"name": "Goblet squat", "rx": "4×8", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Peso muerto rumano con mancuernas", "rx": "4×8", "tk": "Peso muerto rumano con mancuernas (y a una pierna)"}, {"name": "Hip thrust con barra", "rx": "3×8", "tk": "Hip thrust en máquina / con barra"}, {"name": "Sentadilla búlgara (agarrado a un soporte)", "rx": "3×8/lado", "tk": "Sentadilla búlgara"}, {"name": "Curl femoral", "rx": "3×10", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Suitcase carry", "rx": "3×30 m/lado", "tk": "Suitcase carry"}, {"name": "Plancha lateral con elevación de pierna", "rx": "3×15 s/lado", "tk": "Plancha lateral"}], "C": [{"name": "Press inclinado con mancuernas", "rx": "3×8", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo invertido en multipower", "rx": "3×8-10", "tk": "Remo invertido en multipower (barra alta / pies elevados)"}, {"name": "Landmine press de rodillas", "rx": "3×8/lado", "tk": "Landmine press (de rodillas / de pie)"}, {"name": "Prensa de piernas", "rx": "3×8", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Rotación externa en polea", "rx": "2×12/lado", "tk": "Rotación externa en polea"}, {"name": "Paseo overhead unilateral ligero", "rx": "2×20 m/brazo", "tk": "Paseo overhead unilateral"}, {"name": "Bird dog con pausa de 3 s", "rx": "3×8/lado", "tk": "Bird dog"}]}}, "7": {"title": "Fuerza", "head": "Fuerza (semanas 27-30) · RIR 2 · 6-8 repeticiones en los básicos", "intro": "Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable para la espalda) y las negativas de dominada. Descansa 2 min en los ejercicios 1-2.", "days": {"A": [{"name": "Negativas de dominada (bajar en 4 s)", "rx": "3×5", "tk": "Negativas de dominada"}, {"name": "Remo en T con apoyo de pecho", "rx": "3×8", "tk": "Remo en T con apoyo de pecho"}, {"name": "Remo con mancuerna", "rx": "3×8/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Pullover en polea alta", "rx": "3×12", "tk": "Pullover en polea alta (brazos rectos)"}, {"name": "Hiperextensión con disco", "rx": "3×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Rueda abdominal de rodillas, recorrido corto", "rx": "3×6", "tk": "Rueda abdominal de rodillas"}], "B": [{"name": "Peso muerto con barra hexagonal", "rx": "3×6-8", "tk": "Peso muerto con barra hexagonal (trap bar)"}, {"name": "Goblet squat pesada (o sentadilla en multipower)", "rx": "3×8", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Hip thrust con barra", "rx": "3×8", "tk": "Hip thrust en máquina / con barra"}, {"name": "Sentadilla búlgara con mancuernas", "rx": "3×8/lado", "tk": "Sentadilla búlgara"}, {"name": "Curl femoral tumbado, bajada en 3 s", "rx": "3×8", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Pallof press", "rx": "3×10/lado", "tk": "Pallof press"}, {"name": "Suitcase carry", "rx": "3×30 m/lado", "tk": "Suitcase carry"}], "C": [{"name": "Press de banca con mancuernas", "rx": "4×6-8", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo invertido en multipower", "rx": "4×8", "tk": "Remo invertido en multipower (barra alta / pies elevados)"}, {"name": "Landmine press de pie", "rx": "3×8/lado", "tk": "Landmine press (de rodillas / de pie)"}, {"name": "Zancada caminando con mancuernas", "rx": "2×10/lado", "tk": "Zancada caminando con mancuernas"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Paseo overhead unilateral", "rx": "3×20 m/brazo", "tk": "Paseo overhead unilateral"}, {"name": "Plancha frontal", "rx": "3×30 s", "tk": "Plancha frontal"}]}}, "8": {"title": "Fuerza II", "head": "Fuerza II (semanas 31-34) · RIR 2", "intro": "", "days": {"A": [{"name": "Dominadas asistidas con la mínima ayuda", "rx": "4×5", "tk": "Dominadas asistidas en máquina"}, {"name": "Remo en T con apoyo de pecho", "rx": "4×8", "tk": "Remo en T con apoyo de pecho"}, {"name": "Remo en polea baja, agarre ancho y codos abiertos", "rx": "3×10", "tk": "Remo en polea baja (agarre neutro; agarre ancho con codos abiertos)"}, {"name": "Pájaros en polea cruzada", "rx": "3×12", "tk": "Pájaros en máquina (contractora inversa) / en polea cruzada"}, {"name": "Jalón a un brazo de rodillas", "rx": "3×10/lado", "tk": "Jalón a un brazo en polea alta (de pie, sentado o de rodillas)"}, {"name": "Hiperextensión con disco", "rx": "3×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Dead bug con peso", "rx": "3×8/lado", "tk": "Dead bug"}], "B": [{"name": "Peso muerto con barra hexagonal", "rx": "4×6", "tk": "Peso muerto con barra hexagonal (trap bar)"}, {"name": "Goblet squat con pausa de 3 s abajo", "rx": "3×8", "tk": "Goblet squat (a cajón, pesada, con pausa)"}, {"name": "Hip thrust a una pierna", "rx": "3×10/lado", "tk": "Hip thrust en máquina / con barra"}, {"name": "Step-up alto con mancuernas", "rx": "3×8/lado", "tk": "Step-up a cajón (bajo / alto)"}, {"name": "Curl femoral", "rx": "3×10", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Copenhagen corto (rodilla apoyada)", "rx": "2×15 s/lado", "tk": "Copenhagen corto"}, {"name": "Paseo de granjero pesado", "rx": "3×40 m", "tk": "Paseo de granjero"}], "C": [{"name": "Press inclinado con mancuernas", "rx": "4×8", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo con mancuerna", "rx": "3×8/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Landmine press de pie", "rx": "3×8/lado", "tk": "Landmine press (de rodillas / de pie)"}, {"name": "Prensa de piernas", "rx": "3×10", "tk": "Prensa de piernas (y a una pierna)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Remo en plancha (renegade row) ligero", "rx": "3×6/lado", "tk": "Remo en plancha (renegade row)"}, {"name": "Rotación externa en polea", "rx": "2×12/lado", "tk": "Rotación externa en polea"}]}}, "9": {"title": "Fuerza III", "head": "Fuerza III (semanas 35-38, descarga en la 39) · RIR 1-2", "intro": "", "days": {"A": [{"name": "Dominadas con banda o sin ayuda", "rx": "4×3-6", "tk": "Dominadas (con banda / sin ayuda / con lastre)"}, {"name": "Remo en T con apoyo de pecho", "rx": "4×8", "tk": "Remo en T con apoyo de pecho"}, {"name": "Remo con mancuerna", "rx": "3×10/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Y en polea baja", "rx": "3×12/lado", "tk": "Y en polea baja"}, {"name": "Hiperextensión a 45°", "rx": "3×12", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Leñador en polea (alto a bajo)", "rx": "3×10/lado", "tk": "Leñador en polea (alto a bajo)"}], "B": [{"name": "Peso muerto con barra hexagonal", "rx": "4×5-6", "tk": "Peso muerto con barra hexagonal (trap bar)"}, {"name": "Sentadilla en multipower (o goblet)", "rx": "3×8", "tk": "Sentadilla en multipower"}, {"name": "Hip thrust con barra", "rx": "4×8", "tk": "Hip thrust en máquina / con barra"}, {"name": "Sentadilla búlgara con mancuernas", "rx": "3×8/lado", "tk": "Sentadilla búlgara"}, {"name": "Curl nórdico asistido con banda (o curl femoral)", "rx": "3×4-5", "tk": "Curl nórdico asistido"}, {"name": "Suitcase carry pesado", "rx": "3×30 m/lado", "tk": "Suitcase carry"}, {"name": "Plancha lateral", "rx": "3×30 s/lado", "tk": "Plancha lateral"}], "C": [{"name": "Press de banca con barra (o mancuernas)", "rx": "4×6-8", "tk": "Press de banca con barra (opcional)"}, {"name": "Remo invertido con pies elevados", "rx": "3×10", "tk": "Remo invertido en multipower (barra alta / pies elevados)"}, {"name": "Landmine press de pie", "rx": "3×8/lado", "tk": "Landmine press (de rodillas / de pie)"}, {"name": "Zancada inversa en déficit", "rx": "3×8/lado", "tk": "Zancada atrás (con apoyo, con mancuernas, en déficit)"}, {"name": "Turkish get-up hasta media altura", "rx": "2×3/lado", "tk": "Turkish get-up (hasta media altura / completo)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Paseo overhead unilateral", "rx": "3×25 m/brazo", "tk": "Paseo overhead unilateral"}]}}, "10": {"title": "Fuerza completa", "head": "Fuerza completa (semanas 40-43) · RIR 1-2", "intro": "", "days": {"A": [{"name": "Dominadas", "rx": "5×3-5", "tk": "Dominadas (con banda / sin ayuda / con lastre)"}, {"name": "Remo en T con apoyo de pecho", "rx": "4×6-8", "tk": "Remo en T con apoyo de pecho"}, {"name": "Jalón al pecho con agarre supino", "rx": "3×10", "tk": "Jalón al pecho (agarre neutro, prono o supino)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Pájaros en polea cruzada", "rx": "3×12", "tk": "Pájaros en máquina (contractora inversa) / en polea cruzada"}, {"name": "Hiperextensión con disco", "rx": "3×10", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Rueda abdominal de rodillas", "rx": "3×8", "tk": "Rueda abdominal de rodillas"}], "B": [{"name": "Peso muerto con barra hexagonal", "rx": "4×5", "tk": "Peso muerto con barra hexagonal (trap bar)"}, {"name": "Sentadilla en multipower (o goblet)", "rx": "4×6-8", "tk": "Sentadilla en multipower"}, {"name": "Hip thrust con barra", "rx": "4×6-8", "tk": "Hip thrust en máquina / con barra"}, {"name": "Peso muerto rumano a una pierna con mancuerna", "rx": "3×8/lado", "tk": "Peso muerto rumano con mancuernas (y a una pierna)"}, {"name": "Curl femoral", "rx": "3×10", "tk": "Curl femoral sentado / tumbado (y a una pierna)"}, {"name": "Pallof press", "rx": "3×10/lado", "tk": "Pallof press"}, {"name": "Suitcase carry pesado", "rx": "3×30 m/lado", "tk": "Suitcase carry"}], "C": [{"name": "Press inclinado con mancuernas", "rx": "4×6-8", "tk": "Press con mancuernas en banco plano / inclinado"}, {"name": "Remo invertido", "rx": "4×8", "tk": "Remo invertido en multipower (barra alta / pies elevados)"}, {"name": "Press militar sentado con mancuernas y respaldo", "rx": "3×8 (si molesta el cuello: landmine press)", "tk": "Press militar sentado con mancuernas y respaldo"}, {"name": "Step-up alto con mancuernas", "rx": "3×8/lado", "tk": "Step-up a cajón (bajo / alto)"}, {"name": "Turkish get-up completo, ligero", "rx": "3×2/lado", "tk": "Turkish get-up (hasta media altura / completo)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Paseo de granjero pesado", "rx": "3×40 m", "tk": "Paseo de granjero"}]}}, "11": {"title": "Pico", "head": "Pico (semanas 44-47) · RIR 1-2 · menos repeticiones, más peso en los básicos", "intro": "", "days": {"A": [{"name": "Dominadas", "rx": "5×5 (con lastre ligero si ya haces 5×5 limpias)", "tk": "Dominadas (con banda / sin ayuda / con lastre)"}, {"name": "Remo en T con apoyo de pecho", "rx": "4×6", "tk": "Remo en T con apoyo de pecho"}, {"name": "Remo con mancuerna", "rx": "3×8/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Y-T-W en banco inclinado", "rx": "2×8 de cada", "tk": "Y, Y-T e Y-T-W en banco inclinado"}, {"name": "Hiperextensión con disco", "rx": "3×12", "tk": "Hiperextensión a 45° (banco romano)"}, {"name": "Leñador en polea", "rx": "3×10/lado", "tk": "Leñador en polea (alto a bajo)"}], "B": [{"name": "Peso muerto con barra hexagonal", "rx": "5×4-5", "tk": "Peso muerto con barra hexagonal (trap bar)"}, {"name": "Sentadilla en multipower (o goblet)", "rx": "4×6", "tk": "Sentadilla en multipower"}, {"name": "Hip thrust con barra", "rx": "4×6", "tk": "Hip thrust en máquina / con barra"}, {"name": "Sentadilla búlgara con mancuernas", "rx": "3×8/lado", "tk": "Sentadilla búlgara"}, {"name": "Curl nórdico asistido", "rx": "3×5", "tk": "Curl nórdico asistido"}, {"name": "Copenhagen corto", "rx": "3×20 s/lado", "tk": "Copenhagen corto"}, {"name": "Paseo de granjero pesado", "rx": "3×40 m", "tk": "Paseo de granjero"}], "C": [{"name": "Press de banca (barra o mancuernas)", "rx": "4×5-6", "tk": "Press de banca con barra (opcional)"}, {"name": "Remo con mancuerna pesado", "rx": "4×8/lado", "tk": "Remo con mancuerna a una mano en banco"}, {"name": "Landmine press o press con mancuernas", "rx": "3×8", "tk": "Landmine press (de rodillas / de pie)"}, {"name": "Zancada caminando con mancuernas", "rx": "3×10/lado", "tk": "Zancada caminando con mancuernas"}, {"name": "Turkish get-up", "rx": "3×2/lado", "tk": "Turkish get-up (hasta media altura / completo)"}, {"name": "Face pull", "rx": "3×15", "tk": "Face pull en polea con cuerda"}, {"name": "Paseo overhead unilateral", "rx": "3×25 m/brazo", "tk": "Paseo overhead unilateral"}]}}}, "nights": {"A": {"title": "Cuello y espalda alta", "items": [{"name": "Respiración diafragmática en supino (pies en silla)", "lv": ["6 respiraciones, exhalar 6-8 s", "8 resp., exhalar 8-10 s", "8 resp., exhalar 10 s + pausa 2 s con lengua en el paladar"], "t": "1,5 min", "tk": "Respiración diafragmática en supino"}, {"name": "Chin tuck tumbado (toalla bajo el cuello)", "lv": ["2×8, aguantar 4 s", "3×8, aguantar 5 s", "3×8×5 s + 1×8 de pie contra la pared"], "t": "2 min", "tk": "Chin tuck (retracción cervical)"}, {"name": "Extensión torácica sobre toalla o foam roller", "lv": ["2×6, aguantar 5 s", "2×8×5 s", "3 alturas × 4 oscilaciones + 1×8×5 s"], "t": "2 min", "tk": "Extensión torácica sobre toalla o foam roller"}, {"name": "W y Y en prono", "lv": ["W: 2×8×3 s", "W 2×8 + Y 1×8 (3 s)", "W 2×8 + Y 2×8 (3 s)"], "t": "2 min", "tk": "W y Y en prono"}, {"name": "Wall angels / wall slides", "lv": ["1×10 lentas", "2×12", "2×15 con apriete de 2 s arriba"], "t": "1,5 min", "tk": "Wall angels / wall slides"}, {"name": "Isométrico cervical frontal", "lv": ["3×6 s al 30 %", "5×6 s al 30 %", "5×6 s frente + 3×6 s cada lado"], "t": "1 min", "tk": "Isométrico cervical frontal"}]}, "B": {"title": "Lumbar y pelvis", "items": [{"name": "Rodillas al pecho + balanceo lateral (en la cama o esterilla)", "lv": ["×20 cada uno", "×20 cada uno", "×20 cada uno"], "t": "1,5 min", "tk": "Rodillas al pecho y balanceo lateral"}, {"name": "Descompresión en prono (esfinge)", "lv": ["40 s", "60 s", "60 s"], "t": "1 min", "tk": "Descompresión en prono (esfinge)"}, {"name": "Disociación lumbopélvica en cuadrupedia", "lv": ["1×10 ciclos lentos", "2×10", "2×12"], "t": "1,5 min", "tk": "Disociación lumbopélvica en cuadrupedia"}, {"name": "Dead bug", "lv": ["2×6 por lado", "3×8 por lado", "3×8 por lado, 3 s abajo"], "t": "2 min", "tk": "Dead bug"}, {"name": "Puente de glúteo en retroversión", "lv": ["2×10", "3×10, pausa 2 s arriba", "2×8 a una pierna por lado"], "t": "2 min", "tk": "Puente de glúteo en retroversión"}, {"name": "Plancha lateral", "lv": ["Rodillas dobladas 2×10 s por lado", "Rodillas dobladas 3×15 s", "Piernas rectas 3×20 s"], "t": "1,5 min", "tk": "Plancha lateral"}, {"name": "Estiramiento de piramidal/glúteo tumbado", "lv": ["30 s por lado", "30 s por lado", "45 s por lado"], "t": "1 min", "tk": "Estiramiento de piramidal/glúteo tumbado"}]}, "C": {"title": "Hombros, escápulas y descarga", "items": [{"name": "Liberación del pectoral menor con pelota", "lv": ["45 s por lado", "60 s por lado", "60 s por lado"], "t": "1,5-2 min", "tk": "Liberación del pectoral menor con pelota"}, {"name": "Protracción en cuadrupedia (serrato)", "lv": ["2×6, pausa 3 s", "3×8, pausa 3 s", "3×8 + push-up plus en pared ×8"], "t": "1,5 min", "tk": "Protracción en cuadrupedia (serrato)"}, {"name": "Retracción interescapular de pie («coger un lápiz»)", "lv": ["1×15", "2×15", "2×20 con banda elástica"], "t": "1,5 min", "tk": "Retracción interescapular de pie"}, {"name": "Liberación de cápsula posterior tumbado de lado", "lv": ["2×30 s en el lado rígido", "2×30 s", "2×30 s + 1×30 s el otro lado"], "t": "1,5 min", "tk": "Liberación de cápsula posterior (sleeper suave)"}, {"name": "Deslizamiento neural de brazo (suave)", "lv": ["5 por lado", "8 por lado", "10 por lado"], "t": "1 min", "tk": "Deslizamiento neural de brazo"}, {"name": "Pectoral en marco de puerta (dos alturas)", "lv": ["15 s cada altura y lado", "20 s", "30 s"], "t": "1,5 min", "tk": "Pectoral en marco de puerta"}, {"name": "Respiración diafragmática final", "lv": ["5 respiraciones", "5 respiraciones", "5 respiraciones"], "t": "1 min", "tk": "Respiración diafragmática en supino"}]}, "D": {"title": "Movilidad general y relajación", "items": [{"name": "«Mejor estiramiento del mundo»", "lv": ["3 por lado", "4 por lado", "5 por lado"], "t": "1,5 min", "tk": "«Mejor estiramiento del mundo»"}, {"name": "Rotación de cadera sentado (90/90)", "lv": ["×10", "×16", "×20"], "t": "1 min", "tk": "Rotación de cadera sentado (90/90)"}, {"name": "Zancada semiarrodillada con retroversión (psoas activo)", "lv": ["2×30 s por lado", "2×40 s", "2×40 s + brazo contrario arriba"], "t": "2,5 min", "tk": "Zancada semiarrodillada con retroversión (psoas activo)"}, {"name": "Sentadilla profunda mantenida con apoyo", "lv": ["2×20 s", "2×30 s", "2×45 s"], "t": "1 min", "tk": "Sentadilla profunda mantenida con apoyo"}, {"name": "Liberación de isquiotibiales con pelota (sentado)", "lv": ["45 s por pierna", "60 s por pierna", "60 s por pierna"], "t": "1,5 min", "tk": "Liberación de isquiotibiales con pelota"}, {"name": "Chin tuck de pie", "lv": ["1×8×3 s", "1×10×3 s", "1×10×5 s"], "t": "1 min", "tk": "Chin tuck (retracción cervical)"}, {"name": "Respiración diafragmática en supino", "lv": ["6 respiraciones", "8 respiraciones", "8 respiraciones"], "t": "1,5 min", "tk": "Respiración diafragmática en supino"}]}}, "weeks": [{"w": 1, "ph": "Mes 1 · Adaptación", "dur": "30 min", "rir": "RIR 4", "lv": "Nivel 1", "note": "Aprende las máquinas, ajusta asientos, apunta pesos"}, {"w": 2, "ph": "Mes 1", "dur": "35 min", "rir": "RIR 4", "lv": "Nivel 1", "note": "+1 ejercicio"}, {"w": 3, "ph": "Mes 1", "dur": "40 min", "rir": "RIR 4", "lv": "Nivel 1", "note": "+1 ejercicio"}, {"w": 4, "ph": "Mes 1", "dur": "45 min", "rir": "RIR 4", "lv": "Nivel 1", "note": "3 series en los 3 primeros"}, {"w": 5, "ph": "Mes 2 · Adaptación II", "dur": "50 min", "rir": "RIR 3-4", "lv": "Nivel 1", "note": "Ejercicios nuevos del mes 2, todo a 3 series"}, {"w": 6, "ph": "Mes 2", "dur": "55 min", "rir": "RIR 3-4", "lv": "Nivel 1", "note": "Entra el core al final"}, {"w": 7, "ph": "Mes 2", "dur": "60 min", "rir": "RIR 3-4", "lv": "Nivel 1", "note": "Ya estás en la hora"}, {"w": 8, "ph": "Mes 2", "dur": "60 min", "rir": "RIR 3-4", "lv": "Nivel 1", "note": ""}, {"w": 9, "ph": "Mes 3 · Primeras mancuernas", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 1", "note": "Mancuernas ligeras y bisagra de cadera"}, {"w": 10, "ph": "Mes 3", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 1", "note": ""}, {"w": 11, "ph": "Mes 3", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 1", "note": ""}, {"w": 12, "ph": "Mes 3", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 1", "note": ""}, {"w": 13, "ph": "Descarga", "dur": "45 min", "rir": "RIR 4", "lv": "Nivel 1", "note": "2 series por ejercicio. Repite los auto-tests de postura del resumen"}, {"w": 14, "ph": "Mes 4 · Base de fuerza", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 2", "note": "Dominadas asistidas, goblet squat"}, {"w": 15, "ph": "Mes 4", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 2", "note": ""}, {"w": 16, "ph": "Mes 4", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 2", "note": ""}, {"w": 17, "ph": "Mes 4", "dur": "60 min", "rir": "RIR 3", "lv": "Nivel 2", "note": ""}, {"w": 18, "ph": "Mes 5 · Base de fuerza II", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": "Hip thrust con barra, remo invertido"}, {"w": 19, "ph": "Mes 5", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": ""}, {"w": 20, "ph": "Mes 5", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": ""}, {"w": 21, "ph": "Mes 5", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": ""}, {"w": 22, "ph": "Mes 6 · Unilateral", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": "Búlgara, landmine, paseo overhead"}, {"w": 23, "ph": "Mes 6", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": ""}, {"w": 24, "ph": "Mes 6", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": ""}, {"w": 25, "ph": "Mes 6", "dur": "60 min", "rir": "RIR 2-3", "lv": "Nivel 2", "note": ""}, {"w": 26, "ph": "Descarga", "dur": "45 min", "rir": "RIR 4", "lv": "Nivel 2", "note": "Mitad del año: compara tus pesos con los de la semana 1"}, {"w": 27, "ph": "Mes 7 · Fuerza", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": "Peso muerto con barra hexagonal, negativas de dominada"}, {"w": 28, "ph": "Mes 7", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 29, "ph": "Mes 7", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 30, "ph": "Mes 7", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 31, "ph": "Mes 8 · Fuerza II", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": "Más series en los básicos"}, {"w": 32, "ph": "Mes 8", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 33, "ph": "Mes 8", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 34, "ph": "Mes 8", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 35, "ph": "Mes 9 · Fuerza III", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": "Dominadas con menos ayuda, Turkish get-up"}, {"w": 36, "ph": "Mes 9", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 37, "ph": "Mes 9", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 38, "ph": "Mes 9", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 39, "ph": "Descarga", "dur": "45 min", "rir": "RIR 4", "lv": "Nivel 3", "note": "2 series, pesos cómodos"}, {"w": 40, "ph": "Mes 10 · Fuerza completa", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": "Press sentado con mancuernas (si el cuello lo tolera)"}, {"w": 41, "ph": "Mes 10", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 42, "ph": "Mes 10", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 43, "ph": "Mes 10", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 44, "ph": "Mes 11 · Pico", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": "Menos repeticiones, más peso en los básicos"}, {"w": 45, "ph": "Mes 11", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 46, "ph": "Mes 11", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 47, "ph": "Mes 11", "dur": "60 min", "rir": "RIR 1-2", "lv": "Nivel 3", "note": ""}, {"w": 48, "ph": "Mes 12 · Consolidación", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": "Tus ejercicios favoritos de los meses 9-11"}, {"w": 49, "ph": "Mes 12", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 50, "ph": "Mes 12", "dur": "60 min", "rir": "RIR 2", "lv": "Nivel 3", "note": ""}, {"w": 51, "ph": "Semana de test", "dur": "60 min", "rir": "RIR 1", "lv": "Nivel 3", "note": "Registra tus marcas (ver mes 12)"}, {"w": 52, "ph": "Descarga", "dur": "45 min", "rir": "RIR 4", "lv": "Nivel 3", "note": "Revisa el año y prepara el siguiente"}], "tech": {"Respiración diafragmática en supino": "Boca arriba, pies sobre una silla con caderas y rodillas a 90°, brazos relajados. Mandíbula suelta. Exhala lento por la boca notando que las costillas bajan y se cierran por los lados; pausa breve; inhala suave por la nariz llenando los laterales y la espalda, no el pecho alto. Error típico: subir los hombros al inhalar.", "Chin tuck (retracción cervical)": "Tumbado sin almohada y con una toalla enrollada bajo el cuello (no bajo la cabeza). Haz un gesto sutil de «sí» y desliza la nuca hacia la toalla, alargando el cuello, como si hicieras papada. Mantén. De pie: espalda contra la pared, dos dedos en el mentón como guía. Error típico: empujar la cabeza recta hacia atrás con fuerza o bajar la barbilla al pecho. Debe ser un gesto pequeño y sin tensión en la garganta.", "Extensión torácica sobre toalla o foam roller": "Rodillo o toalla gruesa enrollada bajo las escápulas, manos detrás de la nuca sujetando la cabeza, glúteos en el suelo y abdomen firme. Exhala y déjate caer hacia atrás solo con la espalda alta; vuelve. Cambia de altura (más arriba / más abajo) sin bajar nunca a la zona lumbar. Error típico: arquear la lumbar o tirar del cuello con las manos.", "W y Y en prono": "Boca abajo, frente sobre una toalla, cuello largo mirando al suelo. *W: codos doblados a los lados, pulgares hacia el techo; despega codos y manos juntando suavemente los omóplatos hacia abajo y atrás. Y: brazos estirados en diagonal por encima de la cabeza, pulgares arriba; despega los brazos. Mantén 3 s. Error típico:* levantar la cabeza o el pecho para ganar altura; el recorrido es pequeño.", "Wall angels / wall slides": "De pie con glúteos, espalda alta y, si llegas sin forzar, la cabeza contra la pared; pies a un palmo de ella y rodillas un poco flexionadas para que la lumbar quede apoyada. Brazos en «W» contra la pared; deslízalos hacia arriba hasta «Y» sin despegar la lumbar ni encoger los hombros, y baja. Alternativa: antebrazos apoyados de frente a la pared deslizando hacia arriba (más fácil para hombros rígidos).", "Isométrico cervical frontal": "Sentado o de pie, cuello neutro, palma en la frente. Empuja la cabeza contra la mano con un 30 % de fuerza durante 6 s *sin que la cabeza se mueva* ni suban los hombros. En nivel 3 añade los laterales (mano sobre la oreja, empujando de lado).", "Rodillas al pecho y balanceo lateral": "Boca arriba. Abraza las rodillas y llévalas suave al pecho y suelta (×20). Después, rodillas dobladas y pies en el suelo, déjalas caer juntas a un lado y al otro en rango cómodo (×20). Ideal también al despertar.", "Descompresión en prono (esfinge)": "Boca abajo, codos debajo de los hombros, pelvis pegada al suelo. No empujes con los brazos: deja que la espalda se relaje y respira lento. Si te molesta en la lumbar, pon una almohada bajo la tripa y quédate tumbado sin subir a codos.", "Disociación lumbopélvica en cuadrupedia": "A cuatro patas (o apoyado en antebrazos), manos bajo hombros y rodillas bajo caderas. Mueve solo la pelvis: bascula hacia delante (sacando culo, la lumbar se curva) y vuelve a neutro o un poco más allá (metiendo el coxis), lento, sin que se mueva la espalda alta. Error típico: hacer el gato-camello completo con toda la espalda.", "Dead bug": "Boca arriba, brazos al techo, caderas y rodillas a 90°. Pega la lumbar al suelo (puedes poner tu mano debajo y notar que la aplastas). Exhala mientras bajas una pierna (o pierna y brazo contrario) hasta justo antes de que la lumbar se despegue; vuelve y cambia. Error típico: bajar demasiado y que la lumbar se arquee. Progresiones: mantener 3 s abajo, banda o mancuerna ligera en las manos.", "Puente de glúteo en retroversión": "Boca arriba, rodillas dobladas con los talones cerca de los glúteos, un cojín entre las rodillas. Antes de subir, mete un poco el coxis (lumbar pegada al suelo). Empuja con los talones y sube hasta alinear rodillas-cadera-hombros, sin arquear arriba. Aprieta glúteos y baja vértebra a vértebra. Nivel 3: a una pierna, la otra rodilla al pecho.", "Plancha lateral": "De lado, codo bajo el hombro. Con rodillas dobladas (más fácil) o piernas rectas, sube la cadera hasta alinear cabeza, tronco y rodillas/pies. Costillas cerradas, sin rotar el tronco hacia el suelo. Respira mientras mantienes. Con elevación de pierna: levanta la pierna de arriba unos centímetros.", "Estiramiento de piramidal/glúteo tumbado": "Boca arriba, tobillo derecho sobre la rodilla izquierda; coge el muslo izquierdo y acércalo al pecho hasta notar el estiramiento en el glúteo derecho. Cabeza y hombros relajados en el suelo.", "Liberación del pectoral menor con pelota": "Pelota de tenis o lacrosse justo debajo de la clavícula, hacia el hombro (no sobre el hueso). Apóyate contra la pared o túmbate boca abajo sobre ella y mueve despacio el brazo arriba y abajo. Molestia tolerable, nunca dolor punzante ni hormigueo.", "Protracción en cuadrupedia (serrato)": "A cuatro patas, brazos rectos. Sin doblar los codos, deja que el pecho baje entre los omóplatos (se juntan) y luego empuja el suelo separándolos al máximo, redondeando un poco la espalda alta. Mantén 3 s. Push-up plus en pared: lo mismo de pie con las manos en la pared.", "Retracción interescapular de pie": "Brazos pegados al cuerpo, codos a 90°, pulgares hacia fuera. Gira los antebrazos hacia fuera abriendo el pecho y junta los omóplatos como si cogieras un lápiz entre ellos; vuelve despacio. Sin sacar costillas ni subir hombros. Nivel 3: con banda elástica entre las manos.", "Liberación de cápsula posterior (sleeper suave)": "Tumbado sobre el lado rígido, con la escápula bien apoyada en el suelo y el brazo de abajo en ángulo recto delante del cuerpo. Con la otra mano, empuja suave el antebrazo hacia el suelo (rotación interna) respirando por la nariz. Sin dolor en la parte delantera del hombro.", "Deslizamiento neural de brazo": "De pie, brazo extendido hacia el lado a la altura del hombro, palma hacia fuera como parando el tráfico. Alterna doblar el codo llevando la muñeca hacia ti y estirarlo echando la muñeca atrás, lento. Si lo toleras bien, inclina la cabeza hacia el lado contrario al estirar. *Es un deslizamiento, no un estiramiento:* para si aparece quemazón, hormigueo que no se va o entumecimiento.", "Pectoral en marco de puerta": "Antebrazo apoyado en el marco con el codo a la altura del hombro; avanza un paso hasta notar estiramiento en el pecho. Repite con el codo más alto (buscando la axila). Costillas abajo, sin arquear la lumbar.", "«Mejor estiramiento del mundo»": "Desde zancada larga con la rodilla de atrás en el suelo, apoya la mano del mismo lado que el pie adelantado por dentro del pie, lleva el codo hacia el tobillo y después gira el tronco abriendo ese brazo hacia el techo siguiéndolo con la mirada. Vuelve y repite.", "Rotación de cadera sentado (90/90)": "Sentado en el suelo con ambas rodillas a 90° (una delante, otra al lado), manos atrás de apoyo. Gira las dos rodillas al otro lado como un limpiaparabrisas, lento. Cuenta cada lado como una.", "Zancada semiarrodillada con retroversión (psoas activo)": "Rodilla de atrás en el suelo sobre un cojín. Mete el coxis (retroversión) y aprieta el glúteo de la pierna de atrás: notarás tensión delante de la cadera sin necesidad de ir hacia delante. Si te pide más, adelanta un poco la cadera manteniendo la pelvis así y sube el brazo del lado de atrás. Error típico: arquear la lumbar para llegar más lejos.", "Sentadilla profunda mantenida con apoyo": "Agarrado a una puerta, barra o mueble, baja a sentadilla tan profunda como te permita la espalda sin redondearse en exceso; talones en el suelo (si no, pon un libro bajo ellos). Respira y relaja.", "Liberación de isquiotibiales con pelota": "Sentado en una silla dura, pelota bajo el muslo, cerca del hueso del glúteo. Estira y dobla la rodilla despacio. Ve moviendo la pelota unos centímetros.", "Jalón al pecho (agarre neutro, prono o supino)": "Ajusta el rodillo para que los muslos queden bloqueados. Tronco ligeramente inclinado atrás (unos 10-15°), pecho alto. Empieza bajando los hombros y luego tira llevando los codos hacia las costillas hasta que la barra o el agarre quede a la altura de la barbilla o la parte alta del pecho. Sube controlando hasta estirar los brazos sin que se suban los hombros a las orejas. *Nunca por detrás de la nuca. Error típico:* balancearse hacia atrás o tirar con el cuello adelantado.", "Jalón a un brazo en polea alta (de pie, sentado o de rodillas)": "Agarre en D en la polea alta. Brazo estirado, deja que el omóplato suba un poco; tira llevando el codo hacia el bolsillo trasero del pantalón. Tronco quieto, sin girar.", "Dominadas asistidas en máquina": "Rodillas o pies sobre la plataforma de ayuda; más peso en la pila = más ayuda. Agarre neutro o prono a la anchura de los hombros. Empieza colgando con los hombros activos (bajados, sin encoger), sube llevando el pecho hacia la barra y baja controlado hasta casi estirar los brazos. Cada mes intenta quitar un poco de ayuda.", "Remo en máquina con apoyo de pecho": "Ajusta el asiento para que los agarres queden a la altura de la parte baja del pecho. Pecho apoyado todo el rato. Tira llevando los codos atrás y junta los omóplatos al final, sin echar la cabeza adelante. Vuelve dejando que los omóplatos se separen. Es el remo más seguro para la lumbar.", "Remo en polea baja (agarre neutro; agarre ancho con codos abiertos)": "Sentado, pies en la plataforma, rodillas un poco flexionadas, tronco vertical. Tira hacia el ombligo con los codos pegados (neutro) o hacia la parte baja del pecho con codos a 45-60° (ancho). Al volver, deja que los hombros se adelanten un poco, *sin balancear el tronco*.", "Remo en polea baja a una mano": "Igual, con agarre en D, tronco quieto. Al final del tirón el codo llega al costado sin que el hombro se vaya hacia delante.", "Face pull en polea con cuerda": "Polea a la altura de la frente o un poco más alta. Agarre de la cuerda con pulgares hacia ti. Tira hacia la cara separando las manos, codos altos y por fuera, y termina con los puños a los lados de las orejas como en un «doble bíceps». Vuelve despacio. Peso ligero: es un ejercicio de control de hombro, no de fuerza.", "Pullover en polea alta (brazos rectos)": "Barra recta o cuerda en polea alta, un paso atrás, tronco un poco inclinado y abdomen firme. Brazos casi rectos: lleva la barra desde la altura de los ojos hasta los muslos con un arco, notando el dorsal. Sin arquear la lumbar al subir.", "Rotación externa en polea": "Polea a la altura del codo, de lado a ella. Codo pegado al costado (una toalla enrollada entre codo y cuerpo ayuda), antebrazo a 90°. Gira el antebrazo hacia fuera alejándote de la polea y vuelve despacio. Peso muy ligero.", "Pallof press": "Polea o banda a la altura del pecho, de lado a ella, pies a la anchura de las caderas, rodillas flexionadas. Agarre con las dos manos en el pecho; empuja hacia delante hasta estirar los brazos *sin dejar que el tronco gire hacia la polea, mantén 2 s y vuelve. Con paso:* da un paso lateral alejándote con los brazos estirados.", "Leñador en polea (alto a bajo)": "Polea alta, de lado. Agarra con las dos manos y lleva el agarre en diagonal hasta la cadera contraria, girando con las caderas y los pies a la vez (pivotando el pie de atrás), no torciendo la lumbar. Vuelve controlando.", "Y en polea baja": "Polea baja, de lado o de frente con dos poleas cruzadas. Brazo estirado, sube en diagonal por encima de la cabeza (posición de «Y») con el pulgar hacia arriba. Hombro bajo, sin encoger.", "Pájaros en máquina (contractora inversa) / en polea cruzada": "Máquina: pecho contra el respaldo, agarres a la altura de los hombros, abre los brazos con codos ligeramente flexionados hasta la línea del cuerpo. Polea: cables cruzados a la altura de los hombros, abre los brazos en cruz. Sin encoger los hombros.", "Press de pecho en máquina": "Asiento con los agarres a la altura del medio del pecho. Espalda apoyada, omóplatos ligeramente atrás y abajo. Empuja sin bloquear los codos y vuelve hasta que las manos queden un poco por delante del pecho. Codos a unos 45° del cuerpo.", "Press de hombro en máquina (agarre neutro)": "Asiento con los agarres a la altura de los hombros. Espalda apoyada, costillas abajo. Empuja hacia arriba sin bloquear y sin encoger. Si notas el cuello o el trapecio cargados, cámbialo por landmine press.", "Push-up plus en pared / de rodillas": "Manos en la pared (o en el suelo con rodillas apoyadas). Haz una flexión y, al terminar de subir, empuja un poco más separando los omóplatos (el «plus»). Cuerpo en bloque, sin hundir la lumbar.", "Prensa de piernas (y a una pierna)": "Espalda y glúteos bien pegados al respaldo *todo el rato. Pies a la anchura de las caderas en el centro de la plataforma. Baja hasta donde la pelvis no se despegue ni la lumbar se redondee (normalmente rodillas a unos 90°). Empuja con todo el pie sin bloquear las rodillas. A una pierna:* el mismo recorrido con un pie, peso mucho menor.", "Gemelos en prensa / de pie": "Puntas de los pies en el borde, talones fuera. Baja el talón notando el estiramiento y sube de puntillas. Pausa arriba.", "Curl femoral sentado / tumbado (y a una pierna)": "Eje de la máquina alineado con la rodilla, rodillo justo encima del talón. Dobla la rodilla al máximo y vuelve en 2-3 s. Tumbado: caderas pegadas al banco, sin levantar el culo. Excéntrico: sube con las dos piernas y baja en 3 s.", "Extensión de cuádriceps": "Eje alineado con la rodilla, espalda apoyada. Extiende la rodilla sin bloquearla de golpe y baja despacio.", "Abductores en máquina": "Espalda apoyada, abre las piernas contra las almohadillas y vuelve despacio. Puedes inclinarte un poco hacia delante con la espalda recta para trabajar más el glúteo.", "Hip thrust en máquina / con barra": "Parte alta de la espalda (justo debajo de los omóplatos) apoyada en el banco, pies a la anchura de las caderas, espinillas verticales arriba. Mete ligeramente el coxis (retroversión) y barbilla un poco hacia el pecho. Empuja con los talones hasta alinear rodillas-cadera-hombros, aprieta glúteos 2 s *sin arquear la lumbar. Con barra, usa una almohadilla. A una pierna:* sin peso o con una mancuerna en la cadera.", "Hiperextensión a 45° (banco romano)": "Almohadilla justo bajo el hueso de la cadera para que puedas doblarte por la cadera. Espalda neutra, brazos cruzados en el pecho. Baja doblando por la cadera y sube hasta alinear el cuerpo, *sin pasarte hacia atrás (no arquees). Primeros meses: recorrido corto. Con disco:* abrazado al pecho. Si te molesta la lumbar, vuelve a hip thrust y puente.", "Bisagra de cadera con pica": "Pica en la espalda tocando cabeza, espalda alta y sacro. Rodillas algo flexionadas. Lleva el culo hacia atrás inclinando el tronco *sin que la pica deje de tocar esos tres puntos*. Vuelve apretando glúteos. Es la técnica base del peso muerto.", "Peso muerto rumano con mancuernas (y a una pierna)": "Mancuernas delante de los muslos, rodillas algo flexionadas. Lleva la cadera atrás como en la bisagra, mancuernas pegadas a las piernas, hasta notar los isquiotibiales (normalmente justo por debajo de la rodilla). Sube empujando la cadera adelante. Espalda neutra todo el rato; la mirada acompaña al tronco (no levantes la cabeza). A una pierna: apóyate con la mano libre al principio; la cadera no debe abrirse hacia un lado.", "Peso muerto con barra hexagonal (trap bar)": "Dentro de la barra, pies a la anchura de las caderas. Bisagra y agarra las asas; pecho alto, espalda neutra, hombros por encima de las asas. Antes de despegar, «saca la holgura» tensando los brazos. Empuja el suelo con las piernas y termina de pie apretando glúteos, sin echarte atrás. Baja con el mismo camino. Empieza con asas altas si las hay. Es la versión de peso muerto más amable para la espalda.", "Goblet squat (a cajón, pesada, con pausa)": "Mancuerna o kettlebell pegada al pecho, codos abajo. Pies algo más abiertos que las caderas y puntas un poco hacia fuera. Baja entre las piernas manteniendo el pecho alto y los talones en el suelo, hasta donde la lumbar no se redondee. A cajón: bajas hasta rozar un cajón o banco (te da referencia y seguridad). Pausa: 3 s abajo sin relajarte.", "Sentadilla en multipower": "Barra sobre la parte alta del trapecio (no sobre el cuello; usa almohadilla si molesta). Pies un poco por delante de la barra. Misma técnica que la goblet. Ajusta los seguros a la altura mínima de tu recorrido. Si el cuello o los hombros se quejan con la barra, sigue con goblet.", "Step-up a cajón (bajo / alto)": "Pie entero sobre el cajón. Sube empujando con la pierna de arriba, sin impulsarte con la de abajo; baja despacio. Rodilla alineada con el pie. Cajón bajo: a la altura de media espinilla; alto: rodilla a 90°.", "Zancada atrás (con apoyo, con mancuernas, en déficit)": "Da un paso largo atrás y baja hasta que la rodilla de atrás casi toque el suelo; tronco vertical o un poco inclinado. Vuelve empujando con el pie de delante. Con apoyo: sujétate a una barra. En déficit: el pie de delante sobre un disco o step de 5-10 cm.", "Zancada caminando con mancuernas": "Como la zancada, avanzando. Pasos largos, tronco firme, mancuernas colgando a los lados.", "Sentadilla búlgara": "Empeine del pie de atrás sobre un banco, pie de delante a un paso largo. Baja en vertical hasta que el muslo de delante quede casi paralelo al suelo. Tronco ligeramente inclinado adelante. Empieza agarrado a un soporte, luego con mancuernas.", "Curl nórdico asistido": "De rodillas sobre una esterilla con los tobillos sujetos (máquina, compañero o barra). Con una banda anclada delante bajo el pecho como ayuda, déjate caer adelante con el cuerpo recto desde las rodillas tan despacio como puedas; apoya las manos y vuelve ayudándote. Es muy exigente para los isquiotibiales: pocas repeticiones.", "Copenhagen corto": "Plancha lateral con la rodilla de arriba apoyada en un banco y la pierna de abajo colgando o tocando el suelo. Sube la cadera hasta alinear el cuerpo y mantén. Trabaja aductores y lateral del core.", "Remo con mancuerna a una mano en banco": "Rodilla y mano del mismo lado apoyadas en el banco, espalda plana como una mesa, cuello neutro mirando al suelo. Tira llevando el codo hacia la cadera (no hacia el hombro) y baja hasta estirar el brazo. Sin girar el tronco.", "Remo con mancuernas en banco inclinado (pecho apoyado)": "Banco a 30-45°, pecho apoyado y pies en el suelo. Brazos colgando; tira de las dos mancuernas a la vez llevando los codos atrás y juntando omóplatos. La cabeza puede sobresalir del banco en neutro.", "Remo en T con apoyo de pecho": "Máquina de remo en T con almohadilla en el pecho. Igual que el remo con apoyo de pecho: pecho pegado, tira con los codos y no levantes el pecho de la almohadilla para mover más peso.", "Remo invertido en multipower (barra alta / pies elevados)": "Barra del multipower a la altura del ombligo (o más alta para hacerlo más fácil). Debajo, agarre algo más ancho que los hombros, cuerpo recto de talones a cabeza. Tira llevando el pecho a la barra y baja controlado. Más difícil: barra más baja o pies sobre un banco. Lastrado: disco sobre el abdomen.", "Remo en plancha (renegade row)": "Plancha con manos sobre mancuernas ligeras y pies separados. Rema una mancuerna sin que la cadera gire; alterna. Si la cadera se mueve mucho, abre más los pies o usa menos peso.", "Y, Y-T e Y-T-W en banco inclinado": "Pecho apoyado en un banco a 30-45°, mancuernas muy ligeras (0,5-3 kg) o sin peso. *Y: brazos en diagonal por encima de la cabeza, pulgares arriba. T: brazos en cruz. W:* codos doblados llevándolos atrás junto al cuerpo. Sube despacio, pausa 1-2 s, baja. Sin encoger hombros ni levantar la cabeza.", "Press con mancuernas en banco plano / inclinado": "Tumbado con los pies en el suelo, omóplatos ligeramente juntos y abajo. Mancuernas a la altura del pecho con codos a unos 45° del cuerpo; empuja hacia arriba juntándolas sin chocar. Baja controlado. Inclinado: banco a 30°. Para coger y dejar las mancuernas, apóyalas en los muslos y túmbate/levántate con ellas.", "Press de banca con barra (opcional)": "Ojos bajo la barra, agarre algo más ancho que los hombros, omóplatos juntos y abajo, pies firmes. Baja la barra a la parte baja del pecho con los codos a 45° y empuja. Siempre con los seguros puestos o con alguien que te ayude. Si te molestan los hombros, sigue con mancuernas.", "Landmine press (de rodillas / de pie)": "Barra con un extremo anclado en el suelo (landmine o esquina). Coge el otro extremo con una mano a la altura del hombro. Empuja hacia arriba y adelante siguiendo el arco natural de la barra, sin arquear la lumbar ni encoger el hombro. Es un empuje por encima de la cabeza mucho más amable para el cuello y el hombro que el press militar.", "Press militar sentado con mancuernas y respaldo": "Banco casi vertical con respaldo, espalda apoyada y costillas abajo. Mancuernas a la altura de las orejas con agarre neutro o semineutro; empuja hacia arriba sin bloquear ni encoger. Solo si el landmine press no te ha dado molestias de cuello; si no, quédate con el landmine.", "Paseo de granjero": "Una mancuerna o kettlebell pesada en cada mano. Camina erguido, hombros abajo y atrás sin forzar, mirada al frente, pasos cortos y controlados. No dejes que los hombros caigan hacia delante.", "Suitcase carry": "Igual, pero con peso *en una sola mano*. Mantén el tronco totalmente vertical, sin inclinarte hacia el lado del peso. Cambia de mano en cada vuelta. Excelente para la musculatura lateral de la columna.", "Paseo overhead unilateral": "Mancuerna o kettlebell ligera sostenida arriba con el brazo estirado y el bíceps junto a la oreja, sin encoger. Costillas cerradas (no arquees la lumbar). Camina despacio. Si notas el cuello o el hombro, bájala y haz suitcase carry.", "Turkish get-up (hasta media altura / completo)": "Empieza *sin peso o con un zapato encima del puño* hasta aprenderlo. Tumbado con la mancuerna arriba en el brazo estirado y la rodilla del mismo lado doblada. 1) Sube a apoyarte en el codo contrario; 2) a la mano; 3) levanta la cadera (hasta aquí es «media altura»); 4) pasa la pierna estirada por debajo hasta apoyar la rodilla; 5) endereza el tronco; 6) ponte de pie. Deshaz el camino. La mirada sigue al peso al principio. Despacio.", "Plancha frontal": "Antebrazos en el suelo, codos bajo los hombros, cuerpo recto de cabeza a talones. Aprieta glúteos y lleva las costillas hacia la pelvis. Si la lumbar se hunde, apoya las rodillas.", "Plancha con toque de hombro": "Plancha con brazos estirados y pies separados. Toca el hombro contrario con una mano alternando, sin que la cadera se balancee.", "Bird dog": "A cuatro patas, espalda neutra. Estira a la vez el brazo y la pierna contrarios hasta la horizontal, sin girar la cadera ni arquear la lumbar (imagina un vaso de agua sobre la zona lumbar). Pausa y vuelve. Con banda: banda entre la mano y el pie del mismo lado.", "Rueda abdominal de rodillas": "De rodillas, manos en la rueda bajo los hombros. Glúteos apretados y coxis metido. Rueda hacia delante solo hasta donde puedas sin que la lumbar se hunda (al principio, medio metro) y vuelve. Si notas la lumbar, cambia por plancha frontal.", "Negativas de dominada": "Sube a la posición alta de la dominada con un cajón o salto (barbilla por encima de la barra). Baja en 4 s controlando hasta colgar con los brazos estirados. Bájate del todo con los pies y repite.", "Dominadas (con banda / sin ayuda / con lastre)": "Igual que las asistidas: hombros activos al empezar, pecho hacia la barra, bajar hasta casi estirar. Con banda: banda elástica en la barra bajo una rodilla o un pie. Lastre: cinturón o mancuerna entre los pies, solo cuando hagas 5×5 limpias sin ayuda."}};
+const DOW = ['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+const DS = ['L','M','X','J','V','S','D'];
+const MON = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const GYMT = {A:'Espalda',B:'Piernas, glúteo y lumbar',C:'Torso y global'};
+const WARM = {A:'Chin tuck de pie ×8 · wall slides ×8 · W de pie ×10',B:'Puente de glúteo ×10 · dead bug ×6/lado · bisagra con pica ×8',C:'Protracción en cuadrupedia ×8 · wall slides ×8 · puente de glúteo ×10'};
+const DELOAD = [13,26,39,52];
+const LS = 'plan-espalda-v1';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// ---------- estado
+let S = {start:'2026-12-14', gym:{A:0,B:2,C:4}};
+let days = {};
+let sel = ymd(new Date());
+let mode = 'local';          // local | cargando | nube
+let dirty = new Set();
+try { const c = JSON.parse(localStorage.getItem(LS) || 'null'); if (c) { S = c.S || S; days = c.days || {}; } } catch (e) {}
+
+function ymd(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function parse(s){ const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); }
+function addDays(s, n){ const d = parse(s); d.setDate(d.getDate()+n); return ymd(d); }
+function dow(s){ return (parse(s).getDay()+6)%7; }
+function weekOf(s){ return Math.floor(Math.round((parse(s)-parse(S.start))/864e5)/7)+1; }
+function nice(s){ const d = parse(s); return DOW[dow(s)]+' '+d.getDate()+' '+MON[d.getMonth()]; }
+
+function monthOf(w){ const b=[4,8,13,17,21,26,30,34,39,43,47]; for (let i=0;i<b.length;i++) if (w<=b[i]) return i+1; return 12; }
+function gymLetter(s){ const d = dow(s); for (const k of 'ABC') if (+S.gym[k] === d) return k; return null; }
+function nightLetter(s){
+  const g = gymLetter(s); if (g) return g === 'B' ? 'D' : 'C';
+  let n = 0; for (let d=0; d<dow(s); d++) if (!Object.values(S.gym).map(Number).includes(d)) n++;
+  return n % 2 ? 'B' : 'A';
+}
+
+// prescripción de un ejercicio según la escalera de tiempo
+function presc(w, i, rx){
+  const m = rx.match(/^(\d+)×(.+)$/); if (!m) return {sets:1, tgt:rx};
+  let sets = +m[1]; const tgt = m[2];
+  if (DELOAD.includes(w)) sets = 2;
+  else if (w <= 6) {
+    if (i >= [4,5,6,6,6,7][w-1]) return null;
+    sets = w <= 3 ? 2 : (w === 4 ? (i < 3 ? 3 : 2) : 3);
+  }
+  return {sets, tgt};
+}
+
+function plan(s){
+  const w = weekOf(s);
+  if (w < 1 || w > 52) return {w, out:true};
+  const info = D.weeks[w-1], mo = monthOf(w), tbl = D.months[String(Math.min(mo, 11))];
+  const g = gymLetter(s), n = nightLetter(s), lv = w <= 13 ? 0 : w <= 26 ? 1 : 2;
+  let gym = null;
+  if (g) gym = {letter:g, ex: tbl.days[g].map((e,i) => ({...e, i, p: presc(w, i, e.rx)})).filter(e => e.p)};
+  const night = {letter:n, ...D.nights[n], lv};
+  return {w, info, mo, tbl, gym, night};
+}
+
+// ---------- registro del día
+function day(s){ return days[s] || (days[s] = {c:{}, s:{}, pain:'', note:''}); }
+function itemsOf(s){
+  const p = plan(s); if (p.out) return [];
+  const it = [];
+  if (p.gym) { it.push('wu'); p.gym.ex.forEach(e => { for (let k=0;k<e.p.sets;k++) it.push('g'+e.i+'_'+k); }); it.push('cd'); }
+  p.night.items.forEach((e,i) => it.push('n'+i));
+  return it;
+}
+function isDone(s, id){
+  const d = days[s]; if (!d) return false;
+  if (id[0] === 'g') { const [i,k] = id.slice(1).split('_'); return !!d.s['g'+i]?.sets?.[k]?.ok; }
+  return !!d.c[id];
+}
+function pct(s){ const it = itemsOf(s); if (!it.length) return 0; return it.filter(id => isDone(s,id)).length / it.length; }
+
+function lastFor(name, before){
+  const ks = Object.keys(days).filter(k => k < before).sort().reverse();
+  for (const k of ks) for (const v of Object.values(days[k].s || {}))
+    if (v.n === name && v.sets?.some(x => x.ok && (x.kg || x.r))) return {date:k, sets:v.sets.filter(x => x.ok)};
+  return null;
+}
+
+// ---------- guardado
+const timers = {};
+function save(s){
+  try { localStorage.setItem(LS, JSON.stringify({S, days})); } catch (e) {}
+  if (mode !== 'nube') { dirty.add(s); return; }
+  clearTimeout(timers[s]); timers[s] = setTimeout(() => push(s), 500);
+}
+const inflight = {};
+async function push(s){
+  if (inflight[s]) { inflight[s].again = true; return; }
+  inflight[s] = {again:false};
+  try {
+    const id = s === 'settings' ? 'settings' : 'd'+s;
+    await db.doc(col+'/'+id).set(s === 'settings' ? S : days[s]);
+    setStatus('Guardado en tu cuenta');
+  } catch (e) { setStatus('No se pudo guardar en la nube; queda guardado en este navegador.'); }
+  const again = inflight[s].again; delete inflight[s];
+  if (again) push(s);
+}
+function setStatus(t){ const el = document.getElementById('status'); if (el) el.textContent = t; lastStatus = t; }
+let lastStatus = 'Guardando solo en este navegador mientras conecta con tu cuenta…';
+
+// ---------- render: cabecera
+function renderHead(view){
+  const hd = document.getElementById('hd');
+  for (const t of ['hoy','progreso','ajustes']) document.getElementById('t-'+t).toggleAttribute('aria-current', t === view);
+  if (view !== 'hoy') { hd.innerHTML = '<div class="dayhead"><h1>'+(view === 'progreso' ? 'Tu progreso' : 'Ajustes')+'</h1></div>'; return; }
+  const p = plan(sel), today = ymd(new Date());
+  const monday = addDays(sel, -dow(sel));
+  let chips = '';
+  if (!p.out) {
+    chips += '<span class="chip">Semana '+p.w+' de 52</span><span class="chip">'+esc(p.info.ph)+'</span>';
+    if (p.gym) chips += '<span class="chip">Gimnasio '+p.gym.letter+' · '+esc(p.info.dur)+' · '+esc(p.info.rir)+'</span>';
+    chips += '<span class="chip">Noche '+p.night.letter+' · '+esc(p.info.lv)+'</span>';
+    chips += '<span class="chip">'+Math.round(pct(sel)*100)+' % hecho</span>';
+  }
+  const strip = [0,1,2,3,4,5,6].map(i => {
+    const s = addDays(monday, i), g = gymLetter(s);
+    return '<button type="button" data-go="'+s+'"'+(s===sel?' aria-current="date"':'')+' aria-label="'+esc(nice(s))+'"><b>'+DS[i]+(g?' · '+g:'')+'</b><span>'+parse(s).getDate()+'</span><i><u style="width:'+Math.round(pct(s)*100)+'%"></u></i></button>';
+  }).join('');
+  hd.innerHTML = '<div class="dayhead"><button class="nav" type="button" data-go="'+addDays(sel,-1)+'" aria-label="Día anterior">‹</button><h1>'+esc(nice(sel))+'</h1><button class="nav" type="button" data-go="'+addDays(sel,1)+'" aria-label="Día siguiente">›</button></div>'
+    + '<p class="sub">'+(p.out ? 'Fuera de las 52 semanas del plan' : esc(p.info.note || (p.gym ? 'Día de gimnasio: '+GYMT[p.gym.letter] : 'Día sin gimnasio: solo rutina de noche')))
+    + (sel !== today ? ' &nbsp;<button class="today-btn" type="button" data-go="'+today+'">Ir a hoy</button>' : '') + '</p>'
+    + '<div class="chips">'+chips+'</div><div class="strip">'+strip+'</div>';
+}
+
+// ---------- render: día
+function tick(id, on, label){ return '<button type="button" class="tick" data-t="'+id+'" aria-pressed="'+on+'" aria-label="'+esc(label)+'">✓</button>'; }
+function tech(tk){ return tk && D.tech[tk] ? '<details><summary>Cómo se hace</summary><p>'+esc(D.tech[tk])+'</p></details>' : ''; }
+function unitOf(t){ return /\bm\b|m\//.test(t) && !/min/.test(t) ? 'metros' : /\bs\b|s\//.test(t) ? 'seg' : 'reps'; }
+
+function renderDay(){
+  const p = plan(sel), d = day(sel), m = document.getElementById('main');
+  if (p.out) {
+    m.innerHTML = '<div class="off"><h2>'+(p.w < 1 ? 'El plan aún no ha empezado' : 'El plan de 52 semanas ya terminó')+'</h2><p>La semana 1 empieza el '+esc(nice(S.start))+'. Puedes cambiar la fecha de inicio en Ajustes.</p><a class="btn" href="#ajustes" style="display:inline-flex;align-items:center;text-decoration:none">Ir a ajustes</a></div>';
+    return;
+  }
+  let h = '';
+  if (p.gym) {
+    const g = p.gym;
+    h += '<section class="block"><div class="bh"><h2>Gimnasio '+g.letter+' – '+GYMT[g.letter]+'</h2><small>'+esc(p.info.dur)+' · '+esc(p.info.rir)+' · Mes '+Math.min(p.mo,12)+'</small></div>';
+    h += '<p class="intro">'+esc(p.mo === 12 ? 'Mes 12: repite el mes 11 eligiendo en cada posición la variante que mejor te haya sentado. '+(p.w===51?'Semana de test: en los ejercicios 1 y 2, una serie de 5 con el máximo peso con técnica limpia.':'') : p.tbl.intro)+'</p>';
+    h += '<div class="item"><div class="row">'+tick('wu', !!d.c.wu, 'Calentamiento hecho')+'<div class="nm"><strong>Calentamiento · 8 min</strong><span class="rx">5 min de bici o elíptica + '+esc(WARM[g.letter])+'</span></div></div></div>';
+    for (const e of g.ex) {
+      const key = 'g'+e.i, rec = d.s[key] || {n:e.name, sets:[]};
+      const n = Math.max(e.p.sets, rec.sets.length), last = lastFor(e.name, sel), unit = unitOf(e.p.tgt);
+      const lastKg = last?.sets?.find(x => x.kg)?.kg || '';
+      let sets = '';
+      for (let k=0;k<n;k++) {
+        const x = rec.sets[k] || {};
+        sets += '<div class="set"><em>'+(k+1)+'</em>'
+          + '<label><span>kg</span><input inputmode="decimal" data-f="kg" data-e="'+key+'" data-k="'+k+'" value="'+esc(x.kg)+'" placeholder="'+esc(lastKg)+'" aria-label="Kilos serie '+(k+1)+'"></label>'
+          + '<label><span>'+unit+'</span><input inputmode="decimal" data-f="r" data-e="'+key+'" data-k="'+k+'" value="'+esc(x.r)+'" placeholder="'+esc(e.p.tgt.match(/[\d,]+/)?.[0] || '')+'" aria-label="'+unit+' serie '+(k+1)+'"></label>'
+          + '<button type="button" class="tick" data-set="'+key+'" data-k="'+k+'" aria-pressed="'+!!x.ok+'" aria-label="Serie '+(k+1)+' hecha">✓</button></div>';
+      }
+      const lastTxt = last ? 'Última vez ('+esc(nice(last.date))+'): '+last.sets.map(x => esc((x.kg ? x.kg+' kg × ' : '')+(x.r || '–'))).join(' · ') : '';
+      h += '<div class="item"><div class="row"><span class="tick" aria-hidden="true" style="border:0;color:var(--mute);font-size:18px">'+(e.i+1)+'</span><div class="nm"><strong>'+esc(e.name)+'</strong><span class="rx"><b>'+e.p.sets+' × '+esc(e.p.tgt)+'</b>'+(e.p.sets !== +e.rx.split('×')[0] ? ' (tabla del mes: '+esc(e.rx)+')' : '')+'</span>'+tech(e.tk)+'</div></div>'
+        + '<div class="sets">'+sets+'</div>'+(lastTxt ? '<p class="last">'+lastTxt+'</p>' : '')
+        + '<button type="button" class="addset" data-add="'+key+'">+ añadir serie</button></div>';
+    }
+    h += '<div class="item"><div class="row">'+tick('cd', !!d.c.cd, 'Vuelta a la calma hecha')+'<div class="nm"><strong>Vuelta a la calma · 4-5 min</strong><span class="rx">'+(p.w >= 7 ? '5 min de cardio suave + ' : '')+'pectoral en marco de puerta y respiración diafragmática</span></div></div></div></section>';
+  }
+  const nt = p.night;
+  h += '<section class="block"><div class="bh"><h2>Noche '+nt.letter+' – '+esc(nt.title)+'</h2><small>10 min · nivel '+(nt.lv+1)+'</small></div>';
+  nt.items.forEach((e,i) => {
+    h += '<div class="item"><div class="row">'+tick('n'+i, !!d.c['n'+i], e.name+' hecho')+'<div class="nm"><strong>'+esc(e.name)+'</strong><span class="rx"><b>'+esc(e.lv[nt.lv])+'</b> · '+esc(e.t)+'</span>'+tech(e.tk)+'</div></div></div>';
+  });
+  h += '</section>';
+  h += '<section class="block"><div class="bh"><h2>Cómo te has sentido</h2></div><div class="extra" style="margin-top:12px">'
+    + '<label for="pain">Dolor de espalda o cuello (0-10)<select id="pain"><option value="">Sin anotar</option>'+[...Array(11).keys()].map(v => '<option'+(String(d.pain)===String(v)?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
+    + '<label for="note">Notas del día<textarea id="note" placeholder="Molestias, cambios de ejercicio, sensaciones…">'+esc(d.note)+'</textarea></label></div>'
+    + '<p class="intro">Semáforo: 0-3 sigue · 4-5 baja peso o recorrido · más de 5, hormigueo o dolor que baja por brazo o pierna: para ese ejercicio.</p></section>';
+  h += '<p class="status" id="status">'+esc(lastStatus)+'</p>';
+  m.innerHTML = h;
+}
+
+// ---------- render: progreso
+function renderProgress(){
+  const m = document.getElementById('main'), today = ymd(new Date());
+  const all = []; for (let i=0;i<364;i++) all.push(addDays(S.start, i));
+  const past = all.filter(s => s <= today);
+  const fullDays = past.filter(s => pct(s) >= .8).length;
+  const avg = arr => arr.length ? Math.round(arr.reduce((a,s) => a+pct(s), 0)/arr.length*100) : 0;
+  const last7 = past.slice(-7), last28 = past.slice(-28);
+  let streak = 0; for (let i=past.length-1;i>=0;i--) { if (pct(past[i]) >= .8) streak++; else if (past[i] !== today) break; }
+  const gymDone = past.filter(s => gymLetter(s) && pct(s) >= .5).length, gymTot = past.filter(s => gymLetter(s)).length;
+  let h = '<div class="stats">'
+    + '<div class="stat"><b>'+avg(last7)+' %</b><span>cumplimiento últimos 7 días</span></div>'
+    + '<div class="stat"><b>'+avg(last28)+' %</b><span>últimos 28 días</span></div>'
+    + '<div class="stat"><b>'+gymDone+' / '+gymTot+'</b><span>sesiones de gimnasio hechas</span></div>'
+    + '<div class="stat"><b>'+streak+'</b><span>días seguidos cumpliendo (≥80 %)</span></div></div>';
+  // historial por ejercicio
+  const names = new Set();
+  for (const d of Object.values(days)) for (const v of Object.values(d.s || {})) if (v.sets?.some(x => x.ok)) names.add(v.n);
+  const list = [...names].sort();
+  h += '<section class="block"><div class="bh"><h2>Pesos por ejercicio</h2></div>';
+  if (!list.length) h += '<p class="intro">Cuando marques series con kilos o repeticiones aparecerá aquí su evolución.</p>';
+  else {
+    h += '<label class="field" for="exsel" style="margin-top:12px">Ejercicio<select id="exsel">'+list.map(n => '<option'+(n===exSel?' selected':'')+'>'+esc(n)+'</option>').join('')+'</select></label><div id="exhist"></div>';
+  }
+  h += '</section>';
+  // semanas
+  const cw = weekOf(today);
+  h += '<section class="block"><div class="bh"><h2>Cumplimiento por semana</h2><small>toca una semana para abrirla</small></div>';
+  for (const wk of D.weeks) {
+    const ds = all.slice((wk.w-1)*7, wk.w*7), started = ds[0] <= today;
+    const v = started ? avg(ds.filter(s => s <= today)) : null;
+    h += '<button type="button" class="wk'+(wk.w===cw?' cur':'')+'" data-go="'+ds[0]+'"><span>S'+wk.w+'</span><span><span class="bar"><u style="width:'+(v||0)+'%"></u></span><small>'+esc(wk.ph)+' · '+esc(wk.dur)+'</small></span><em>'+(v===null?'–':v+' %')+'</em></button>';
+  }
+  h += '</section>';
+  m.innerHTML = h;
+  if (list.length) { if (!list.includes(exSel)) exSel = list[0]; document.getElementById('exsel').value = exSel; renderHist(); }
+}
+let exSel = '';
+function renderHist(){
+  const rows = [];
+  for (const k of Object.keys(days).sort()) for (const v of Object.values(days[k].s || {})) {
+    if (v.n !== exSel) continue;
+    const ok = v.sets.filter(x => x.ok); if (!ok.length) continue;
+    const kg = Math.max(0, ...ok.map(x => parseFloat(String(x.kg).replace(',','.')) || 0));
+    rows.push({k, ok, kg});
+  }
+  const el = document.getElementById('exhist');
+  let h = rows.some(r => r.kg) ? '<svg class="chart" id="chart" role="img" aria-label="Evolución del peso máximo"></svg>' : '';
+  h += '<div class="scroll"><table><thead><tr><th>Fecha</th><th>Series</th><th>Máx. kg</th></tr></thead><tbody>'
+    + rows.slice().reverse().map(r => '<tr><td>'+esc(nice(r.k))+'</td><td>'+r.ok.map(x => esc((x.kg ? x.kg+'×' : '')+(x.r||'–'))).join(' · ')+'</td><td>'+(r.kg||'–')+'</td></tr>').join('')
+    + '</tbody></table></div>';
+  el.innerHTML = h;
+  const svg = document.getElementById('chart');
+  if (svg) { const draw = () => drawChart(svg, rows.filter(r => r.kg)); draw(); chartObs.disconnect(); chartObs.observe(svg); chartDraw = draw; }
+}
+let chartDraw = null;
+const chartObs = new ResizeObserver(() => chartDraw && chartDraw());
+function drawChart(svg, pts){
+  const W = svg.clientWidth || 300, H = 170, pad = 28;
+  const max = Math.max(...pts.map(p => p.kg)), min = Math.min(...pts.map(p => p.kg));
+  const lo = Math.max(0, min - (max-min||5)*.2), hi = max + (max-min||5)*.2;
+  const x = i => pts.length === 1 ? W/2 : pad + i*(W-pad*2)/(pts.length-1);
+  const y = v => H - 22 - (v-lo)/(hi-lo)*(H-44);
+  const path = pts.map((p,i) => (i?'L':'M')+x(i).toFixed(1)+','+y(p.kg).toFixed(1)).join(' ');
+  svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  svg.innerHTML = '<line x1="0" x2="'+W+'" y1="'+(H-22)+'" y2="'+(H-22)+'" stroke="var(--line)"/>'
+    + '<path d="'+path+'" fill="none" stroke="var(--ok)" stroke-width="2.5"/>'
+    + pts.map((p,i) => '<circle cx="'+x(i)+'" cy="'+y(p.kg)+'" r="4" fill="var(--ok)"/>').join('')
+    + '<text x="'+x(pts.length-1)+'" y="'+(y(pts[pts.length-1].kg)-10)+'" text-anchor="end" fill="var(--ink)" font-size="13" font-weight="700">'+pts[pts.length-1].kg+' kg</text>'
+    + '<text x="0" y="'+(H-4)+'" fill="var(--mute)" font-size="12">'+esc(nice(pts[0].k))+'</text>'
+    + (pts.length > 1 ? '<text x="'+W+'" y="'+(H-4)+'" text-anchor="end" fill="var(--mute)" font-size="12">'+esc(nice(pts[pts.length-1].k))+'</text>' : '');
+}
+
+// ---------- render: ajustes
+function renderSettings(){
+  const opts = v => DOW.map((d,i) => '<option value="'+i+'"'+(+v===i?' selected':'')+'>'+d+'</option>').join('');
+  document.getElementById('main').innerHTML =
+    '<label class="field" for="start">Fecha de inicio (lunes de la semana 1)<input type="date" id="start" value="'+esc(S.start)+'"></label>'
+    + '<div class="field">Días de gimnasio<div class="gymdays">'
+    + ['A','B','C'].map(k => '<label for="gd'+k+'">Día '+k+' · '+GYMT[k]+'<select id="gd'+k+'" data-gd="'+k+'">'+opts(S.gym[k])+'</select></label>').join('')
+    + '</div><span class="intro" style="font-weight:400">Deja al menos un día libre entre dos sesiones. Las rutinas de noche se reparten solas: tras el día B toca la D, tras A y C la C, y el resto de días alternan A y B.</span></div>'
+    + '<div class="field">Copia de seguridad<span class="intro" style="font-weight:400">Copia todos tus registros como texto para guardarlos donde quieras.</span><div><button class="btn ghost" type="button" id="copy">Copiar mis datos</button> <span id="copied" class="intro"></span></div></div>'
+    + '<p class="status" id="status">'+esc(lastStatus)+'</p>';
+}
+
+// ---------- rutas
+function view(){ const h = location.hash.slice(1); return ['progreso','ajustes'].includes(h) ? h : 'hoy'; }
+function render(){ const v = view(); renderHead(v); if (v === 'hoy') renderDay(); else if (v === 'progreso') renderProgress(); else renderSettings(); }
+addEventListener('hashchange', () => { render(); scrollTo(0,0); });
+
+// ---------- eventos
+let tInt = null;
+function startRest(sec){
+  const t = document.getElementById('timer'), l = document.getElementById('tleft');
+  clearInterval(tInt); let left = sec; t.hidden = false;
+  const f = () => { l.textContent = 'Descanso '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0'); if (left-- <= 0) { clearInterval(tInt); l.textContent = '¡A por la siguiente serie!'; setTimeout(() => t.hidden = true, 4000); } };
+  f(); tInt = setInterval(f, 1000);
+}
+document.getElementById('tstop').addEventListener('click', () => { clearInterval(tInt); document.getElementById('timer').hidden = true; });
+
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  if (b.dataset.go) { sel = b.dataset.go; if (view() !== 'hoy') location.hash = 'hoy'; else { render(); } return; }
+  if (b.dataset.t) { const d = day(sel); d.c[b.dataset.t] = !d.c[b.dataset.t]; save(sel); b.setAttribute('aria-pressed', d.c[b.dataset.t]); renderHead('hoy'); return; }
+  if (b.dataset.set) {
+    const d = day(sel), key = b.dataset.set, k = +b.dataset.k, p = plan(sel);
+    const e = p.gym.ex.find(x => 'g'+x.i === key);
+    const rec = d.s[key] || (d.s[key] = {n:e.name, sets:[]});
+    while (rec.sets.length <= k) rec.sets.push({});
+    const x = rec.sets[k]; x.ok = !x.ok;
+    if (x.ok) {
+      const row = b.closest('.set');
+      const kgI = row.querySelector('[data-f=kg]'), rI = row.querySelector('[data-f=r]');
+      if (!x.kg && kgI.placeholder) { x.kg = kgI.placeholder; kgI.value = x.kg; }
+      if (!x.r && rI.placeholder) { x.r = rI.placeholder; rI.value = x.r; }
+      if (k < Math.max(e.p.sets, rec.sets.length) - 1) startRest(p.w >= 27 && e.i < 2 ? 120 : 90);
+    }
+    b.setAttribute('aria-pressed', x.ok); save(sel); renderHead('hoy'); return;
+  }
+  if (b.dataset.add) {
+    const d = day(sel), key = b.dataset.add, p = plan(sel), e = p.gym.ex.find(x => 'g'+x.i === key);
+    const rec = d.s[key] || (d.s[key] = {n:e.name, sets:[]});
+    while (rec.sets.length < e.p.sets) rec.sets.push({});
+    rec.sets.push({}); save(sel); renderDay(); return;
+  }
+  if (b.id === 'copy') {
+    navigator.clipboard.writeText(JSON.stringify({ajustes:S, dias:days}, null, 1))
+      .then(() => document.getElementById('copied').textContent = 'Copiado.')
+      .catch(() => document.getElementById('copied').textContent = 'Este visor no permite copiar.');
+  }
+});
+document.addEventListener('input', ev => {
+  const t = ev.target;
+  if (t.dataset.f) {
+    const d = day(sel), key = t.dataset.e, k = +t.dataset.k, e = plan(sel).gym.ex.find(x => 'g'+x.i === key);
+    const rec = d.s[key] || (d.s[key] = {n:e.name, sets:[]});
+    while (rec.sets.length <= k) rec.sets.push({});
+    rec.sets[k][t.dataset.f] = t.value.trim(); save(sel);
+  } else if (t.id === 'note') { day(sel).note = t.value; save(sel); }
+});
+document.addEventListener('change', ev => {
+  const t = ev.target;
+  if (t.id === 'pain') { day(sel).pain = t.value; save(sel); }
+  else if (t.id === 'start' && t.value) { S.start = t.value; save('settings'); }
+  else if (t.dataset.gd) { S.gym[t.dataset.gd] = +t.value; save('settings'); }
+  else if (t.id === 'exsel') { exSel = t.value; renderHist(); }
+});
+
+render();
+
+// ---------- conexión con la cuenta (datos privados por persona)
+let db = null, col = '';
+(async () => {
+  try {
+    if (!window.claude?.use) return;
+    db = await claude.use('db'); const user = await claude.use('user');
+    if (!db || !user) { setStatus('Guardando solo en este navegador.'); return; }
+    col = 'data/users/' + await user.id();
+    mode = 'cargando';
+    let first = true;
+    const fail = setTimeout(() => { if (first) { mode = 'local'; setStatus('No se pudo conectar con tu cuenta; guardando en este navegador.'); } }, 10000);
+    db.collection(col).onSnapshot(snap => {
+      if (snap.metadata?.fromCache && first) return;
+      clearTimeout(fail);
+      let changed = false;
+      for (const doc of snap.docs) {
+        const id = doc.id, v = JSON.parse(JSON.stringify(doc.data()));
+        if (id === 'settings') { if (!dirty.has('settings') && JSON.stringify(S) !== JSON.stringify(v)) { S = v; changed = true; } }
+        else if (id[0] === 'd') { const k = id.slice(1); if (!dirty.has(k) && JSON.stringify(days[k]) !== JSON.stringify(v)) { days[k] = v; changed = true; } }
+      }
+      if (first) {
+        first = false; mode = 'nube';
+        for (const k of dirty) push(k);
+        dirty.clear();
+        setStatus('Conectado: tus registros se guardan en tu cuenta.');
+      }
+      try { localStorage.setItem(LS, JSON.stringify({S, days})); } catch (e) {}
+      const a = document.activeElement;
+      if (changed && !(a && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) render();
+    }, () => { mode = 'local'; setStatus('No se pudo leer tu cuenta; guardando en este navegador.'); });
+  } catch (e) { mode = 'local'; setStatus('Guardando solo en este navegador.'); }
+})();
+}
+</script>
+</body>
+</html>
