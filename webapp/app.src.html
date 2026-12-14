@@ -371,6 +371,7 @@ function renderSettings(){
     + ['A','B','C'].map(k => '<label for="gd'+k+'">Día '+k+' · '+GYMT[k]+'<select id="gd'+k+'" data-gd="'+k+'">'+opts(S.gym[k])+'</select></label>').join('')
     + '</div><span class="intro" style="font-weight:400">Deja al menos un día libre entre dos sesiones. Las rutinas de noche se reparten solas: tras el día B toca la D, tras A y C la C, y el resto de días alternan A y B.</span></div>'
     + '<div class="field">Copia de seguridad<span class="intro" style="font-weight:400">Copia todos tus registros como texto para guardarlos donde quieras.</span><div><button class="btn ghost" type="button" id="copy">Copiar mis datos</button> <span id="copied" class="intro"></span></div></div>'
+    + '<div class="field"><label for="imp">Importar datos</label><span class="intro" style="font-weight:400">Pega aquí una copia hecha con «Copiar mis datos» en otro dispositivo. Se juntan con lo que ya tengas; si un mismo día está en los dos, gana la copia pegada.</span><textarea id="imp" placeholder="{&quot;ajustes&quot;: …}"></textarea><div><button class="btn ghost" type="button" id="doimp">Importar</button> <span id="impmsg" class="intro"></span></div></div>'
     + '<p class="status" id="status">'+esc(lastStatus)+'</p>';
 }
 
@@ -414,6 +415,18 @@ document.addEventListener('click', ev => {
     while (rec.sets.length < e.p.sets) rec.sets.push({});
     rec.sets.push({}); save(sel); renderDay(); return;
   }
+  if (b.id === 'doimp') {
+    const msg = document.getElementById('impmsg');
+    try {
+      const o = JSON.parse(document.getElementById('imp').value);
+      if (!o || typeof o.dias !== 'object') throw 0;
+      if (o.ajustes?.start) { S = o.ajustes; save('settings'); }
+      let n = 0;
+      for (const [k, v] of Object.entries(o.dias)) if (/^\d{4}-\d\d-\d\d$/.test(k) && v && typeof v === 'object') { days[k] = {c:v.c||{}, s:v.s||{}, pain:v.pain??'', note:v.note??''}; save(k); n++; }
+      msg.textContent = 'Días importados: '+n+'.'; document.getElementById('imp').value = '';
+    } catch (e) { msg.textContent = 'No parece una copia válida de esta app.'; }
+    return;
+  }
   if (b.id === 'copy') {
     navigator.clipboard.writeText(JSON.stringify({ajustes:S, dias:days}, null, 1))
       .then(() => document.getElementById('copied').textContent = 'Copiado.')
@@ -443,7 +456,7 @@ render();
 let db = null, col = '';
 (async () => {
   try {
-    if (!window.claude?.use) return;
+    if (!window.claude?.use) { setStatus('Tus registros se guardan solo en este navegador. Usa «Copiar mis datos» en Ajustes para tener una copia o pasarlos a otro dispositivo.'); return; }
     db = await claude.use('db'); const user = await claude.use('user');
     if (!db || !user) { setStatus('Guardando solo en este navegador.'); return; }
     col = 'data/users/' + await user.id();

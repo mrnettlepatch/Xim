@@ -21,4 +21,6 @@ cd webapp && python3 build.py
 
 La página guarda los registros con la base de datos de los artefactos de Claude. Si no está disponible, los guarda en el `localStorage` del navegador.
 
+En GitHub Pages la raíz (`index.html`) redirige a `webapp/`. Allí los registros se guardan solo en el navegador de cada dispositivo. Para pasarlos de uno a otro, usa «Copiar mis datos» e «Importar datos» en Ajustes.
+
 > No es consejo médico. Ante hormigueo, pérdida de fuerza, mareos o dolor que va a más, consulta a un profesional.
