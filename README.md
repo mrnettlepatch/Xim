@@ -1,4 +1,4 @@
-# Plan de espalda y gimnasio
+# Xim
 
 Plan anual de 52 semanas para cuidar la espalda (cervicales, hombros, zona dorsal y lumbar) con tres días de gimnasio y una rutina de 10 minutos cada noche, más una webapp para seguirlo día a día.
 
