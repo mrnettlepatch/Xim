@@ -17,7 +17,8 @@ cd webapp && python3 build.py
 ```
 
 - `build_data.py` lee el plan en Markdown y produce `data.json`.
-- `build.py` incrusta esos datos en `app.src.html` y escribe `index.html`.
+- `figures.js` dibuja en SVG las ilustraciones por fases de cada ejercicio que se ven en «Cómo se hace».
+- `build.py` incrusta los datos y las ilustraciones en `app.src.html` y escribe `index.html`.
 
 La página guarda los registros con la base de datos de los artefactos de Claude. Si no está disponible, los guarda en el `localStorage` del navegador.
 

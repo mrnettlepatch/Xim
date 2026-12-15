@@ -9,7 +9,7 @@ md = (root.parent / "plan-anual-espalda-gimnasio.md").read_text(encoding="utf-8"
 tech_part = md.split("## 4. Cómo hacer cada ejercicio")[1].split("## 5.")[0]
 tech = {}
 for m in re.finditer(r"^\*\*(.+?)\.\*\* (.+)$", tech_part, re.M):
-    tech[m.group(1)] = re.sub(r"\*(.+?)\*", r"\1", m.group(2)).replace("**", "")
+    tech[m.group(1)] = m.group(2).replace("*", "")
 
 def rows(table_text):
     out = []

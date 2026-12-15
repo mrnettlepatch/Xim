@@ -11,7 +11,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#11141b,#eef0f4);--mute:light-dark(#5b6170,#9aa1b0);
 --band:light-dark(#1f4fd1,#173a9c);--bandink:#fff;--panel:light-dark(#f1efea,#181c24);--line:light-dark(#dcd8d0,#2a303c);
---acc:#ff5a36;--ok:light-dark(#1f4fd1,#7fa2ff);--okbg:light-dark(#e6ecfb,#1a2547)}
+--acc:#ff5a36;--fig:light-dark(#1d2433,#e6eaf2);--fig2:light-dark(#9aa3b5,#5d6678);--eq:light-dark(#cdc6ba,#3c4352);--ok:light-dark(#1f4fd1,#7fa2ff);--okbg:light-dark(#e6ecfb,#1a2547)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -54,6 +54,11 @@ section.block{margin-bottom:26px}
 .nm .rx b{color:var(--ink)}
 details{margin-top:6px}
 summary{color:var(--ok);font-size:14px;font-weight:600;cursor:pointer;min-height:28px;display:inline-flex;align-items:center}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px}
+figure{margin:0;background:var(--panel);border-radius:10px;padding:6px 6px 8px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:13px;line-height:1.35;color:var(--ink);padding:4px 4px 0}
+figcaption b{color:var(--acc)}
 details p{margin:6px 0 0;font-size:15px;background:var(--panel);padding:10px 12px;border-radius:8px}
 .sets{display:grid;gap:6px;margin:10px 0 0 56px}
 .set{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr) 44px;gap:6px;align-items:center}
@@ -112,6 +117,9 @@ svg.chart{width:100%;height:170px;display:block;margin:8px 0 14px}
 </header>
 <main class="wrap" id="main"><p>Cargando el plan…</p></main>
 <div class="timer" id="timer" hidden><span id="tleft">Descanso 1:30</span><button id="tstop" type="button">Saltar</button></div>
+<script>
+/*FIGS*/
+</script>
 <script>
 {
 const D = /*DATA*/null;
@@ -248,7 +256,7 @@ function renderHead(view){
 
 // ---------- render: día
 function tick(id, on, label){ return '<button type="button" class="tick" data-t="'+id+'" aria-pressed="'+on+'" aria-label="'+esc(label)+'">✓</button>'; }
-function tech(tk){ return tk && D.tech[tk] ? '<details><summary>Cómo se hace</summary><p>'+esc(D.tech[tk])+'</p></details>' : ''; }
+function tech(tk){ return tk && D.tech[tk] ? '<details><summary>Cómo se hace</summary>'+FIG.html(tk)+'<p>'+esc(D.tech[tk])+'</p></details>' : ''; }
 function unitOf(t){ return /\bm\b|m\//.test(t) && !/min/.test(t) ? 'metros' : /\bs\b|s\//.test(t) ? 'seg' : 'reps'; }
 
 function renderDay(){
