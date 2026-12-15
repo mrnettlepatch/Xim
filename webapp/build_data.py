@@ -19,33 +19,50 @@ def rows(table_text):
         out.append([c.strip() for c in line.strip("|").split("|")])
     return out[1:]  # sin cabecera
 
-# --- meses de gimnasio
+# --- bloques de gimnasio (el 4 no tiene tabla: repite el 3)
+def clean(t):
+    return t.replace("*", "").strip()
+
 months = {}
-for m in re.finditer(r"#### Mes (\d+) · ([^\n]+)\n(.*?)(?=\n####|\n## |\Z)", md, re.S):
+block4 = []
+for m in re.finditer(r"#### Bloque (\d+) · ([^\n]+)\n(.*?)(?=\n####|\n## |\Z)", md, re.S):
     n = int(m.group(1))
-    if n == 12:
-        continue
     body = m.group(3)
+    if "| #" not in body:
+        block4 = [clean(l[2:]) for l in body.strip().splitlines() if l.startswith("- ")]
+        continue
     table = body[body.index("| #"):]
     table = table[: table.index("\n\n")] if "\n\n" in table else table
-    intro = body[: body.index("| #")].strip()
+    intro = " ".join(clean(l[2:]) for l in body[: body.index("| #")].strip().splitlines() if l.startswith("- "))
     days = {"A": [], "B": [], "C": []}
     for r in rows(table):
+        slot = int(r[0]) - 1
         for key, cell in zip("ABC", r[1:4]):
-            name, _, rx = cell.rpartition(" · ")
-            days[key].append({"name": name, "rx": rx})
-    months[n] = {"title": m.group(2).split(" (")[0], "head": m.group(2), "intro": intro, "days": days}
+            for part in re.split(r" \+ (?=[A-ZÁÉÍÓÚ])", cell):
+                name, _, rx = part.rpartition(" · ")
+                days[key].append({"name": clean(name), "rx": rx.strip(), "slot": slot})
+    months[n] = {"title": m.group(2).split(" (")[0], "head": clean(m.group(2)), "intro": intro, "days": days}
+
+base = re.search(r"### Base diaria – ([^(\n]+)\(([^)]+)\)\n\n(.+?)\n", md)
+base = {"name": base.group(1).strip(), "when": base.group(2), "text": clean(base.group(3))}
 
 # --- rutinas de noche
 nights = {}
 for m in re.finditer(r"### Noche ([ABCD]) – ([^(\n]+)\(([^)]+)\)\n\n(.*?)(?=\n### |\n> |\n---)", md, re.S):
     items = []
     for r in rows(m.group(4)):
-        items.append({"name": r[1], "lv": [r[2], r[3], r[4]], "t": r[5]})
+        items.append({"name": clean(r[1]), "lv": [r[2], r[3], r[4]], "t": r[5]})
     nights[m.group(1)] = {"title": m.group(2).strip(), "items": items}
 
 # --- emparejar cada nombre con su nota de técnica
 ALIAS = [
+    (r"^Coherencia", "Coherencia cardíaca + convergencia ocular"),
+    (r"^Descarga de masetero", "Descarga de masetero y apertura mandibular"),
+    (r"^Tracción muy suave del ECM", "Tracción suave del ECM"),
+    (r"^Deslizamiento de masetero", "Deslizamiento de masetero y descarga suboccipital"),
+    (r"^Elevaciones laterales", "Elevaciones laterales en máquina o polea"),
+    (r"^Curl de bíceps", "Curl de bíceps (máquina, predicador, banco inclinado o martillo)"),
+    (r"^Extensión de tríceps", "Extensión de tríceps en polea"),
     (r"^Respiración diafragmática", "Respiración diafragmática en supino"),
     (r"^Chin tuck", "Chin tuck (retracción cervical)"),
     (r"^Extensión torácica", "Extensión torácica sobre toalla o foam roller"),
@@ -91,7 +108,7 @@ ALIAS = [
     (r"^Y en polea", "Y en polea baja"),
     (r"^Pájaros", "Pájaros en máquina (contractora inversa) / en polea cruzada"),
     (r"^Y(-T(-W)?)? en banco|^Y en banco", "Y, Y-T e Y-T-W en banco inclinado"),
-    (r"^Press de pecho en máquina", "Press de pecho en máquina"),
+    (r"^Press de pecho", "Press de pecho en máquina"),
     (r"^Press de hombro", "Press de hombro en máquina (agarre neutro)"),
     (r"^Push-up plus", "Push-up plus en pared / de rodillas"),
     (r"^Prensa", "Prensa de piernas (y a una pierna)"),
@@ -143,8 +160,9 @@ for mo in months.values():
 for n in nights.values():
     for e in n["items"]:
         e["tk"] = tkey(e["name"])
+base["tk"] = tkey(base["name"])
 
-if len(months) != 11 or len(nights) != 4:
+if len(months) != 3 or len(nights) != 4:
     missing.append(f"meses={len(months)} noches={len(nights)}")
 if missing:
     print("\n".join(sorted(set(missing))))
@@ -153,13 +171,15 @@ if missing:
 weeks = []
 cal = md.split("### Visión general")[1].split("### Ejercicios de gimnasio")[0]
 for r in rows(cal):
-    clean = [c.replace("**", "") for c in r]
-    weeks.append({"w": int(clean[0]), "ph": clean[1], "dur": clean[2], "rir": clean[3], "lv": clean[4], "note": clean[5]})
+    cl = [c.replace("**", "") for c in r]
+    weeks.append({"w": int(cl[0]), "ph": cl[1], "dur": cl[2], "rir": cl[3], "lv": cl[4], "note": cl[5]})
 if len(weeks) != 52:
     print("semanas:", len(weeks)); sys.exit(1)
 
 used = {e["tk"] for mo in months.values() for d in mo["days"].values() for e in d}
-used |= {e["tk"] for n in nights.values() for e in n["items"]}
-data = {"months": months, "nights": nights, "weeks": weeks, "tech": {k: v for k, v in tech.items() if k in used}}
+used |= {e["tk"] for n in nights.values() for e in n["items"]} | {base["tk"]}
+unused = [k for k in tech if k not in used]
+print("notas sin usar:", unused)
+data = {"months": months, "nights": nights, "weeks": weeks, "base": base, "block4": block4, "tech": {k: v for k, v in tech.items() if k in used}}
 (root / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 print("ok", len(data["tech"]), "notas,", sum(len(d) for mo in months.values() for d in mo["days"].values()), "ejercicios de gimnasio")

@@ -4,7 +4,7 @@ Plan anual de 52 semanas para cuidar la espalda (cervicales, hombros, zona dorsa
 
 ## Contenido
 
-- [`plan-anual-espalda-gimnasio.md`](plan-anual-espalda-gimnasio.md): el plan completo. Calendario de 52 semanas, ejercicios de gimnasio por mes, rutinas de noche por niveles y notas de técnica de cada ejercicio.
+- [`plan-anual-espalda-gimnasio.md`](plan-anual-espalda-gimnasio.md): el plan completo. Calendario de 52 semanas, 4 bloques de ejercicios de gimnasio, rutinas de noche por niveles, hábito diario del fisio y notas de técnica de cada ejercicio.
 - [`fisioterapia-espalda-resumen.md`](fisioterapia-espalda-resumen.md): resumen de los ejercicios de fisioterapia guardados que sirven de base a las rutinas de noche.
 - [`webapp/`](webapp): app de seguimiento diario. Permite marcar los ejercicios hechos y apuntar kilos y repeticiones, y muestra el progreso.
 

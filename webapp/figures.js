@@ -193,7 +193,7 @@ E['W y Y en prono'] = {v:'front', tr:'hn',
 E['Wall angels / wall slides'] = {v:'front', tr:'hn',
   f:[fst({a1:[-88,-178], c:'Brazos en W contra la pared, lumbar apoyada'}), fst({a1:[-155,-160], c:'Desliza a Y sin encoger los hombros y vuelve'})]};
 E['Isométrico cervical frontal'] = {
-  f:[st({a1:{to: J => add(J.hd, [11, 0]), b:-1}, pr: J => [['ar', add(J.hd, [26, 0]), add(J.hd, [14, 0])], ['tx', 150, 40, '30 % de fuerza, 6 s']], c:'Palma en la frente: empuja sin que la cabeza se mueva'})]};
+  f:[st({a1:{to: J => add(J.hd, [11, 0]), b:-1}, pr: J => [['ar', add(J.hd, [26, 0]), add(J.hd, [14, 0])], ['tx', 158, 40, '10-15 %, 6 s']], c:'Palma en la frente: empuja sin que la cabeza se mueva'})]};
 E['Rodillas al pecho y balanceo lateral'] = {tr:'kn',
   f:[sup({c:'Boca arriba, rodillas dobladas'}), sup({l1:[-150,120], a1:{to:'kn', b:-1}, c:'Abraza las rodillas hacia el pecho y suelta; luego déjalas caer a un lado y al otro'})]};
 E['Descompresión en prono (esfinge)'] = {
@@ -378,6 +378,30 @@ E['Negativas de dominada'] = {tr:'sh', pr: () => [['ln', [60,-14], [140,-14], 4]
   f:[hang(-4, 'Arriba (barbilla sobre la barra) con ayuda del cajón', {l1:[6,6]}), hang(36, 'Baja en 4 s hasta colgar con los brazos estirados', {l1:[6,6]})]};
 E['Dominadas (con banda / sin ayuda / con lastre)'] = {tr:'sh', pr: () => [['ln', [60,-14], [140,-14], 4]],
   f:[hang(36, 'Colgado, hombros activos', {l1:[10,-20]}), hang(-4, 'Pecho hacia la barra; baja hasta casi estirar', {l1:[10,-20]})]};
+
+// --- versión 2: hábito del fisio, mandíbula y ECM, hombro lateral y brazos
+const sitS = o => seat({hip:[86,112], l1:{to:[124,148], b:1}, ...o});
+E['Coherencia cardíaca + convergencia ocular'] = {tr:'hn', pr: () => seatPad(86,112),
+  f:[sitS({a1:{to: J => add(J.hd, [50,2]), b:1}, pr: J => [['tx', 160, 20, 'inhala 5 s']], c:'Dedo a la altura de los ojos, brazo estirado, cabeza quieta'}),
+     sitS({a1:{to: J => add(J.hd, [16,2]), b:-1}, pr: J => [['tx', 160, 20, 'exhala 5 s']], c:'Acércalo al entrecejo siguiéndolo con los ojos y vuelve a alejarlo'})]};
+const jaw = (dy, c, extra) => sitS({a1:{to: J => add(J.hd, [5, dy]), b:-1}, pr: () => seatPad(86,112), c, ...extra});
+E['Descarga de masetero y apertura mandibular'] = {tr:'hn',
+  f:[jaw(-2, 'Dedos sobre la mejilla, encima del masetero'), jaw(9, 'Desliza hacia abajo con presión suave', {noar:1}),
+     sitS({pr: J => [...seatPad(86,112), ['ar', add(J.hd, [11,4]), add(J.hd, [11,16])], ['tx', 160, 20, 'lengua en el paladar']], c:'Abre la boca despacio y en línea recta; cierra sin apretar'})]};
+E['Tracción suave del ECM'] = {
+  f:[sitS({n:-8, a1:{to: J => add(J.sh, [3,-6]), b:-1}, a2:{to: J => add(J.hd, [-3,-9]), b:-1},
+     pr: J => [...seatPad(86,112), ['ar', add(J.hd, [-16,6]), add(J.hd, [-16,-10])]], c:'Pinza suave en el lateral del cuello y lleva la oreja hacia arriba'})]};
+E['Deslizamiento de masetero y descarga suboccipital'] = {
+  f:[jaw(9, 'Primero 20-30 s de deslizamiento del masetero'),
+     sup({hip:[100,144], l1:[150,25], n:-6, a1:{to: J => add(J.hd, [-4,8]), b:-1}, pr: () => [['tx', 90, 100, 'suelta el peso de la cabeza']], c:'Boca arriba, base del cráneo sobre las yemas de los dedos'})]};
+E['Elevaciones laterales en máquina o polea'] = {v:'front', tr:['hn','hn2'],
+  f:[fst({a1:[-14,-8], c:'Brazos a los lados, escápulas un poco abajo'}), fst({a1:[-86,-80], c:'Sube hasta la altura del hombro sin encoger el trapecio'})]};
+const curl = (fa, c) => sitS({hip:[70,112], t:6, a1:[52, fa], pr: J => [['ln', add(J.sh, [2,12]), add(J.el, [-2,9]), 7], ['ln', add(J.el, [-4,12]), [J.el[0]-4, 112], 3], ['db', J.hn]], c});
+E['Curl de bíceps (máquina, predicador, banco inclinado o martillo)'] = {tr:'hn', pr: () => seatPad(70,112),
+  f:[curl(62, 'Brazo apoyado en la almohadilla, codo casi estirado'), curl(168, 'Sube sin mover el codo ni adelantar el hombro; baja en 2-3 s')]};
+const tri = (fa, c) => st({hip:[92,76], t:10, l1:[-6,0], l2:[8,0], a1:[-4, fa], pr: J => [['rc', 150, 4, 10, 146], ['cb', [150,12], J.hn]], c});
+E['Extensión de tríceps en polea'] = {tr:'hn',
+  f:[tri(150, 'Codos pegados, antebrazos algo por encima de la horizontal'), tri(6, 'Estira los codos hacia los muslos sin moverlos')]};
 
 function html(key){
   const ex = E[key]; if (!ex) return '';

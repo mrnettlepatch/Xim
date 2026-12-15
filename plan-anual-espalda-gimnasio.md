@@ -1,9 +1,21 @@
-# Plan anual de espalda + gimnasio (52 semanas)
+# Plan anual de espalda, cuello y volumen (52 semanas)
 
-**Creado:** 14 de diciembre de 2026
-**Base:** tus ejercicios guardados en [fisioterapia-espalda-resumen.md](fisioterapia-espalda-resumen.md) para las rutinas de noche, más 3 días de gimnasio que empiezan fáciles, en máquinas, y se complican mes a mes.
+**Versión 2:** 15 de diciembre de 2026. Aplica la [propuesta de actualización](propuesta-actualizacion-rutina.md) sobre la versión del 14 de diciembre.
+**Base:** tus ejercicios guardados en [fisioterapia-espalda-resumen.md](fisioterapia-espalda-resumen.md) y la pauta de tu fisio. Son 3 días de gimnasio para ganar volumen de forma equilibrada sin cargar el cuello, una rutina de noche de 10-12 minutos y un hábito diario de 3-5 minutos.
 
-> No es consejo médico. Si tienes hormigueo o pérdida de fuerza en brazos o piernas, mareos al mover el cuello, dolor que te despierta por la noche o dolor que va a más semana tras semana, consulta a un fisioterapeuta o médico antes de seguir. Si un ejercicio concreto te molesta, sáltalo o usa la alternativa indicada en el apartado de técnica.
+> No es consejo médico ni fisioterapéutico. Tu patrón principal combina cervicales, mandíbula, ECM (esternocleidomastoideo) y dolor hacia los ojos, muy ligado al ordenador y al estrés. Aún no usas férula: si te despiertas con la mandíbula cargada o aprietas los dientes por la noche, conviene valorarlo con un dentista o con un fisioterapeuta especialista en ATM (articulación de la mandíbula), en paralelo al gimnasio. Si tienes hormigueo o pérdida de fuerza en brazos o piernas, mareos al mover el cuello, dolor que te despierta o dolor que va a más, consulta antes de seguir.
+
+### Qué cambia respecto a la versión 1
+
+| Área | Versión 1 | Versión 2 |
+|---|---|---|
+| Enfoque | Rehabilitación + fuerza general | **Hipertrofia equilibrada + salud cervical y lumbar** |
+| Esfuerzo al empezar | 12 semanas a RIR 3-4 | RIR 3-4 solo semanas 1-3; desde la semana 4, RIR 2-3 |
+| Cambios de ejercicios | Cada 4 semanas | **4 bloques de 12-13 semanas** con base estable para progresar en pesos |
+| Grupos musculares | Mucha espalda, poco pecho, sin hombro lateral ni brazos | Espalda, espalda baja, pecho, piernas, hombro lateral y posterior y brazos |
+| Cuello, mandíbula y ECM | Sin consignas de mandíbula; Turkish get-up, paseo overhead, multipower y dominadas al límite | Reglas de mandíbula y respiración, fuera los ejercicios de riesgo cervical, prioridad a máquinas con apoyo |
+| Noches | Sin trabajo de mandíbula; isométrico cervical al 30 % | Hábito diario del fisio, bloque de mandíbula y ECM, isométrico al 10-15 % |
+| Cardio | 5 min al final | Zona 2 estructurada: hasta 12-15 min tras la sesión |
 
 ---
 
@@ -11,97 +23,134 @@
 
 ### Semana tipo
 
-| Día | Gimnasio | Rutina de noche (10 min) |
-|---|---|---|
-| **Lunes** | **Día A – Espalda** (+ hombro posterior y core) | **Noche C** – Hombros, escápulas y descarga |
-| Martes | Descanso (paseo si puedes) | **Noche A** – Cuello y espalda alta |
-| **Miércoles** | **Día B – Piernas, glúteo y zona lumbar** (+ core) | **Noche D** – Movilidad general y relajación |
-| Jueves | Descanso | **Noche B** – Lumbar y pelvis |
-| **Viernes** | **Día C – Torso y cuerpo completo** | **Noche C** – Hombros, escápulas y descarga |
-| Sábado | Paseo de 30-45 min (opcional) | **Noche A** – Cuello y espalda alta |
-| Domingo | Descanso | **Noche B** – Lumbar y pelvis |
+| Día | Gimnasio | Cardio | Rutina de noche (10-12 min) |
+|---|---|---|---|
+| **Lunes** | **Día A – Espalda, pecho y brazo** | Zona 2 al final | **Noche C** – Hombros, escápulas y descarga ATM |
+| Martes | Descanso | Paseo 25-40 min (opcional) | **Noche A** – Cuello, mandíbula y espalda alta |
+| **Miércoles** | **Día B – Pierna, espalda baja y core** | Zona 2 al final | **Noche D** – Movilidad general y relajación |
+| Jueves | Descanso | Paseo 25-40 min (opcional) | **Noche B** – Lumbar y pelvis |
+| **Viernes** | **Día C – Cuerpo completo** | Zona 2 al final | **Noche C** – Hombros, escápulas y descarga ATM |
+| Sábado | Descanso activo | Paseo o bici suave 30-45 min (opcional) | **Noche A** – Cuello, mandíbula y espalda alta |
+| Domingo | Descanso | — | **Noche B** – Lumbar y pelvis |
 
 - Si cambias los días de gimnasio, deja **al menos un día libre entre dos sesiones**.
+- **Todos los días:** el hábito del fisio (coherencia cardíaca + convergencia ocular, 3-5 min). Lo ideal es hacerlo al cerrar el ordenador o como primer paso de la rutina de noche.
+- **Micro-pausa anti-ordenador (opcional, 90 s, 2 veces al día):** 5 respiraciones diafragmáticas lentas, 6 retracciones interescapulares suaves y soltar la mandíbula con la lengua en el paladar.
 - Si un día no puedes hacer la rutina de noche, no la recuperes doblando la siguiente: simplemente sigue.
-- En el Día A la espalda se trabaja directamente; en los días B y C también hay remo, *face pull* o core, así que la espalda se toca los tres días.
 
-### Ejercicios fijos del Día A
+### Reglas de oro en el gimnasio (cuello, mandíbula y ECM)
 
-**Jalón al pecho, un remo e hiperextensiones de tronco en banco** están en el Día A todos los meses, porque ya los haces habitualmente. Lo que cambia de un mes a otro es el agarre, el tipo de remo, las series y las repeticiones. Si ya mueves más peso del que marca el RIR del mes, no bajes de golpe: usa el peso que te deje cumplir ese RIR con buena técnica.
+Aplícalas en **todas** las series, sobre todo cuando suba el peso:
+
+1. **Mandíbula suelta al hacer fuerza:** lengua apoyada en el paladar y dientes ligeramente separados. Si necesitas apretar los dientes para mover el peso, la carga es excesiva o la serie ha terminado.
+2. **Sin Valsalva agresiva:** exhala de forma controlada durante el esfuerzo, como soplando por una pajita.
+3. **Cuello neutro siempre:** no adelantes la barbilla en jalones, remos, curls ni extensiones de tríceps. Imagina que alargas la coronilla hacia arriba.
+4. **Hombros lejos de las orejas:** en elevaciones laterales, remos, face pull y presses, empieza bajando ligeramente las escápulas.
+5. **Estabilidad antes que ego:** usa máquinas con apoyo de pecho, respaldo firme y poleas. Con más estabilidad externa consigues más estímulo con menos tensión refleja en el cuello.
+
+### Ejercicios que salen del plan
+
+| Ejercicio | Sustituto | Por qué |
+|---|---|---|
+| Turkish get-up | Face pull, Y-T-W, plancha lateral | Mirar la pesa arriba bajo carga dispara los suboccipitales y el dolor ocular |
+| Paseo overhead unilateral | Landmine press controlado, Pallof press | Alto riesgo de sobrecarga cervical y del trapecio superior |
+| Sentadilla en multipower (barra sobre el trapecio) | Prensa inclinada, prensa hack o sentadilla péndulo | Evita la compresión directa sobre C7 y el trapecio superior |
+| Negativas de dominada y dominadas a RIR 1 | Jalón al pecho y dominadas asistidas con RIR 2 o más | Cerca del fallo se adelanta la cabeza y se dispara el ECM |
+| Paseo de granjero y suitcase carry muy pesados | Pallof press, plancha lateral, agarre moderado | Mucho peso colgando irrita el trapecio superior y el elevador de la escápula |
+| Press militar vertical estricto | Press de hombro en máquina (agarre neutro, respaldo a 75-80°) o landmine press | Menos compresión cervical y menos trapecio superior |
 
 ### Estructura de cada sesión de gimnasio
 
-1. **Calentamiento (8 min):** 5 min de bici estática o elíptica suave + 3 min de activación (ver cada día).
-2. **Bloque principal:** los ejercicios del mes, en el orden de la tabla.
-3. **Core / correctivo:** el último ejercicio de cada tabla.
-4. **Vuelta a la calma (4-5 min):** 2-3 ejercicios de las rutinas de noche C o D (por ejemplo pectoral en marco de puerta y respiración).
+1. **Calentamiento (6-8 min):** 4-5 min de bici estática o elíptica suave (espalda recta, mandíbula suelta) + 2-3 min de activación según el día.
+2. **Bloque principal:** los ejercicios del bloque, en el orden de la tabla.
+3. **Cardio zona 2 al final** (desde la semana 5) y 1-2 min de respiración con la mandíbula suelta.
 
-**Activación según el día (3 min, sin descanso):**
-- **Día A:** chin tuck de pie ×8 · wall slides ×8 · W de pie con banda o sin peso ×10.
-- **Día B:** puente de glúteo ×10 · dead bug ×6 por lado · bisagra de cadera con pica ×8.
-- **Día C:** protracción en cuadrupedia ×8 · wall slides ×8 · puente de glúteo ×10.
+**Activación según el día:**
+- **Día A:** chin tuck suave de pie ×6 · wall slides ×8 · retracciones escapulares con banda ×10.
+- **Día B:** puente de glúteo ×10 · dead bug ×5 por lado · bisagra de cadera sin peso ×8.
+- **Día C:** protracción en cuadrupedia o en pared ×8 · wall slides ×8 · 1 serie ligera de aproximación del primer ejercicio.
 
-### Escalera de tiempo: de 30 a 60 minutos (+5 min por semana)
+### Escalera de tiempo: de 30 a 65-70 minutos
 
-Durante las 7 primeras semanas la sesión crece 5 minutos cada semana. Los números (1, 2, 3...) se refieren a la posición del ejercicio en la tabla del mes en curso.
+Durante las 8 primeras semanas la sesión crece unos 5 minutos cada semana. Los números (1, 2, 3...) se refieren a la posición del ejercicio en la tabla del bloque.
 
-| Semana | Duración | Qué haces |
-|---|---|---|
-| 1 | **30 min** | Calentamiento + ejercicios 1-4 a **2 series** + vuelta a la calma |
-| 2 | **35 min** | Añades el ejercicio 5 (2 series) |
-| 3 | **40 min** | Añades el ejercicio 6 (2 series) |
-| 4 | **45 min** | Los ejercicios 1-3 pasan a **3 series** |
-| 5 | **50 min** | Todos los ejercicios 1-6 a **3 series** |
-| 6 | **55 min** | Añades el ejercicio 7 (core/correctivo, 3 series) |
-| 7 en adelante | **60 min** | Sesión completa + 5 min de cardio suave al final (elíptica, bici o cinta inclinada caminando) |
+| Semana | Duración | Qué haces | Esfuerzo | Cardio zona 2 al final |
+|---|---|---|---|---|
+| 1 | **30 min** | Calentamiento + ejercicios 1-4 a **2 series** | RIR 4 | — |
+| 2 | **35 min** | Añades el ejercicio 5 (2 series) | RIR 3-4 | — |
+| 3 | **40 min** | Añades el ejercicio 6 (2 series) | RIR 3 | — |
+| 4 | **45 min** | Los ejercicios 1-3 pasan a **3 series** | RIR 2-3 | — |
+| 5 | **50 min** | Todos los ejercicios 1-6 a **3 series** | RIR 2-3 | 5 min suave |
+| 6 | **55 min** | Entra el ejercicio 7 | RIR 2-3 | 5 min suave |
+| 7 | **60 min** | Sesión completa (1-7) | RIR 2 | 10 min |
+| 8 en adelante | **65-70 min** | Sesión completa (1-7) | RIR 2 (1-2 desde el bloque 2) | **12-15 min** (o 10 min + un paseo extra en un día libre) |
 
-- Si una semana te ha costado mucho o has faltado, **repite esa semana** en vez de subir.
-- Si a partir de la semana 7 no te da la hora, quita la última serie del último ejercicio principal antes que el calentamiento o la vuelta a la calma.
-- **Semanas de descarga (13, 26, 39 y 52):** mismos ejercicios, **2 series** cada uno, pesos cómodos, unos 45 min. Sirven para que el cuerpo asimile y la espalda descanse.
+- **Regla de hábito:** si una semana solo puedes ir 2 días o te cuesta mucho, **repite esa semana** antes de subir el tiempo.
+- **Cardio zona 2 sin cargar el cuello:** cinta caminando con inclinación del 4-8 % a ritmo alegre, **sin agarrarte y sin mirar el móvil hacia abajo**; o elíptica suave, o bici estática erguida. Intensidad que te deje hablar en frases cortas (aproximadamente 65-75 % de la frecuencia cardíaca máxima).
+- **Semanas de descarga (13, 26, 39 y 52):** mismos ejercicios a **2 series**, RIR 4, unos 45 min.
 
 ### Cuánto peso usar: RIR (repeticiones en reserva)
 
-**RIR** = cuántas repeticiones más podrías haber hecho con buena técnica al terminar la serie.
-- **RIR 4:** muy cómodo; terminas sabiendo que podías hacer 4 más.
-- **RIR 3:** cómodo pero ya notas el esfuerzo.
-- **RIR 2:** exigente; las 2 últimas repeticiones cuestan.
-- **RIR 1:** muy exigente. Solo en algunos ejercicios a partir del mes 9 y nunca si la técnica se rompe.
+**RIR** = cuántas repeticiones más podrías haber hecho con buena técnica (y sin apretar la mandíbula) al terminar la serie.
+- **RIR 4:** muy cómodo. **RIR 3:** cómodo, ya notas el esfuerzo. **RIR 2:** exigente; las 2 últimas cuestan. **RIR 1:** muy exigente, solo con técnica impecable.
 
-**Cómo subir de peso (doble progresión):** cada ejercicio tiene un rango (por ejemplo 3×10-12). Empieza con un peso que te deje hacer la cifra baja con el RIR del mes. Cuando consigas la cifra alta en **todas** las series con ese RIR, sube el peso mínimo posible en la siguiente sesión y vuelve a la cifra baja.
+**Doble progresión:** cada ejercicio tiene un rango (por ejemplo 3×10-12). Empieza con un peso que te deje hacer la cifra baja con el RIR marcado. Cuando llegues a la cifra alta en **todas** las series con ese RIR y buena técnica, sube el peso mínimo posible en la siguiente sesión y vuelve a la cifra baja. Por eso los ejercicios se mantienen 12 semanas seguidas.
 
-**Descanso entre series:** 60-90 s en los meses 1-6; 90-120 s en los ejercicios grandes (peso muerto, sentadilla, dominadas, press) a partir del mes 7.
+**Descanso entre series:** 90-120 s en los ejercicios principales (1-3) y 60-90 s en los accesorios (4-7).
 
-**Apunta** en el móvil cada sesión: ejercicio, peso, series × repeticiones. Sin registro no sabrás cuándo subir.
+**Apunta** en la app o en el móvil cada sesión: ejercicio, peso, series × repeticiones.
+
+### Volumen semanal objetivo (una vez completada la escalera)
+
+| Grupo muscular | Series por semana | Días | Nota |
+|---|---|---|---|
+| Espalda (dorsal y espalda alta) | 12-14 | 2-3 | Remos con apoyo de pecho y jalones controlados |
+| Espalda baja y cadena posterior | 8-10 | 2-3 | Hiperextensiones a 45°, peso muerto rumano, hip thrust, curl femoral |
+| Pecho | 6-8 | 2 | Máquinas y mancuernas con respaldo estable |
+| Cuádriceps | 6-8 | 2 | Prensa, hack o péndulo, extensión de cuádriceps |
+| Hombro lateral | 6 | 2 | Polea o máquina, sin encoger el trapecio |
+| Hombro posterior y escápulas | 6 | 2 | Face pull y pájaros en máquina |
+| Bíceps | 4-6 | 2 | Banco inclinado, predicador o máquina (apoyo total) |
+| Tríceps | 4-6 | 2 | Polea con cuerda o barra, cuello neutro |
+| Core y estabilidad | 4-6 | 2-3 | Dead bug, plancha lateral, Pallof press |
 
 ### Semáforo de dolor durante el ejercicio
 
 - **0-3 de 10 (verde):** sigue.
-- **4-5 (ámbar):** baja el peso, reduce el recorrido o cambia a la alternativa indicada en la técnica.
-- **Más de 5, dolor punzante, que baja por el brazo o la pierna, u hormigueo (rojo):** para ese ejercicio ese día.
-- Si al día siguiente estás peor que antes de entrenar, la siguiente sesión hazla a RIR 4 y sin el ejercicio sospechoso.
+- **4-5 (ámbar):** baja el peso, reduce el recorrido o cambia a la alternativa del apartado 5.
+- **Más de 5, dolor punzante, que baja por el brazo o la pierna, hormigueo, dolor hacia los ojos o mandíbula que se carga (rojo):** para ese ejercicio ese día.
+- Si al día siguiente estás peor que antes de entrenar, haz la siguiente sesión a RIR 4 y sin el ejercicio sospechoso.
 
 ---
 
-## 2. Rutinas de noche (10 minutos)
+## 2. Rutinas de noche (10-12 minutos)
 
-Todas salen de tus guardados. Hay tres niveles de dificultad:
+Todas salen de tus guardados y de la pauta de tu fisio. Hay tres niveles de dificultad:
 
 - **Nivel 1:** semanas 1-13
 - **Nivel 2:** semanas 14-26
 - **Nivel 3:** semanas 27-52
 
-Haz los ejercicios en el orden de la tabla, despacio y respirando. Las indicaciones de técnica están en el [apartado 4](#4-cómo-hacer-cada-ejercicio).
+Haz los ejercicios en el orden de la tabla, despacio, respirando y con la mandíbula suelta. Las indicaciones de técnica están en el [apartado 4](#4-cómo-hacer-cada-ejercicio).
 
-### Noche A – Cuello y espalda alta (martes y sábado)
+### Base diaria – Coherencia cardíaca + convergencia ocular (todos los días, 3-5 min)
+
+Es la pauta de tu fisio. Sentado erguido o tumbado, cabeza quieta, hombros relajados y lengua en el paladar. Respira unos 5 s dentro y 5 s fuera (unas 6 respiraciones por minuto) mientras acercas y alejas un dedo hacia el entrecejo siguiéndolo con la mirada. Hazlo al cerrar el ordenador o como primer paso de la rutina de noche; si ya lo hiciste al acabar de trabajar, por la noche bastan 1-2 min de respiración suave. Si notas mareo, presión ocular fuerte o dolor de cabeza, haz menos repeticiones o acorta el recorrido.
+
+### Noche A – Cuello, mandíbula y espalda alta (martes y sábado)
 
 | # | Ejercicio | Nivel 1 | Nivel 2 | Nivel 3 | ≈ Tiempo |
 |---|---|---|---|---|---|
-| 1 | Respiración diafragmática en supino (pies en silla) | 6 respiraciones, exhalar 6-8 s | 8 resp., exhalar 8-10 s | 8 resp., exhalar 10 s + pausa 2 s con lengua en el paladar | 1,5 min |
-| 2 | Chin tuck tumbado (toalla bajo el cuello) | 2×8, aguantar 4 s | 3×8, aguantar 5 s | 3×8×5 s + 1×8 de pie contra la pared | 2 min |
-| 3 | Extensión torácica sobre toalla o foam roller | 2×6, aguantar 5 s | 2×8×5 s | 3 alturas × 4 oscilaciones + 1×8×5 s | 2 min |
-| 4 | W y Y en prono | W: 2×8×3 s | W 2×8 + Y 1×8 (3 s) | W 2×8 + Y 2×8 (3 s) | 2 min |
-| 5 | Wall angels / wall slides | 1×10 lentas | 2×12 | 2×15 con apriete de 2 s arriba | 1,5 min |
-| 6 | Isométrico cervical frontal | 3×6 s al 30 % | 5×6 s al 30 % | 5×6 s frente + 3×6 s cada lado | 1 min |
+| 1 | Respiración diafragmática en supino (pies en silla, lengua en el paladar) | 6 respiraciones, exhalar 6-8 s | 8 resp., exhalar 8-10 s | 8 resp., exhalar 10 s + pausa 2 s | 1,5 min |
+| 2 | Descarga de masetero + apertura mandibular controlada | 45 s de masaje suave + 6 aperturas lentas | 60 s + 8 aperturas | 60 s + 8 aperturas | 1,5 min |
+| 3 | Tracción muy suave del ECM (o pinza suave de trapecio) | 30 s por lado | 40 s por lado | 45 s por lado | 1,5 min |
+| 4 | Chin tuck tumbado (toalla bajo el cuello) | 2×8, aguantar 4 s | 3×8, aguantar 5 s | 3×8×5 s + 1×8 de pie contra la pared | 2 min |
+| 5 | Extensión torácica sobre toalla o foam roller | 2×6, aguantar 5 s | 2×8×5 s | 3 alturas × 4 oscilaciones | 2 min |
+| 6 | W y Y en prono (o wall slides) | W: 2×8×3 s | W 2×8 + Y 1×8 (3 s) | W 2×8 + Y 2×8 (3 s) | 2 min |
+| 7 | Isométrico cervical frontal muy suave | 3×6 s al 10-15 % | 4×6 s al 15 % | 4×6 s frente + 3×6 s cada lado, suave | 1 min |
+
+- En el chin tuck, palpa el ECM con los dedos: debe quedarse blando (trabajan los flexores profundos, no el ECM).
+- El isométrico es mucho más suave que en la versión 1: si notas tensión en el ECM o en la mandíbula, baja la fuerza.
 
 ### Noche B – Lumbar y pelvis (jueves y domingo)
 
@@ -115,17 +164,17 @@ Haz los ejercicios en el orden de la tabla, despacio y respirando. Las indicacio
 | 6 | Plancha lateral | Rodillas dobladas 2×10 s por lado | Rodillas dobladas 3×15 s | Piernas rectas 3×20 s | 1,5 min |
 | 7 | Estiramiento de piramidal/glúteo tumbado | 30 s por lado | 30 s por lado | 45 s por lado | 1 min |
 
-### Noche C – Hombros, escápulas y descarga (lunes y viernes, días de gimnasio)
+### Noche C – Hombros, escápulas y descarga ATM (lunes y viernes, días de gimnasio)
 
 | # | Ejercicio | Nivel 1 | Nivel 2 | Nivel 3 | ≈ Tiempo |
 |---|---|---|---|---|---|
 | 1 | Liberación del pectoral menor con pelota | 45 s por lado | 60 s por lado | 60 s por lado | 1,5-2 min |
-| 2 | Protracción en cuadrupedia (serrato) | 2×6, pausa 3 s | 3×8, pausa 3 s | 3×8 + push-up plus en pared ×8 | 1,5 min |
+| 2 | Protracción en cuadrupedia (serrato) | 2×6, pausa 3 s | 3×8, pausa 3 s | 3×8, pausa 3 s | 1,5 min |
 | 3 | Retracción interescapular de pie («coger un lápiz») | 1×15 | 2×15 | 2×20 con banda elástica | 1,5 min |
-| 4 | Liberación de cápsula posterior tumbado de lado | 2×30 s en el lado rígido | 2×30 s | 2×30 s + 1×30 s el otro lado | 1,5 min |
-| 5 | Deslizamiento neural de brazo (suave) | 5 por lado | 8 por lado | 10 por lado | 1 min |
+| 4 | Liberación de cápsula posterior tumbado de lado | 2×30 s en el lado rígido | 2×30 s | 2×30 s | 1,5 min |
+| 5 | Deslizamiento de masetero + descarga suboccipital (o deslizamiento neural si hay tirantez hacia el brazo) | 45 s | 60 s | 60 s | 1 min |
 | 6 | Pectoral en marco de puerta (dos alturas) | 15 s cada altura y lado | 20 s | 30 s | 1,5 min |
-| 7 | Respiración diafragmática final | 5 respiraciones | 5 respiraciones | 5 respiraciones | 1 min |
+| 7 | Respiración diafragmática final (mandíbula suelta) | 5 respiraciones | 6 respiraciones | 6 respiraciones | 1 min |
 
 ### Noche D – Movilidad general y relajación (miércoles, tras pierna)
 
@@ -139,7 +188,7 @@ Haz los ejercicios en el orden de la tabla, despacio y respirando. Las indicacio
 | 6 | Chin tuck de pie | 1×8×3 s | 1×10×3 s | 1×10×5 s | 1 min |
 | 7 | Respiración diafragmática en supino | 6 respiraciones | 8 respiraciones | 8 respiraciones | 1,5 min |
 
-> **Sobre estirar el cuello:** tus guardados se contradicen. El plan prioriza control y fuerza (chin tuck, isométricos, W/Y) sobre estiramientos pasivos de la nuca. Si un estiramiento suave de oreja al hombro te alivia, puedes añadirlo al final, pero sin tirar fuerte con la mano.
+> **Sobre estirar el cuello:** tus guardados se contradicen. El plan prioriza control y fuerza suave (chin tuck, isométricos, W/Y) y descarga de mandíbula y ECM sobre los estiramientos pasivos fuertes de la nuca.
 
 ---
 
@@ -147,214 +196,117 @@ Haz los ejercicios en el orden de la tabla, despacio y respirando. Las indicacio
 
 ### Visión general
 
-| Semana | Mes / fase | Gimnasio | Esfuerzo | Noche | Nota |
+| Semana | Bloque | Gimnasio | Esfuerzo | Noche | Nota |
 |---|---|---|---|---|---|
-| 1 | Mes 1 · Adaptación | 30 min | RIR 4 | Nivel 1 | Aprende las máquinas, ajusta asientos, apunta pesos |
-| 2 | Mes 1 | 35 min | RIR 4 | Nivel 1 | +1 ejercicio |
-| 3 | Mes 1 | 40 min | RIR 4 | Nivel 1 | +1 ejercicio |
-| 4 | Mes 1 | 45 min | RIR 4 | Nivel 1 | 3 series en los 3 primeros |
-| 5 | Mes 2 · Adaptación II | 50 min | RIR 3-4 | Nivel 1 | Ejercicios nuevos del mes 2, todo a 3 series |
-| 6 | Mes 2 | 55 min | RIR 3-4 | Nivel 1 | Entra el core al final |
-| 7 | Mes 2 | **60 min** | RIR 3-4 | Nivel 1 | Ya estás en la hora |
-| 8 | Mes 2 | 60 min | RIR 3-4 | Nivel 1 | |
-| 9 | Mes 3 · Primeras mancuernas | 60 min | RIR 3 | Nivel 1 | Mancuernas ligeras y bisagra de cadera |
-| 10 | Mes 3 | 60 min | RIR 3 | Nivel 1 | |
-| 11 | Mes 3 | 60 min | RIR 3 | Nivel 1 | |
-| 12 | Mes 3 | 60 min | RIR 3 | Nivel 1 | |
-| 13 | **Descarga** | 45 min | RIR 4 | Nivel 1 | 2 series por ejercicio. Repite los auto-tests de postura del resumen |
-| 14 | Mes 4 · Base de fuerza | 60 min | RIR 3 | **Nivel 2** | Dominadas asistidas, goblet squat |
-| 15 | Mes 4 | 60 min | RIR 3 | Nivel 2 | |
-| 16 | Mes 4 | 60 min | RIR 3 | Nivel 2 | |
-| 17 | Mes 4 | 60 min | RIR 3 | Nivel 2 | |
-| 18 | Mes 5 · Base de fuerza II | 60 min | RIR 2-3 | Nivel 2 | Hip thrust con barra, remo invertido |
-| 19 | Mes 5 | 60 min | RIR 2-3 | Nivel 2 | |
-| 20 | Mes 5 | 60 min | RIR 2-3 | Nivel 2 | |
-| 21 | Mes 5 | 60 min | RIR 2-3 | Nivel 2 | |
-| 22 | Mes 6 · Unilateral | 60 min | RIR 2-3 | Nivel 2 | Búlgara, landmine, paseo overhead |
-| 23 | Mes 6 | 60 min | RIR 2-3 | Nivel 2 | |
-| 24 | Mes 6 | 60 min | RIR 2-3 | Nivel 2 | |
-| 25 | Mes 6 | 60 min | RIR 2-3 | Nivel 2 | |
-| 26 | **Descarga** | 45 min | RIR 4 | Nivel 2 | Mitad del año: compara tus pesos con los de la semana 1 |
-| 27 | Mes 7 · Fuerza | 60 min | RIR 2 | **Nivel 3** | Peso muerto con barra hexagonal, negativas de dominada |
-| 28 | Mes 7 | 60 min | RIR 2 | Nivel 3 | |
-| 29 | Mes 7 | 60 min | RIR 2 | Nivel 3 | |
-| 30 | Mes 7 | 60 min | RIR 2 | Nivel 3 | |
-| 31 | Mes 8 · Fuerza II | 60 min | RIR 2 | Nivel 3 | Más series en los básicos |
-| 32 | Mes 8 | 60 min | RIR 2 | Nivel 3 | |
-| 33 | Mes 8 | 60 min | RIR 2 | Nivel 3 | |
-| 34 | Mes 8 | 60 min | RIR 2 | Nivel 3 | |
-| 35 | Mes 9 · Fuerza III | 60 min | RIR 1-2 | Nivel 3 | Dominadas con menos ayuda, Turkish get-up |
-| 36 | Mes 9 | 60 min | RIR 1-2 | Nivel 3 | |
-| 37 | Mes 9 | 60 min | RIR 1-2 | Nivel 3 | |
-| 38 | Mes 9 | 60 min | RIR 1-2 | Nivel 3 | |
-| 39 | **Descarga** | 45 min | RIR 4 | Nivel 3 | 2 series, pesos cómodos |
-| 40 | Mes 10 · Fuerza completa | 60 min | RIR 1-2 | Nivel 3 | Press sentado con mancuernas (si el cuello lo tolera) |
-| 41 | Mes 10 | 60 min | RIR 1-2 | Nivel 3 | |
-| 42 | Mes 10 | 60 min | RIR 1-2 | Nivel 3 | |
-| 43 | Mes 10 | 60 min | RIR 1-2 | Nivel 3 | |
-| 44 | Mes 11 · Pico | 60 min | RIR 1-2 | Nivel 3 | Menos repeticiones, más peso en los básicos |
-| 45 | Mes 11 | 60 min | RIR 1-2 | Nivel 3 | |
-| 46 | Mes 11 | 60 min | RIR 1-2 | Nivel 3 | |
-| 47 | Mes 11 | 60 min | RIR 1-2 | Nivel 3 | |
-| 48 | Mes 12 · Consolidación | 60 min | RIR 2 | Nivel 3 | Tus ejercicios favoritos de los meses 9-11 |
-| 49 | Mes 12 | 60 min | RIR 2 | Nivel 3 | |
-| 50 | Mes 12 | 60 min | RIR 2 | Nivel 3 | |
-| 51 | **Semana de test** | 60 min | RIR 1 | Nivel 3 | Registra tus marcas (ver mes 12) |
-| 52 | **Descarga** | 45 min | RIR 4 | Nivel 3 | Revisa el año y prepara el siguiente |
+| 1 | Bloque 1 · Hábito y base | 30 min | RIR 4 | Nivel 1 | Aprende las máquinas, ajusta asientos, apunta pesos |
+| 2 | Bloque 1 · Hábito y base | 35 min | RIR 3-4 | Nivel 1 | +1 ejercicio |
+| 3 | Bloque 1 · Hábito y base | 40 min | RIR 3 | Nivel 1 | +1 ejercicio |
+| 4 | Bloque 1 · Hábito y base | 45 min | RIR 2-3 | Nivel 1 | 3 series en los 3 primeros |
+| 5 | Bloque 1 · Hábito y base | 50 min | RIR 2-3 | Nivel 1 | Todo a 3 series + 5 min de cardio suave |
+| 6 | Bloque 1 · Hábito y base | 55 min | RIR 2-3 | Nivel 1 | Entra el ejercicio 7 + 5 min de cardio suave |
+| 7 | Bloque 1 · Hábito y base | 60 min | RIR 2 | Nivel 1 | Sesión completa + 10 min de zona 2 |
+| 8 | Bloque 1 · Hábito y base | 65-70 min | RIR 2-3 | Nivel 1 | Sesión completa + 12-15 min de zona 2 |
+| 9 | Bloque 1 · Hábito y base | 65-70 min | RIR 2-3 | Nivel 1 | Doble progresión: sube peso al llegar al tope del rango |
+| 10 | Bloque 1 · Hábito y base | 65-70 min | RIR 2-3 | Nivel 1 | |
+| 11 | Bloque 1 · Hábito y base | 65-70 min | RIR 2-3 | Nivel 1 | |
+| 12 | Bloque 1 · Hábito y base | 65-70 min | RIR 2-3 | Nivel 1 | |
+| 13 | Descarga | 45 min | RIR 4 | Nivel 1 | 2 series por ejercicio. Repite los auto-tests de postura del resumen |
+| 14 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | Entran el peso muerto rumano y las primeras mancuernas |
+| 15 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 16 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 17 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 18 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 19 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 20 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 21 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 22 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 23 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 24 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 25 | Bloque 2 · Hipertrofia I | 65-70 min | RIR 2 (aislamientos 1-2) | Nivel 2 | |
+| 26 | Descarga | 45 min | RIR 4 | Nivel 2 | Mitad del año: compara tus pesos con los de la semana 4 |
+| 27 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | 4 series en el ejercicio 1 |
+| 28 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 29 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 30 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 31 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 32 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 33 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 34 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 35 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 36 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 37 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 38 | Bloque 3 · Hipertrofia II | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 39 | Descarga | 45 min | RIR 4 | Nivel 3 | 2 series, pesos cómodos |
+| 40 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | Estructura del bloque 3 con tus variantes favoritas |
+| 41 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 42 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 43 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 44 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 45 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 46 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 47 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 48 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 49 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 50 | Bloque 4 · Consolidación | 65-70 min | RIR 1-2 | Nivel 3 | |
+| 51 | Semana de evaluación | 65-70 min | RIR 1 | Nivel 3 | Mejor marca limpia a 8 repeticiones en los ejercicios 1 y 2 (ver bloque 4) |
+| 52 | Descarga | 45 min | RIR 4 | Nivel 3 | Revisa el año y prepara el siguiente |
 
-### Ejercicios de gimnasio por mes
+### Ejercicios de gimnasio por bloque
 
-En todas las tablas el **último ejercicio (7)** es el de core o correctivo. «/lado» = por lado o por brazo.
+Cada bloque mantiene los mismos ejercicios durante 12 semanas (+ descarga) para que puedas progresar de verdad con la doble progresión. En todas las tablas el **último ejercicio (7)** es de brazo, hombro lateral o core. «/lado» = por lado o por brazo. Cuando una casilla tiene dos ejercicios unidos con «+», haz los dos.
 
 ---
 
-#### Mes 1 · Adaptación (semanas 1-4) — solo máquinas y poleas · RIR 4 · 12-15 repeticiones
+#### Bloque 1 · Hábito, técnica y base de hipertrofia (semanas 1-13) — máquinas y poleas
 
-Objetivo: aprender a ajustar las máquinas, moverte sin dolor y crear el hábito. Pesos claramente fáciles. Sigue la escalera de tiempo.
+- RIR: semanas 1-3 a RIR 3-4, semanas 4-12 a RIR 2-3; semana 13 de descarga (2 series, RIR 4).
+- Objetivo: consolidar los 3 días semanales, llegar a 60-65 min sin brotes cervicales y dominar el rango de 10-15 repeticiones con la mandíbula relajada.
 
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
+| # | Día A – Espalda, pecho y brazo | Día B – Pierna, espalda baja y core | Día C – Cuerpo completo |
 |---|---|---|---|
-| 1 | Jalón al pecho, agarre neutro · 3×12 | Prensa de piernas · 3×12 | Press de pecho en máquina · 3×12 |
-| 2 | Remo en máquina con apoyo de pecho · 3×12 | Curl femoral sentado · 3×12 | Remo en polea baja, agarre neutro · 3×12 |
-| 3 | Face pull en polea con cuerda · 3×15 | Hip thrust en máquina (o puente en suelo) · 3×12 | Prensa de piernas · 3×12 |
-| 4 | Hiperextensión a 45°, recorrido corto, sin peso · 3×10 | Abductores en máquina · 3×15 | Face pull en polea · 3×15 |
-| 5 | Pullover en polea alta, brazos rectos · 3×12 | Extensión de cuádriceps · 3×12 | Push-up plus en pared · 3×10 |
-| 6 | Rotación externa en polea · 3×12/lado | Gemelos en prensa · 3×15 | Curl femoral tumbado · 3×12 |
-| 7 | Dead bug · 3×6/lado | Plancha lateral con rodillas · 3×15 s/lado | Bird dog · 3×6/lado |
+| 1 | Jalón al pecho, agarre neutro · 3×10-12 | Prensa de piernas · 3×10-12 | Press de pecho inclinado en máquina · 3×10-12 |
+| 2 | Remo en máquina con apoyo de pecho · 3×10-12 | Curl femoral sentado · 3×10-12 | Remo en polea baja, agarre neutro · 3×10-12 |
+| 3 | Press de pecho en máquina (plano) · 3×10-12 | Hip thrust en máquina, pausa 1-2 s · 3×10-12 | Extensión de cuádriceps · 3×12-15 |
+| 4 | Hiperextensión a 45°, sin peso y espalda neutra · 3×10-12 | Extensión de cuádriceps · 3×12-15 | Elevaciones laterales en máquina o polea · 3×12-15 |
+| 5 | Face pull en polea con cuerda, ligero · 3×15 | Abductores en máquina · 2×15 + Gemelos en prensa · 3×12-15 | Pájaros en máquina (contractora inversa) · 3×12-15 |
+| 6 | Curl de bíceps en máquina o predicador · 2-3×10-12 | Hiperextensión a 45°, recorrido controlado · 2-3×10-12 | Extensión de tríceps en polea con cuerda · 2-3×12-15 |
+| 7 | Elevaciones laterales en polea, unilateral · 3×12-15/lado | Dead bug · 3×6-8/lado | Plancha lateral (rodillas o recta) · 3×15-20 s/lado |
 
-#### Mes 2 · Adaptación II (semanas 5-8) — máquinas + primeros gestos libres · RIR 3-4 · 10-12 repeticiones
+#### Bloque 2 · Hipertrofia I (semanas 14-26) — más estabilidad, primeras mancuernas y bisagra
 
-Objetivo: llegar a los 60 minutos y aprender la bisagra de cadera sin peso.
+- RIR: RIR 2 en los compuestos (1-3) y RIR 1-2 en los aislamientos (4-7); semana 26 de descarga.
+- Objetivo: sobrecarga progresiva en 8-12 repeticiones, introducir el peso muerto rumano con mancuernas y empezar a lastrar suavemente las hiperextensiones.
 
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
+| # | Día A – Espalda, pecho y brazo | Día B – Pierna, espalda baja y core | Día C – Cuerpo completo |
 |---|---|---|---|
-| 1 | Jalón al pecho, agarre neutro · 3×10-12 | Prensa de piernas · 3×10-12 | Press de pecho en máquina · 3×10-12 |
-| 2 | Remo en máquina con apoyo de pecho · 3×10-12 | Curl femoral sentado · 3×10-12 | Remo en polea baja · 3×10-12 |
-| 3 | Face pull · 3×15 | Hip thrust en máquina, pausa 2 s · 3×10-12 | Sentadilla a cajón (sin peso o goblet muy ligera) · 3×10 |
-| 4 | Hiperextensión a 45°, sin peso · 3×10-12 | Abductores en máquina · 3×15 | Face pull · 3×15 |
-| 5 | Remo en polea baja a una mano · 3×12/lado | Bisagra de cadera con pica (técnica) · 3×10 | Push-up plus de rodillas · 3×10 |
-| 6 | Pullover en polea alta · 3×12 | Pallof press · 3×10/lado | Paseo de granjero ligero · 3×30 m |
-| 7 | Dead bug · 3×8/lado | Plancha lateral con rodillas · 3×20 s/lado | Bird dog · 3×8/lado |
+| 1 | Jalón al pecho, agarre prono medio o neutro · 3×8-10 | Prensa de piernas (o prensa hack si hay) · 3×8-10 | Press inclinado con mancuernas (banco a 30°) · 3×8-10 |
+| 2 | Remo en T o máquina con apoyo de pecho · 3×8-10 | Peso muerto rumano con mancuernas · 3×10-12 | Remo con mancuerna a una mano, apoyado en banco · 3×10/lado |
+| 3 | Press de pecho en máquina (o mancuernas en plano) · 3×8-10 | Hip thrust en máquina o barra, pausa 2 s · 3×8-10 | Prensa a una pierna (o zancada atrás con apoyo) · 3×10/lado |
+| 4 | Hiperextensión a 45°, pausa 2 s arriba o disco ligero · 3×10-12 | Curl femoral tumbado o sentado · 3×10-12 | Press de hombro en máquina, agarre neutro (o landmine press) · 3×10-12 |
+| 5 | Face pull en polea con cuerda · 3×15 | Extensión de cuádriceps · 3×12-15 | Pájaros en máquina o polea cruzada · 3×12-15 |
+| 6 | Curl de bíceps en banco inclinado, espalda apoyada · 3×10-12 | Gemelos en prensa o de pie · 3×12-15 | Extensión de tríceps en polea, barra o cuerda · 3×10-12 |
+| 7 | Elevaciones laterales en polea · 3×12-15/lado | Pallof press en polea · 3×10/lado | Elevaciones laterales en máquina · 3×12-15 + Plancha lateral · 2×25 s/lado |
 
-#### Mes 3 · Primeras mancuernas (semanas 9-12, descarga en la 13) · RIR 3 · 10-12 repeticiones
+#### Bloque 3 · Hipertrofia II (semanas 27-39) — progresión de volumen y fuerza-hipertrofia
 
-Objetivo: pasar de máquinas a mancuernas ligeras y primer peso muerto rumano.
+- RIR: RIR 1-2 en todos los ejercicios, siempre con técnica limpia y la mandíbula relajada; semana 39 de descarga.
+- Objetivo: subir ligeramente las series en los básicos (4 series en el ejercicio 1) con el cuello protegido.
 
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
+| # | Día A – Espalda, pecho y brazo | Día B – Pierna, espalda baja y core | Día C – Cuerpo completo |
 |---|---|---|---|
-| 1 | Jalón al pecho, agarre prono medio · 3×10 | Prensa de piernas · 3×10 | Press con mancuernas en banco plano · 3×10 |
-| 2 | Remo con mancuerna a una mano en banco · 3×10/lado | Peso muerto rumano con mancuernas ligeras · 3×10 | Remo en polea baja · 3×10 |
-| 3 | Face pull · 3×15 | Hip thrust en máquina · 3×10 | Goblet squat a cajón · 3×10 |
-| 4 | Y en banco inclinado (mancuernas 1-3 kg) · 3×10 | Curl femoral · 3×10 | Face pull · 3×15 |
-| 5 | Pullover en polea alta · 3×12 | Step-up a cajón bajo · 3×8/lado | Rotación externa en polea · 2×12/lado |
-| 6 | Hiperextensión a 45° · 3×10-12 | Pallof press · 3×10/lado | Paseo de granjero · 3×30 m |
-| 7 | Plancha frontal · 3×20 s | Plancha lateral con piernas rectas · 3×15 s/lado | Bird dog · 3×8/lado |
+| 1 | Dominadas asistidas en máquina (RIR 2 o más, cuello neutro) · 4×8-10 | Prensa hack, péndulo o prensa inclinada · 4×8-10 | Press inclinado con mancuernas o máquina · 4×8-10 |
+| 2 | Remo en T con apoyo de pecho · 3×8-10 | Peso muerto rumano con mancuernas (o barra hexagonal si el cuello tolera bien la tracción) · 3×8-10 | Remo en polea baja, agarre ancho y codos a 45-60° · 3×10-12 |
+| 3 | Press de pecho en máquina convergente · 3×8-10 | Hip thrust con barra o máquina · 3×8-10 | Sentadilla búlgara (agarrado a un soporte si hace falta) o prensa unilateral · 3×8-10/lado |
+| 4 | Pullover en polea alta, brazos casi rectos · 3×10-12 | Curl femoral sentado, bajada lenta de 3 s · 3×10-12 | Landmine press (o press de hombro en máquina, agarre neutro) · 3×8-10 |
+| 5 | Hiperextensión a 45° con disco al pecho · 3×10-12 | Extensión de cuádriceps · 3×10-12 | Face pull en polea con cuerda · 3×15 |
+| 6 | Curl de bíceps en predicador o polea · 3×10-12 | Gemelos en prensa o de pie · 3×12-15 | Extensión de tríceps en polea, unilateral o cuerda · 3×10-12 |
+| 7 | Elevaciones laterales en polea · 3×12-15/lado | Dead bug con banda o peso · 3×8/lado | Elevaciones laterales en máquina · 3×12-15 + Curl de bíceps martillo, sentado con apoyo · 2×10-12 |
 
-#### Mes 4 · Base de fuerza (semanas 14-17) · RIR 3 · 8-10 repeticiones
+#### Bloque 4 · Consolidación, pico de hipertrofia y balance anual (semanas 40-52)
 
-Objetivo: primeros ejercicios de peso corporal asistido y sentadilla libre.
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas asistidas en máquina · 3×8-10 | Goblet squat · 3×10 | Press con mancuernas en banco · 3×8-10 |
-| 2 | Remo con mancuerna · 3×10/lado | Peso muerto rumano con mancuernas · 3×10 | Remo en máquina con apoyo de pecho · 3×8-10 |
-| 3 | Jalón al pecho, agarre neutro · 3×10 | Hip thrust (máquina o barra) · 3×10 | Press de hombro en máquina, agarre neutro · 3×10 |
-| 4 | Face pull · 3×15 | Curl femoral · 3×10 | Prensa de piernas · 3×10 |
-| 5 | Y-T en banco inclinado · 2×10 de cada | Zancada atrás con apoyo · 2×8/lado | Face pull · 3×15 |
-| 6 | Hiperextensión a 45° · 3×10 | Abductores en máquina · 2×15 | Paseo de granjero · 3×40 m |
-| 7 | Dead bug con banda o peso ligero · 3×8/lado | Plancha lateral · 3×20 s/lado | Bird dog · 3×8/lado |
-
-#### Mes 5 · Base de fuerza II (semanas 18-21) · RIR 2-3 · 8-10 repeticiones
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas asistidas (menos asistencia que el mes 4) · 3×6-8 | Goblet squat · 3×8-10 | Press de banca con mancuernas · 3×8 |
-| 2 | Remo con mancuernas en banco inclinado (pecho apoyado) · 3×10 | Peso muerto rumano con mancuernas · 3×8 | Remo invertido en multipower (barra alta) · 3×8 |
-| 3 | Jalón al pecho, agarre prono medio · 3×8-10 | Hip thrust con barra, pausa 2 s · 3×8-10 | Press de hombro en máquina · 3×10 |
-| 4 | Pájaros en máquina (contractora inversa) · 3×12 | Zancada atrás con mancuernas · 3×8/lado | Prensa a una pierna · 3×10/lado |
-| 5 | Face pull · 3×15 | Curl femoral a una pierna · 2×10/lado | Face pull · 3×15 |
-| 6 | Hiperextensión a 45°, pausa 3 s arriba · 3×10 | Gemelos de pie · 3×12 | Pallof press · 3×10/lado |
-| 7 | Plancha con toque de hombro · 3×8/lado | Suitcase carry · 3×30 m/lado | Paseo de granjero · 3×40 m |
-
-#### Mes 6 · Trabajo unilateral (semanas 22-25, descarga en la 26) · RIR 2-3 · 8 repeticiones
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas asistidas · 4×6 | Goblet squat · 4×8 | Press inclinado con mancuernas · 3×8 |
-| 2 | Remo con mancuerna · 3×8/lado | Peso muerto rumano con mancuernas · 4×8 | Remo invertido en multipower · 3×8-10 |
-| 3 | Jalón al pecho, agarre neutro · 3×8-10 | Hip thrust con barra · 3×8 | Landmine press de rodillas · 3×8/lado |
-| 4 | Face pull · 3×15 | Sentadilla búlgara (agarrado a un soporte) · 3×8/lado | Prensa de piernas · 3×8 |
-| 5 | Y-T-W en banco inclinado · 2×8 de cada | Curl femoral · 3×10 | Rotación externa en polea · 2×12/lado |
-| 6 | Hiperextensión con disco al pecho · 3×10 | Suitcase carry · 3×30 m/lado | Paseo overhead unilateral ligero · 2×20 m/brazo |
-| 7 | Dead bug con peso · 3×8/lado | Plancha lateral con elevación de pierna · 3×15 s/lado | Bird dog con pausa de 3 s · 3×8/lado |
-
-#### Mes 7 · Fuerza (semanas 27-30) · RIR 2 · 6-8 repeticiones en los básicos
-
-Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable para la espalda) y las negativas de dominada. Descansa 2 min en los ejercicios 1-2.
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Negativas de dominada (bajar en 4 s) · 3×5 | Peso muerto con barra hexagonal · 3×6-8 | Press de banca con mancuernas · 4×6-8 |
-| 2 | Remo en T con apoyo de pecho · 3×8 | Goblet squat pesada (o sentadilla en multipower) · 3×8 | Remo invertido en multipower · 4×8 |
-| 3 | Remo con mancuerna · 3×8/lado | Hip thrust con barra · 3×8 | Landmine press de pie · 3×8/lado |
-| 4 | Face pull · 3×15 | Sentadilla búlgara con mancuernas · 3×8/lado | Zancada caminando con mancuernas · 2×10/lado |
-| 5 | Jalón al pecho, agarre neutro · 3×8-10 | Curl femoral tumbado, bajada en 3 s · 3×8 | Face pull · 3×15 |
-| 6 | Hiperextensión con disco · 3×10 | Pallof press · 3×10/lado | Paseo overhead unilateral · 3×20 m/brazo |
-| 7 | Rueda abdominal de rodillas, recorrido corto · 3×6 | Suitcase carry · 3×30 m/lado | Plancha frontal · 3×30 s |
-
-#### Mes 8 · Fuerza II (semanas 31-34) · RIR 2
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas asistidas con la mínima ayuda · 4×5 | Peso muerto con barra hexagonal · 4×6 | Press inclinado con mancuernas · 4×8 |
-| 2 | Remo en T con apoyo de pecho · 4×8 | Goblet squat con pausa de 3 s abajo · 3×8 | Remo con mancuerna · 3×8/lado |
-| 3 | Remo en polea baja, agarre ancho y codos abiertos · 3×10 | Hip thrust a una pierna · 3×10/lado | Landmine press de pie · 3×8/lado |
-| 4 | Pájaros en polea cruzada · 3×12 | Step-up alto con mancuernas · 3×8/lado | Prensa de piernas · 3×10 |
-| 5 | Jalón al pecho, agarre prono medio · 3×8-10 | Curl femoral · 3×10 | Face pull · 3×15 |
-| 6 | Hiperextensión con disco · 3×10 | Copenhagen corto (rodilla apoyada) · 2×15 s/lado | Remo en plancha (renegade row) ligero · 3×6/lado |
-| 7 | Dead bug con peso · 3×8/lado | Paseo de granjero pesado · 3×40 m | Rotación externa en polea · 2×12/lado |
-
-#### Mes 9 · Fuerza III (semanas 35-38, descarga en la 39) · RIR 1-2
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas con banda o sin ayuda · 4×3-6 | Peso muerto con barra hexagonal · 4×5-6 | Press de banca con barra (o mancuernas) · 4×6-8 |
-| 2 | Remo en T con apoyo de pecho · 4×8 | Sentadilla en multipower (o goblet) · 3×8 | Remo invertido con pies elevados · 3×10 |
-| 3 | Jalón al pecho, agarre neutro · 3×8-10 | Hip thrust con barra · 4×8 | Landmine press de pie · 3×8/lado |
-| 4 | Face pull · 3×15 | Sentadilla búlgara con mancuernas · 3×8/lado | Zancada inversa en déficit · 3×8/lado |
-| 5 | Y en polea baja · 3×12/lado | Curl nórdico asistido con banda (o curl femoral) · 3×4-5 | Turkish get-up hasta media altura · 2×3/lado |
-| 6 | Hiperextensión a 45° · 3×12 | Suitcase carry pesado · 3×30 m/lado | Face pull · 3×15 |
-| 7 | Leñador en polea (alto a bajo) · 3×10/lado | Plancha lateral · 3×30 s/lado | Paseo overhead unilateral · 3×25 m/brazo |
-
-#### Mes 10 · Fuerza completa (semanas 40-43) · RIR 1-2
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas · 5×3-5 | Peso muerto con barra hexagonal · 4×5 | Press inclinado con mancuernas · 4×6-8 |
-| 2 | Remo en T con apoyo de pecho · 4×6-8 | Sentadilla en multipower (o goblet) · 4×6-8 | Remo invertido · 4×8 |
-| 3 | Jalón al pecho con agarre supino · 3×10 | Hip thrust con barra · 4×6-8 | Press militar sentado con mancuernas y respaldo · 3×8 (si molesta el cuello: landmine press) |
-| 4 | Face pull · 3×15 | Peso muerto rumano a una pierna con mancuerna · 3×8/lado | Step-up alto con mancuernas · 3×8/lado |
-| 5 | Pájaros en polea cruzada · 3×12 | Curl femoral · 3×10 | Turkish get-up completo, ligero · 3×2/lado |
-| 6 | Hiperextensión con disco · 3×10 | Pallof press · 3×10/lado | Face pull · 3×15 |
-| 7 | Rueda abdominal de rodillas · 3×8 | Suitcase carry pesado · 3×30 m/lado | Paseo de granjero pesado · 3×40 m |
-
-#### Mes 11 · Pico (semanas 44-47) · RIR 1-2 · menos repeticiones, más peso en los básicos
-
-| # | Día A – Espalda | Día B – Piernas y lumbar | Día C – Torso y global |
-|---|---|---|---|
-| 1 | Dominadas · 5×5 (con lastre ligero si ya haces 5×5 limpias) | Peso muerto con barra hexagonal · 5×4-5 | Press de banca (barra o mancuernas) · 4×5-6 |
-| 2 | Remo en T con apoyo de pecho · 4×6 | Sentadilla en multipower (o goblet) · 4×6 | Remo con mancuerna pesado · 4×8/lado |
-| 3 | Jalón al pecho, agarre neutro · 3×8 | Hip thrust con barra · 4×6 | Landmine press o press con mancuernas · 3×8 |
-| 4 | Face pull · 3×15 | Sentadilla búlgara con mancuernas · 3×8/lado | Zancada caminando con mancuernas · 3×10/lado |
-| 5 | Y-T-W en banco inclinado · 2×8 de cada | Curl nórdico asistido · 3×5 | Turkish get-up · 3×2/lado |
-| 6 | Hiperextensión con disco · 3×12 | Copenhagen corto · 3×20 s/lado | Face pull · 3×15 |
-| 7 | Leñador en polea · 3×10/lado | Paseo de granjero pesado · 3×40 m | Paseo overhead unilateral · 3×25 m/brazo |
-
-#### Mes 12 · Consolidación y test (semanas 48-52) · RIR 2
-
-- **Semanas 48-50:** repite la estructura del mes 11, pero en cada posición elige la variante que mejor te haya sentado de los meses 9-11 (por ejemplo, si el press de banca con barra te cargaba los hombros, vuelve al de mancuernas). RIR 2.
-- **Semana 51 – test:** mismos ejercicios. En los ejercicios 1 y 2 de cada día, después de calentar, haz una serie de 5 repeticiones con el máximo peso que muevas con técnica limpia (RIR 1). Apunta también: dominadas máximas seguidas, segundos de plancha lateral por lado y los 4 auto-tests de postura del resumen (Apley, Thomas, 90-90 de isquios y extensión torácica en pared). Compáralo con la semana 1 y la 26.
-- **Semana 52 – descarga:** 2 series, pesos cómodos, 45 min. Revisa qué ejercicios te han ido mejor y qué molestias han cambiado para planificar el año siguiente.
+- **Semanas 40-50:** mantén la estructura del bloque 3 eligiendo en cada casilla la variante de máquina o mancuerna que **mejor estímulo te haya dado con cero molestias cervicales** durante el año. RIR 1-2.
+- **Semana 51 – evaluación:** en los ejercicios 1 y 2 de cada día, registra tu mejor marca limpia a **8 repeticiones (RIR 1)** con técnica impecable. Repite los 4 auto-tests de postura del [resumen](fisioterapia-espalda-resumen.md) (Apley, Thomas, 90-90 de isquios y extensión torácica en pared) y valora cómo han evolucionado tus dolores cervicales, de mandíbula y hacia los ojos.
+- **Semana 52 – descarga:** 2 series, RIR 4, 45 min, y planificación del año siguiente.
 
 ---
 
@@ -362,12 +314,21 @@ Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable
 
 Reglas que valen para todos:
 - **Cuello neutro:** mirada al frente o al suelo según la posición, sin sacar la barbilla. Es lo primero que se pierde cuando el peso es excesivo.
-- **Costillas abajo y abdomen firme** antes de mover peso (como si fueras a recibir un pequeño empujón en la tripa). Sin aguantar el aire en los meses 1-6: exhala en el esfuerzo.
+- **Mandíbula suelta:** lengua en el paladar y dientes ligeramente separados, también en la última repetición.
+- **Costillas abajo y abdomen firme** antes de mover peso (como si fueras a recibir un pequeño empujón en la tripa). Sin aguantar el aire: exhala de forma controlada en el esfuerzo, como soplando por una pajita.
 - **Hombros lejos de las orejas** en todos los tirones y empujes.
 - **Ritmo:** 1-2 s en la fase de esfuerzo, 2-3 s en la de bajada. Nada de rebotes.
 - **Recorrido sin dolor:** si duele al final del movimiento, corta el recorrido antes.
 
 ### 4.1 Ejercicios de las rutinas de noche
+
+**Coherencia cardíaca + convergencia ocular.** Sentado erguido o tumbado cómodo, cabeza completamente quieta, hombros relajados y mandíbula suelta (lengua en el paladar). Inhala por la nariz unos 5 s y exhala despacio unos 5 s, unas 6 respiraciones por minuto y sin forzar. A la vez, sostén un dedo a la altura de los ojos con el brazo extendido y acércalo despacio hacia el entrecejo siguiéndolo con los dos ojos; frena justo antes de ver doble o notar molestia y vuelve a alejarlo al compás de la respiración. Si notas mareo, presión ocular fuerte o dolor de cabeza, haz menos repeticiones o acorta el recorrido.
+
+**Descarga de masetero y apertura mandibular.** Sentado, cabeza neutra. Manos en «C»: pulgar bajo la mandíbula y dedos sobre la mejilla, encima del masetero (el músculo que se endurece al apretar los dientes). Desliza los dedos despacio hacia abajo con presión suave. Después, con la lengua pegada al paladar, abre la boca despacio sin que la mandíbula se desvíe a un lado y ciérrala sin apretar. Sin dolor ni chasquidos forzados.
+
+**Tracción suave del ECM.** El ECM (esternocleidomastoideo) va de detrás de la oreja al esternón. Ladea un poco la cabeza hacia el lado a tratar para que se afloje, cógelo con suavidad entre el pulgar y los dedos por el lateral del cuello (lejos de la garganta y sin presionar donde notas el pulso) y, con la otra mano, lleva la oreja suavemente hacia arriba. Alternativa: pinza suave del trapecio superior haciendo semicírculos lentos con la cabeza. Para si aparece mareo, hormigueo o dolor.
+
+**Deslizamiento de masetero y descarga suboccipital.** Primero 20-30 s de deslizamiento del masetero como en la descarga de masetero. Después, tumbado boca arriba, apoya la base del cráneo sobre las yemas de los dedos (o sobre dos pelotas de tenis dentro de un calcetín) y deja que el peso de la cabeza se hunda despacio mientras respiras con la mandíbula suelta. Si tienes tirantez u hormigueo hacia el brazo, haz en su lugar el deslizamiento neural de brazo.
 
 **Respiración diafragmática en supino.** Boca arriba, pies sobre una silla con caderas y rodillas a 90°, brazos relajados. Mandíbula suelta. Exhala lento por la boca notando que las costillas bajan y se cierran por los lados; pausa breve; inhala suave por la nariz llenando los laterales y la espalda, no el pecho alto. *Error típico:* subir los hombros al inhalar.
 
@@ -379,7 +340,7 @@ Reglas que valen para todos:
 
 **Wall angels / wall slides.** De pie con glúteos, espalda alta y, si llegas sin forzar, la cabeza contra la pared; pies a un palmo de ella y rodillas un poco flexionadas para que la lumbar quede apoyada. Brazos en «W» contra la pared; deslízalos hacia arriba hasta «Y» sin despegar la lumbar ni encoger los hombros, y baja. *Alternativa:* antebrazos apoyados de frente a la pared deslizando hacia arriba (más fácil para hombros rígidos).
 
-**Isométrico cervical frontal.** Sentado o de pie, cuello neutro, palma en la frente. Empuja la cabeza contra la mano con un 30 % de fuerza durante 6 s **sin que la cabeza se mueva** ni suban los hombros. En nivel 3 añade los laterales (mano sobre la oreja, empujando de lado).
+**Isométrico cervical frontal.** Sentado o de pie, cuello neutro, palma en la frente. Empuja la cabeza contra la mano con solo un **10-15 % de fuerza** durante 6 s **sin que la cabeza se mueva** ni suban los hombros. En nivel 3 añade los laterales, igual de suaves (mano sobre la oreja, empujando de lado). Si notas que se tensa el ECM o la mandíbula, baja la fuerza.
 
 **Rodillas al pecho y balanceo lateral.** Boca arriba. Abraza las rodillas y llévalas suave al pecho y suelta (×20). Después, rodillas dobladas y pies en el suelo, déjalas caer juntas a un lado y al otro en rango cómodo (×20). Ideal también al despertar.
 
@@ -425,7 +386,7 @@ Reglas que valen para todos:
 
 **Jalón a un brazo en polea alta (de pie, sentado o de rodillas).** Agarre en D en la polea alta. Brazo estirado, deja que el omóplato suba un poco; tira llevando el codo hacia el bolsillo trasero del pantalón. Tronco quieto, sin girar.
 
-**Dominadas asistidas en máquina.** Rodillas o pies sobre la plataforma de ayuda; más peso en la pila = más ayuda. Agarre neutro o prono a la anchura de los hombros. Empieza colgando con los hombros activos (bajados, sin encoger), sube llevando el pecho hacia la barra y baja controlado hasta casi estirar los brazos. Cada mes intenta quitar un poco de ayuda.
+**Dominadas asistidas en máquina.** Rodillas o pies sobre la plataforma de ayuda; más peso en la pila = más ayuda. Agarre neutro o prono a la anchura de los hombros. Empieza colgando con los hombros activos (bajados, sin encoger), sube llevando el pecho hacia la barra y baja controlado hasta casi estirar los brazos. Quita ayuda poco a poco, pero mantén siempre RIR 2 o más: si para subir adelantas la cabeza o aprietas la mandíbula, añade asistencia.
 
 **Remo en máquina con apoyo de pecho.** Ajusta el asiento para que los agarres queden a la altura de la parte baja del pecho. Pecho apoyado todo el rato. Tira llevando los codos atrás y junta los omóplatos al final, sin echar la cabeza adelante. Vuelve dejando que los omóplatos se separen. Es el remo más seguro para la lumbar.
 
@@ -447,13 +408,13 @@ Reglas que valen para todos:
 
 **Pájaros en máquina (contractora inversa) / en polea cruzada.** Máquina: pecho contra el respaldo, agarres a la altura de los hombros, abre los brazos con codos ligeramente flexionados hasta la línea del cuerpo. Polea: cables cruzados a la altura de los hombros, abre los brazos en cruz. Sin encoger los hombros.
 
-**Press de pecho en máquina.** Asiento con los agarres a la altura del medio del pecho. Espalda apoyada, omóplatos ligeramente atrás y abajo. Empuja sin bloquear los codos y vuelve hasta que las manos queden un poco por delante del pecho. Codos a unos 45° del cuerpo.
+**Press de pecho en máquina.** Asiento con los agarres a la altura del medio del pecho. Espalda apoyada, omóplatos ligeramente atrás y abajo. Empuja sin bloquear los codos y vuelve hasta que las manos queden un poco por delante del pecho. Codos a unos 45° del cuerpo. *Inclinado o convergente:* mismo gesto con el asiento ajustado para que los agarres queden a la altura de la parte alta del pecho.
 
 **Press de hombro en máquina (agarre neutro).** Asiento con los agarres a la altura de los hombros. Espalda apoyada, costillas abajo. Empuja hacia arriba sin bloquear y sin encoger. Si notas el cuello o el trapecio cargados, cámbialo por landmine press.
 
 **Push-up plus en pared / de rodillas.** Manos en la pared (o en el suelo con rodillas apoyadas). Haz una flexión y, al terminar de subir, empuja un poco más separando los omóplatos (el «plus»). Cuerpo en bloque, sin hundir la lumbar.
 
-**Prensa de piernas (y a una pierna).** Espalda y glúteos bien pegados al respaldo **todo el rato**. Pies a la anchura de las caderas en el centro de la plataforma. Baja hasta donde la pelvis no se despegue ni la lumbar se redondee (normalmente rodillas a unos 90°). Empuja con todo el pie sin bloquear las rodillas. *A una pierna:* el mismo recorrido con un pie, peso mucho menor.
+**Prensa de piernas (y a una pierna).** Espalda y glúteos bien pegados al respaldo **todo el rato**. Pies a la anchura de las caderas en el centro de la plataforma. Baja hasta donde la pelvis no se despegue ni la lumbar se redondee (normalmente rodillas a unos 90°). Empuja con todo el pie sin bloquear las rodillas. *A una pierna:* el mismo recorrido con un pie, peso mucho menor. *Prensa hack, péndulo o inclinada:* espalda y cabeza bien apoyadas en el respaldo, pies a la anchura de las caderas y el mismo criterio de profundidad; no empujes con la cabeza contra el respaldo.
 
 **Gemelos en prensa / de pie.** Puntas de los pies en el borde, talones fuera. Baja el talón notando el estiramiento y sube de puntillas. Pausa arriba.
 
@@ -467,6 +428,12 @@ Reglas que valen para todos:
 
 **Hiperextensión a 45° (banco romano).** Almohadilla justo bajo el hueso de la cadera para que puedas doblarte por la cadera. Espalda neutra, brazos cruzados en el pecho. Baja doblando por la cadera y sube hasta alinear el cuerpo, **sin pasarte hacia atrás** (no arquees). Primeros meses: recorrido corto. *Con disco:* abrazado al pecho. Si te molesta la lumbar, vuelve a hip thrust y puente.
 
+**Elevaciones laterales en máquina o polea.** En polea: de pie de lado a una polea baja, agarre con la mano más alejada y el cable por delante del cuerpo. En máquina: sentado con el pecho o la espalda apoyados. Codo ligeramente flexionado: sube el brazo hacia fuera y un poco adelante (unos 30° por delante del cuerpo) hasta la altura del hombro, sin pasar de ahí, y baja en 2-3 s. Empieza bajando un poco la escápula y no encojas el trapecio. *Error típico:* balancear el tronco o subir los hombros a las orejas.
+
+**Curl de bíceps (máquina, predicador, banco inclinado o martillo).** Elige la versión con más apoyo. En máquina o predicador, axila y parte de atrás del brazo apoyadas en la almohadilla. En banco inclinado (45-60°), espalda y cabeza apoyadas y brazos colgando. Codos quietos: sube doblando el codo sin que se adelanten los hombros y baja hasta casi estirar en 2-3 s. *Martillo:* agarre neutro (pulgar arriba), sentado con la espalda apoyada. No adelantes la barbilla en las últimas repeticiones.
+
+**Extensión de tríceps en polea.** Polea alta con cuerda o barra. De pie, pies a la anchura de las caderas, tronco un poco inclinado y abdomen firme. Codos pegados a los costados: estira los codos llevando el agarre hacia los muslos (con cuerda, separa las manos abajo) y vuelve hasta que los antebrazos pasen un poco de la horizontal, sin que se muevan los codos. Mirada al frente, sin bajar la cabeza hacia la polea. *Unilateral:* el mismo gesto con agarre en D.
+
 ### 4.3 Ejercicios de gimnasio – mancuernas, barra y peso corporal
 
 **Bisagra de cadera con pica.** Pica en la espalda tocando cabeza, espalda alta y sacro. Rodillas algo flexionadas. Lleva el culo hacia atrás inclinando el tronco **sin que la pica deje de tocar esos tres puntos**. Vuelve apretando glúteos. Es la técnica base del peso muerto.
@@ -476,8 +443,6 @@ Reglas que valen para todos:
 **Peso muerto con barra hexagonal (trap bar).** Dentro de la barra, pies a la anchura de las caderas. Bisagra y agarra las asas; pecho alto, espalda neutra, hombros por encima de las asas. Antes de despegar, «saca la holgura» tensando los brazos. Empuja el suelo con las piernas y termina de pie apretando glúteos, sin echarte atrás. Baja con el mismo camino. Empieza con asas altas si las hay. Es la versión de peso muerto más amable para la espalda.
 
 **Goblet squat (a cajón, pesada, con pausa).** Mancuerna o kettlebell pegada al pecho, codos abajo. Pies algo más abiertos que las caderas y puntas un poco hacia fuera. Baja entre las piernas manteniendo el pecho alto y los talones en el suelo, hasta donde la lumbar no se redondee. *A cajón:* bajas hasta rozar un cajón o banco (te da referencia y seguridad). *Pausa:* 3 s abajo sin relajarte.
-
-**Sentadilla en multipower.** Barra sobre la parte alta del trapecio (no sobre el cuello; usa almohadilla si molesta). Pies un poco por delante de la barra. Misma técnica que la goblet. Ajusta los seguros a la altura mínima de tu recorrido. Si el cuello o los hombros se quejan con la barra, sigue con goblet.
 
 **Step-up a cajón (bajo / alto).** Pie entero sobre el cajón. Sube empujando con la pierna de arriba, sin impulsarte con la de abajo; baja despacio. Rodilla alineada con el pie. Cajón bajo: a la altura de media espinilla; alto: rodilla a 90°.
 
@@ -511,14 +476,6 @@ Reglas que valen para todos:
 
 **Press militar sentado con mancuernas y respaldo.** Banco casi vertical con respaldo, espalda apoyada y costillas abajo. Mancuernas a la altura de las orejas con agarre neutro o semineutro; empuja hacia arriba sin bloquear ni encoger. Solo si el landmine press no te ha dado molestias de cuello; si no, quédate con el landmine.
 
-**Paseo de granjero.** Una mancuerna o kettlebell pesada en cada mano. Camina erguido, hombros abajo y atrás sin forzar, mirada al frente, pasos cortos y controlados. No dejes que los hombros caigan hacia delante.
-
-**Suitcase carry.** Igual, pero con peso **en una sola mano**. Mantén el tronco totalmente vertical, sin inclinarte hacia el lado del peso. Cambia de mano en cada vuelta. Excelente para la musculatura lateral de la columna.
-
-**Paseo overhead unilateral.** Mancuerna o kettlebell ligera sostenida arriba con el brazo estirado y el bíceps junto a la oreja, sin encoger. Costillas cerradas (no arquees la lumbar). Camina despacio. Si notas el cuello o el hombro, bájala y haz suitcase carry.
-
-**Turkish get-up (hasta media altura / completo).** Empieza **sin peso o con un zapato encima del puño** hasta aprenderlo. Tumbado con la mancuerna arriba en el brazo estirado y la rodilla del mismo lado doblada. 1) Sube a apoyarte en el codo contrario; 2) a la mano; 3) levanta la cadera (hasta aquí es «media altura»); 4) pasa la pierna estirada por debajo hasta apoyar la rodilla; 5) endereza el tronco; 6) ponte de pie. Deshaz el camino. La mirada sigue al peso al principio. Despacio.
-
 **Plancha frontal.** Antebrazos en el suelo, codos bajo los hombros, cuerpo recto de cabeza a talones. Aprieta glúteos y lleva las costillas hacia la pelvis. Si la lumbar se hunde, apoya las rodillas.
 
 **Plancha con toque de hombro.** Plancha con brazos estirados y pies separados. Toca el hombro contrario con una mano alternando, sin que la cadera se balancee.
@@ -526,8 +483,6 @@ Reglas que valen para todos:
 **Bird dog.** A cuatro patas, espalda neutra. Estira a la vez el brazo y la pierna contrarios hasta la horizontal, sin girar la cadera ni arquear la lumbar (imagina un vaso de agua sobre la zona lumbar). Pausa y vuelve. *Con banda:* banda entre la mano y el pie del mismo lado.
 
 **Rueda abdominal de rodillas.** De rodillas, manos en la rueda bajo los hombros. Glúteos apretados y coxis metido. Rueda hacia delante solo hasta donde puedas sin que la lumbar se hunda (al principio, medio metro) y vuelve. Si notas la lumbar, cambia por plancha frontal.
-
-**Negativas de dominada.** Sube a la posición alta de la dominada con un cajón o salto (barbilla por encima de la barra). Baja en 4 s controlando hasta colgar con los brazos estirados. Bájate del todo con los pies y repite.
 
 **Dominadas (con banda / sin ayuda / con lastre).** Igual que las asistidas: hombros activos al empezar, pecho hacia la barra, bajar hasta casi estirar. *Con banda:* banda elástica en la barra bajo una rodilla o un pie. *Lastre:* cinturón o mancuerna entre los pies, solo cuando hagas 5×5 limpias sin ayuda.
 
@@ -537,25 +492,27 @@ Reglas que valen para todos:
 
 | Ejercicio | Alternativa |
 |---|---|
-| Remo con apoyo de pecho / remo en T | Remo con mancuernas en banco inclinado |
+| Remo con apoyo de pecho / remo en T | Remo con mancuernas en banco inclinado (pecho apoyado) |
 | Hip thrust en máquina | Puente de glúteo en el suelo con mancuerna sobre la cadera |
-| Dominadas asistidas en máquina | Jalón al pecho o dominadas con banda |
+| Dominadas asistidas en máquina | Jalón al pecho, agarre neutro |
 | Hiperextensión a 45° | Bird dog con pausa o puente de glúteo |
-| Peso muerto con barra hexagonal | Peso muerto rumano con mancuernas o kettlebell desde un cajón |
-| Sentadilla en multipower | Goblet squat o prensa |
-| Press militar / press de hombro | Landmine press |
-| Press de banca con barra | Press con mancuernas |
-| Curl nórdico | Curl femoral tumbado con bajada en 3 s |
-| Turkish get-up | Paseo overhead unilateral ligero o plancha lateral |
-| Rueda abdominal | Plancha frontal o dead bug con peso |
-| Paseo overhead | Suitcase carry |
+| Prensa hack o péndulo | Prensa de piernas inclinada |
+| Press de hombro en máquina | Landmine press |
+| Press inclinado con mancuernas | Press de pecho inclinado en máquina |
+| Curl de bíceps en predicador | Curl en máquina o en banco inclinado |
+| Elevaciones laterales en máquina | Elevaciones laterales en polea, unilateral |
+| Peso muerto rumano con mancuernas | Hiperextensión a 45° + curl femoral |
+| Cualquier ejercicio que te cargue el cuello o la mandíbula | Su versión en máquina con más apoyo, menos peso o RIR 3 |
 
 ---
 
 ## 6. Checklist rápido para cada día
 
-- [ ] ¿Toca gimnasio? Mira la semana en el calendario → duración y RIR; mira el mes → ejercicios.
-- [ ] Calentamiento de 8 min, sin saltártelo.
+- [ ] Hábito del fisio: coherencia cardíaca + convergencia ocular (3-5 min).
+- [ ] ¿Toca gimnasio? Mira la semana en el calendario (duración, RIR y cardio) y el bloque (ejercicios).
+- [ ] Calentamiento de 6-8 min, sin saltártelo.
+- [ ] Reglas de oro: mandíbula suelta, exhala en el esfuerzo, cuello neutro, hombros abajo.
 - [ ] Apunta pesos y repeticiones.
+- [ ] Cardio zona 2 al final (desde la semana 5).
 - [ ] Rutina de noche del día (A, B, C o D) en tu nivel.
 - [ ] Semáforo de dolor: si algo pasa a rojo, alternativa o fuera ese día.
