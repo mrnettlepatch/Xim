@@ -130,7 +130,14 @@ let days = {};
 let sel = ymd(new Date());
 let mode = 'local';          // local | cargando | nube
 let dirty = new Set();
-try { const c = JSON.parse(localStorage.getItem(LS) || 'null'); if (c) { S = c.S || S; days = c.days || {}; } } catch (e) {}
+// los registros de series van por ejercicio (e-nombre), no por posición en la tabla
+function exKey(n){ return 'e-'+String(n).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
+function norm(d){
+  let moved = false; const s = {};
+  for (const [k, v] of Object.entries(d.s || {})) { const nk = v && v.n ? exKey(v.n) : k; if (nk !== k) moved = true; if (!s[nk]) s[nk] = v; }
+  d.s = s; return moved;
+}
+try { const c = JSON.parse(localStorage.getItem(LS) || 'null'); if (c) { S = c.S || S; days = c.days || {}; for (const d of Object.values(days)) norm(d); } } catch (e) {}
 
 function ymd(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
 function parse(s){ const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); }
@@ -165,7 +172,7 @@ function plan(s){
   const info = D.weeks[w-1], mo = monthOf(w), tbl = D.months[String(Math.min(mo, 11))];
   const g = gymLetter(s), n = nightLetter(s), lv = w <= 13 ? 0 : w <= 26 ? 1 : 2;
   let gym = null;
-  if (g) gym = {letter:g, ex: tbl.days[g].map((e,i) => ({...e, i, p: presc(w, i, e.rx)})).filter(e => e.p)};
+  if (g) gym = {letter:g, ex: tbl.days[g].map((e,i) => ({...e, i, key: exKey(e.name), p: presc(w, i, e.rx)})).filter(e => e.p)};
   const night = {letter:n, ...D.nights[n], lv};
   return {w, info, mo, tbl, gym, night};
 }
@@ -175,13 +182,13 @@ function day(s){ return days[s] || (days[s] = {c:{}, s:{}, pain:'', note:''}); }
 function itemsOf(s){
   const p = plan(s); if (p.out) return [];
   const it = [];
-  if (p.gym) { it.push('wu'); p.gym.ex.forEach(e => { for (let k=0;k<e.p.sets;k++) it.push('g'+e.i+'_'+k); }); it.push('cd'); }
+  if (p.gym) { it.push('wu'); p.gym.ex.forEach(e => { for (let k=0;k<e.p.sets;k++) it.push('s|'+e.key+'|'+k); }); it.push('cd'); }
   p.night.items.forEach((e,i) => it.push('n'+i));
   return it;
 }
 function isDone(s, id){
   const d = days[s]; if (!d) return false;
-  if (id[0] === 'g') { const [i,k] = id.slice(1).split('_'); return !!d.s['g'+i]?.sets?.[k]?.ok; }
+  if (id.startsWith('s|')) { const [, key, k] = id.split('|'); return !!d.s[key]?.sets?.[k]?.ok; }
   return !!d.c[id];
 }
 function pct(s){ const it = itemsOf(s); if (!it.length) return 0; return it.filter(id => isDone(s,id)).length / it.length; }
@@ -257,7 +264,7 @@ function renderDay(){
     h += '<p class="intro">'+esc(p.mo === 12 ? 'Mes 12: repite el mes 11 eligiendo en cada posición la variante que mejor te haya sentado. '+(p.w===51?'Semana de test: en los ejercicios 1 y 2, una serie de 5 con el máximo peso con técnica limpia.':'') : p.tbl.intro)+'</p>';
     h += '<div class="item"><div class="row">'+tick('wu', !!d.c.wu, 'Calentamiento hecho')+'<div class="nm"><strong>Calentamiento · 8 min</strong><span class="rx">5 min de bici o elíptica + '+esc(WARM[g.letter])+'</span></div></div></div>';
     for (const e of g.ex) {
-      const key = 'g'+e.i, rec = d.s[key] || {n:e.name, sets:[]};
+      const key = e.key, rec = d.s[key] || {n:e.name, sets:[]};
       const n = Math.max(e.p.sets, rec.sets.length), last = lastFor(e.name, sel), unit = unitOf(e.p.tgt);
       const lastKg = last?.sets?.find(x => x.kg)?.kg || '';
       let sets = '';
@@ -396,7 +403,7 @@ document.addEventListener('click', ev => {
   if (b.dataset.t) { const d = day(sel); d.c[b.dataset.t] = !d.c[b.dataset.t]; save(sel); b.setAttribute('aria-pressed', d.c[b.dataset.t]); renderHead('hoy'); return; }
   if (b.dataset.set) {
     const d = day(sel), key = b.dataset.set, k = +b.dataset.k, p = plan(sel);
-    const e = p.gym.ex.find(x => 'g'+x.i === key);
+    const e = p.gym.ex.find(x => x.key === key);
     const rec = d.s[key] || (d.s[key] = {n:e.name, sets:[]});
     while (rec.sets.length <= k) rec.sets.push({});
     const x = rec.sets[k]; x.ok = !x.ok;
@@ -410,7 +417,7 @@ document.addEventListener('click', ev => {
     b.setAttribute('aria-pressed', x.ok); save(sel); renderHead('hoy'); return;
   }
   if (b.dataset.add) {
-    const d = day(sel), key = b.dataset.add, p = plan(sel), e = p.gym.ex.find(x => 'g'+x.i === key);
+    const d = day(sel), key = b.dataset.add, p = plan(sel), e = p.gym.ex.find(x => x.key === key);
     const rec = d.s[key] || (d.s[key] = {n:e.name, sets:[]});
     while (rec.sets.length < e.p.sets) rec.sets.push({});
     rec.sets.push({}); save(sel); renderDay(); return;
@@ -422,7 +429,7 @@ document.addEventListener('click', ev => {
       if (!o || typeof o.dias !== 'object') throw 0;
       if (o.ajustes?.start) { S = o.ajustes; save('settings'); }
       let n = 0;
-      for (const [k, v] of Object.entries(o.dias)) if (/^\d{4}-\d\d-\d\d$/.test(k) && v && typeof v === 'object') { days[k] = {c:v.c||{}, s:v.s||{}, pain:v.pain??'', note:v.note??''}; save(k); n++; }
+      for (const [k, v] of Object.entries(o.dias)) if (/^\d{4}-\d\d-\d\d$/.test(k) && v && typeof v === 'object') { days[k] = {c:v.c||{}, s:v.s||{}, pain:v.pain??'', note:v.note??''}; norm(days[k]); save(k); n++; }
       msg.textContent = 'Días importados: '+n+'.'; document.getElementById('imp').value = '';
     } catch (e) { msg.textContent = 'No parece una copia válida de esta app.'; }
     return;
@@ -436,7 +443,7 @@ document.addEventListener('click', ev => {
 document.addEventListener('input', ev => {
   const t = ev.target;
   if (t.dataset.f) {
-    const d = day(sel), key = t.dataset.e, k = +t.dataset.k, e = plan(sel).gym.ex.find(x => 'g'+x.i === key);
+    const d = day(sel), key = t.dataset.e, k = +t.dataset.k, e = plan(sel).gym.ex.find(x => x.key === key);
     const rec = d.s[key] || (d.s[key] = {n:e.name, sets:[]});
     while (rec.sets.length <= k) rec.sets.push({});
     rec.sets[k][t.dataset.f] = t.value.trim(); save(sel);
@@ -466,11 +473,11 @@ let db = null, col = '';
     db.collection(col).onSnapshot(snap => {
       if (snap.metadata?.fromCache && first) return;
       clearTimeout(fail);
-      let changed = false;
+      let changed = false; const migrated = [];
       for (const doc of snap.docs) {
         const id = doc.id, v = JSON.parse(JSON.stringify(doc.data()));
         if (id === 'settings') { if (!dirty.has('settings') && JSON.stringify(S) !== JSON.stringify(v)) { S = v; changed = true; } }
-        else if (id[0] === 'd') { const k = id.slice(1); if (!dirty.has(k) && JSON.stringify(days[k]) !== JSON.stringify(v)) { days[k] = v; changed = true; } }
+        else if (id[0] === 'd') { const k = id.slice(1); if (!dirty.has(k) && JSON.stringify(days[k]) !== JSON.stringify(v)) { days[k] = v; if (norm(v)) migrated.push(k); changed = true; } }
       }
       if (first) {
         first = false; mode = 'nube';
@@ -478,6 +485,7 @@ let db = null, col = '';
         dirty.clear();
         setStatus('Conectado: tus registros se guardan en tu cuenta.');
       }
+      if (mode === 'nube') for (const k of migrated) push(k);
       try { localStorage.setItem(LS, JSON.stringify({S, days})); } catch (e) {}
       const a = document.activeElement;
       if (changed && !(a && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) render();

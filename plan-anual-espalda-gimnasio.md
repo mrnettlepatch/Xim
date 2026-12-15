@@ -25,6 +25,10 @@
 - Si un día no puedes hacer la rutina de noche, no la recuperes doblando la siguiente: simplemente sigue.
 - En el Día A la espalda se trabaja directamente; en los días B y C también hay remo, *face pull* o core, así que la espalda se toca los tres días.
 
+### Ejercicios fijos del Día A
+
+**Jalón al pecho, un remo e hiperextensiones de tronco en banco** están en el Día A todos los meses, porque ya los haces habitualmente. Lo que cambia de un mes a otro es el agarre, el tipo de remo, las series y las repeticiones. Si ya mueves más peso del que marca el RIR del mes, no bajes de golpe: usa el peso que te deje cumplir ese RIR con buena técnica.
+
 ### Estructura de cada sesión de gimnasio
 
 1. **Calentamiento (8 min):** 5 min de bici estática o elíptica suave + 3 min de activación (ver cada día).
@@ -213,9 +217,9 @@ Objetivo: aprender a ajustar las máquinas, moverte sin dolor y crear el hábito
 | 1 | Jalón al pecho, agarre neutro · 3×12 | Prensa de piernas · 3×12 | Press de pecho en máquina · 3×12 |
 | 2 | Remo en máquina con apoyo de pecho · 3×12 | Curl femoral sentado · 3×12 | Remo en polea baja, agarre neutro · 3×12 |
 | 3 | Face pull en polea con cuerda · 3×15 | Hip thrust en máquina (o puente en suelo) · 3×12 | Prensa de piernas · 3×12 |
-| 4 | Pullover en polea alta, brazos rectos · 3×12 | Abductores en máquina · 3×15 | Face pull en polea · 3×15 |
-| 5 | Rotación externa en polea · 3×12/lado | Extensión de cuádriceps · 3×12 | Push-up plus en pared · 3×10 |
-| 6 | Pallof press · 3×8/lado | Gemelos en prensa · 3×15 | Curl femoral tumbado · 3×12 |
+| 4 | Hiperextensión a 45°, recorrido corto, sin peso · 3×10 | Abductores en máquina · 3×15 | Face pull en polea · 3×15 |
+| 5 | Pullover en polea alta, brazos rectos · 3×12 | Extensión de cuádriceps · 3×12 | Push-up plus en pared · 3×10 |
+| 6 | Rotación externa en polea · 3×12/lado | Gemelos en prensa · 3×15 | Curl femoral tumbado · 3×12 |
 | 7 | Dead bug · 3×6/lado | Plancha lateral con rodillas · 3×15 s/lado | Bird dog · 3×6/lado |
 
 #### Mes 2 · Adaptación II (semanas 5-8) — máquinas + primeros gestos libres · RIR 3-4 · 10-12 repeticiones
@@ -226,10 +230,10 @@ Objetivo: llegar a los 60 minutos y aprender la bisagra de cadera sin peso.
 |---|---|---|---|
 | 1 | Jalón al pecho, agarre neutro · 3×10-12 | Prensa de piernas · 3×10-12 | Press de pecho en máquina · 3×10-12 |
 | 2 | Remo en máquina con apoyo de pecho · 3×10-12 | Curl femoral sentado · 3×10-12 | Remo en polea baja · 3×10-12 |
-| 3 | Remo en polea baja a una mano · 3×12/lado | Hip thrust en máquina, pausa 2 s · 3×10-12 | Sentadilla a cajón (sin peso o goblet muy ligera) · 3×10 |
-| 4 | Face pull · 3×15 | Abductores en máquina · 3×15 | Face pull · 3×15 |
-| 5 | Pullover en polea alta · 3×12 | Bisagra de cadera con pica (técnica) · 3×10 | Push-up plus de rodillas · 3×10 |
-| 6 | Rotación externa en polea · 3×12/lado | Pallof press · 3×10/lado | Paseo de granjero ligero · 3×30 m |
+| 3 | Face pull · 3×15 | Hip thrust en máquina, pausa 2 s · 3×10-12 | Sentadilla a cajón (sin peso o goblet muy ligera) · 3×10 |
+| 4 | Hiperextensión a 45°, sin peso · 3×10-12 | Abductores en máquina · 3×15 | Face pull · 3×15 |
+| 5 | Remo en polea baja a una mano · 3×12/lado | Bisagra de cadera con pica (técnica) · 3×10 | Push-up plus de rodillas · 3×10 |
+| 6 | Pullover en polea alta · 3×12 | Pallof press · 3×10/lado | Paseo de granjero ligero · 3×30 m |
 | 7 | Dead bug · 3×8/lado | Plancha lateral con rodillas · 3×20 s/lado | Bird dog · 3×8/lado |
 
 #### Mes 3 · Primeras mancuernas (semanas 9-12, descarga en la 13) · RIR 3 · 10-12 repeticiones
@@ -243,7 +247,7 @@ Objetivo: pasar de máquinas a mancuernas ligeras y primer peso muerto rumano.
 | 3 | Face pull · 3×15 | Hip thrust en máquina · 3×10 | Goblet squat a cajón · 3×10 |
 | 4 | Y en banco inclinado (mancuernas 1-3 kg) · 3×10 | Curl femoral · 3×10 | Face pull · 3×15 |
 | 5 | Pullover en polea alta · 3×12 | Step-up a cajón bajo · 3×8/lado | Rotación externa en polea · 2×12/lado |
-| 6 | Hiperextensión a 45°, recorrido corto, sin peso · 2×10 | Pallof press · 3×10/lado | Paseo de granjero · 3×30 m |
+| 6 | Hiperextensión a 45° · 3×10-12 | Pallof press · 3×10/lado | Paseo de granjero · 3×30 m |
 | 7 | Plancha frontal · 3×20 s | Plancha lateral con piernas rectas · 3×15 s/lado | Bird dog · 3×8/lado |
 
 #### Mes 4 · Base de fuerza (semanas 14-17) · RIR 3 · 8-10 repeticiones
@@ -254,7 +258,7 @@ Objetivo: primeros ejercicios de peso corporal asistido y sentadilla libre.
 |---|---|---|---|
 | 1 | Dominadas asistidas en máquina · 3×8-10 | Goblet squat · 3×10 | Press con mancuernas en banco · 3×8-10 |
 | 2 | Remo con mancuerna · 3×10/lado | Peso muerto rumano con mancuernas · 3×10 | Remo en máquina con apoyo de pecho · 3×8-10 |
-| 3 | Jalón a un brazo en polea alta · 3×10/lado | Hip thrust (máquina o barra) · 3×10 | Press de hombro en máquina, agarre neutro · 3×10 |
+| 3 | Jalón al pecho, agarre neutro · 3×10 | Hip thrust (máquina o barra) · 3×10 | Press de hombro en máquina, agarre neutro · 3×10 |
 | 4 | Face pull · 3×15 | Curl femoral · 3×10 | Prensa de piernas · 3×10 |
 | 5 | Y-T en banco inclinado · 2×10 de cada | Zancada atrás con apoyo · 2×8/lado | Face pull · 3×15 |
 | 6 | Hiperextensión a 45° · 3×10 | Abductores en máquina · 2×15 | Paseo de granjero · 3×40 m |
@@ -266,7 +270,7 @@ Objetivo: primeros ejercicios de peso corporal asistido y sentadilla libre.
 |---|---|---|---|
 | 1 | Dominadas asistidas (menos asistencia que el mes 4) · 3×6-8 | Goblet squat · 3×8-10 | Press de banca con mancuernas · 3×8 |
 | 2 | Remo con mancuernas en banco inclinado (pecho apoyado) · 3×10 | Peso muerto rumano con mancuernas · 3×8 | Remo invertido en multipower (barra alta) · 3×8 |
-| 3 | Jalón a un brazo en polea alta · 3×10/lado | Hip thrust con barra, pausa 2 s · 3×8-10 | Press de hombro en máquina · 3×10 |
+| 3 | Jalón al pecho, agarre prono medio · 3×8-10 | Hip thrust con barra, pausa 2 s · 3×8-10 | Press de hombro en máquina · 3×10 |
 | 4 | Pájaros en máquina (contractora inversa) · 3×12 | Zancada atrás con mancuernas · 3×8/lado | Prensa a una pierna · 3×10/lado |
 | 5 | Face pull · 3×15 | Curl femoral a una pierna · 2×10/lado | Face pull · 3×15 |
 | 6 | Hiperextensión a 45°, pausa 3 s arriba · 3×10 | Gemelos de pie · 3×12 | Pallof press · 3×10/lado |
@@ -278,7 +282,7 @@ Objetivo: primeros ejercicios de peso corporal asistido y sentadilla libre.
 |---|---|---|---|
 | 1 | Dominadas asistidas · 4×6 | Goblet squat · 4×8 | Press inclinado con mancuernas · 3×8 |
 | 2 | Remo con mancuerna · 3×8/lado | Peso muerto rumano con mancuernas · 4×8 | Remo invertido en multipower · 3×8-10 |
-| 3 | Jalón a un brazo en polea alta · 3×10/lado | Hip thrust con barra · 3×8 | Landmine press de rodillas · 3×8/lado |
+| 3 | Jalón al pecho, agarre neutro · 3×8-10 | Hip thrust con barra · 3×8 | Landmine press de rodillas · 3×8/lado |
 | 4 | Face pull · 3×15 | Sentadilla búlgara (agarrado a un soporte) · 3×8/lado | Prensa de piernas · 3×8 |
 | 5 | Y-T-W en banco inclinado · 2×8 de cada | Curl femoral · 3×10 | Rotación externa en polea · 2×12/lado |
 | 6 | Hiperextensión con disco al pecho · 3×10 | Suitcase carry · 3×30 m/lado | Paseo overhead unilateral ligero · 2×20 m/brazo |
@@ -294,7 +298,7 @@ Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable
 | 2 | Remo en T con apoyo de pecho · 3×8 | Goblet squat pesada (o sentadilla en multipower) · 3×8 | Remo invertido en multipower · 4×8 |
 | 3 | Remo con mancuerna · 3×8/lado | Hip thrust con barra · 3×8 | Landmine press de pie · 3×8/lado |
 | 4 | Face pull · 3×15 | Sentadilla búlgara con mancuernas · 3×8/lado | Zancada caminando con mancuernas · 2×10/lado |
-| 5 | Pullover en polea alta · 3×12 | Curl femoral tumbado, bajada en 3 s · 3×8 | Face pull · 3×15 |
+| 5 | Jalón al pecho, agarre neutro · 3×8-10 | Curl femoral tumbado, bajada en 3 s · 3×8 | Face pull · 3×15 |
 | 6 | Hiperextensión con disco · 3×10 | Pallof press · 3×10/lado | Paseo overhead unilateral · 3×20 m/brazo |
 | 7 | Rueda abdominal de rodillas, recorrido corto · 3×6 | Suitcase carry · 3×30 m/lado | Plancha frontal · 3×30 s |
 
@@ -306,7 +310,7 @@ Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable
 | 2 | Remo en T con apoyo de pecho · 4×8 | Goblet squat con pausa de 3 s abajo · 3×8 | Remo con mancuerna · 3×8/lado |
 | 3 | Remo en polea baja, agarre ancho y codos abiertos · 3×10 | Hip thrust a una pierna · 3×10/lado | Landmine press de pie · 3×8/lado |
 | 4 | Pájaros en polea cruzada · 3×12 | Step-up alto con mancuernas · 3×8/lado | Prensa de piernas · 3×10 |
-| 5 | Jalón a un brazo de rodillas · 3×10/lado | Curl femoral · 3×10 | Face pull · 3×15 |
+| 5 | Jalón al pecho, agarre prono medio · 3×8-10 | Curl femoral · 3×10 | Face pull · 3×15 |
 | 6 | Hiperextensión con disco · 3×10 | Copenhagen corto (rodilla apoyada) · 2×15 s/lado | Remo en plancha (renegade row) ligero · 3×6/lado |
 | 7 | Dead bug con peso · 3×8/lado | Paseo de granjero pesado · 3×40 m | Rotación externa en polea · 2×12/lado |
 
@@ -316,7 +320,7 @@ Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable
 |---|---|---|---|
 | 1 | Dominadas con banda o sin ayuda · 4×3-6 | Peso muerto con barra hexagonal · 4×5-6 | Press de banca con barra (o mancuernas) · 4×6-8 |
 | 2 | Remo en T con apoyo de pecho · 4×8 | Sentadilla en multipower (o goblet) · 3×8 | Remo invertido con pies elevados · 3×10 |
-| 3 | Remo con mancuerna · 3×10/lado | Hip thrust con barra · 4×8 | Landmine press de pie · 3×8/lado |
+| 3 | Jalón al pecho, agarre neutro · 3×8-10 | Hip thrust con barra · 4×8 | Landmine press de pie · 3×8/lado |
 | 4 | Face pull · 3×15 | Sentadilla búlgara con mancuernas · 3×8/lado | Zancada inversa en déficit · 3×8/lado |
 | 5 | Y en polea baja · 3×12/lado | Curl nórdico asistido con banda (o curl femoral) · 3×4-5 | Turkish get-up hasta media altura · 2×3/lado |
 | 6 | Hiperextensión a 45° · 3×12 | Suitcase carry pesado · 3×30 m/lado | Face pull · 3×15 |
@@ -340,7 +344,7 @@ Objetivo: introducir el peso muerto con barra hexagonal (la versión más amable
 |---|---|---|---|
 | 1 | Dominadas · 5×5 (con lastre ligero si ya haces 5×5 limpias) | Peso muerto con barra hexagonal · 5×4-5 | Press de banca (barra o mancuernas) · 4×5-6 |
 | 2 | Remo en T con apoyo de pecho · 4×6 | Sentadilla en multipower (o goblet) · 4×6 | Remo con mancuerna pesado · 4×8/lado |
-| 3 | Remo con mancuerna · 3×8/lado | Hip thrust con barra · 4×6 | Landmine press o press con mancuernas · 3×8 |
+| 3 | Jalón al pecho, agarre neutro · 3×8 | Hip thrust con barra · 4×6 | Landmine press o press con mancuernas · 3×8 |
 | 4 | Face pull · 3×15 | Sentadilla búlgara con mancuernas · 3×8/lado | Zancada caminando con mancuernas · 3×10/lado |
 | 5 | Y-T-W en banco inclinado · 2×8 de cada | Curl nórdico asistido · 3×5 | Turkish get-up · 3×2/lado |
 | 6 | Hiperextensión con disco · 3×12 | Copenhagen corto · 3×20 s/lado | Face pull · 3×15 |
