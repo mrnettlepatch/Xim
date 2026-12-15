@@ -121,11 +121,50 @@ svg.chart{width:100%;height:170px;display:block;margin:8px 0 14px}
 .goal{display:block;color:var(--mute);font-size:13px}
 .set input::placeholder{color:var(--mute);opacity:.5}
 .set.ok input{border-color:var(--ok);background:var(--okbg)}
-.pain{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px}
-.pain button{min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-weight:700;padding:0}
-.pain button[aria-pressed=true]{color:#fff;border-color:transparent;background:var(--ok)}
-.pain button.p2[aria-pressed=true]{background:#d98a00}
-.pain button.p3[aria-pressed=true]{background:var(--acc)}
+.extra{grid-template-columns:1fr!important}
+:root{--g:#1f9d55;--y:#e0a100;--r:#d92d20}
+.pain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pain button{min-height:64px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:8px 6px;display:grid;justify-items:center;gap:2px;text-align:center}
+.pain button i{width:22px;height:22px;border-radius:50%;display:block}
+.pain button b{font-size:15px}.pain button small{font-size:12px;color:var(--mute);line-height:1.25}
+.pain button[aria-pressed=true]{border-color:currentColor}
+.lg{background:var(--g)}.ly{background:var(--y)}.lr{background:var(--r)}
+.pain .cg{color:var(--g)}.pain .cy{color:var(--y)}.pain .cr{color:var(--r)}
+.pain button[aria-pressed=true] b{color:var(--ink)}
+.pain button[aria-pressed=true]{background:color-mix(in srgb,currentColor 12%,var(--bg))}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin:10px 0 4px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.legend i.lnone{border:2px solid var(--mute)}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px 24px;margin-top:10px}
+.mon h3{margin:0 0 6px;font-size:16px}
+.mg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.mg>b{font-size:11px;color:var(--mute);font-weight:600}
+.mg button{background:none;border:0;padding:2px 0;min-height:38px;display:grid;place-items:center}
+.mg button span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-variant-numeric:tabular-nums}
+.mg button:disabled{opacity:.3;cursor:default}
+.mg button.gym span{font-weight:800}
+.mg button.lg span,.mg button.ly span,.mg button.lr span{color:#fff;font-weight:700}
+.mg button.lg,.mg button.ly,.mg button.lr{background:none}
+.mg button.lg span{background:var(--g)}.mg button.ly span{background:var(--y)}.mg button.lr span{background:var(--r)}
+.mg button.lnone span{box-shadow:inset 0 0 0 2px var(--mute)}
+.mg button.tdy span{outline:2px solid var(--ink);outline-offset:1px}
+dialog.sum{border:0;border-radius:16px;padding:0;width:min(560px,calc(100% - 24px));max-height:86vh;background:var(--bg);color:var(--ink);box-shadow:0 12px 40px rgba(0,0,0,.35)}
+dialog.sum::backdrop{background:rgba(10,14,22,.55)}
+.sumh{background:var(--band);color:#fff;padding:16px 18px;position:sticky;top:0;display:flex;gap:10px;align-items:flex-start}
+.sumh h2{margin:0;font-size:22px;flex:1;line-height:1.2}.sumh p{margin:2px 0 0;font-size:14px;opacity:.9}
+.sumh button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:50%;width:40px;height:40px;font-size:20px;flex:none}
+.sumb{padding:6px 18px 18px}
+.sumb h3{font-size:15px;margin:16px 0 4px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.sumb ul{list-style:none;margin:0;padding:0}
+.sumb li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sumb li>i{flex:none;font-style:normal;width:20px;font-weight:800;color:var(--ok)}
+.sumb li.no{color:var(--mute)}.sumb li.no>i{color:var(--mute)}
+.sumb li small{display:block;color:var(--mute);font-size:14px}
+.sumb .light{display:inline-flex;align-items:center;gap:8px;font-weight:700;margin-top:12px}
+.sumb .light i{width:16px;height:16px;border-radius:50%}
+.sumb .note{background:var(--panel);border-radius:8px;padding:10px 12px;white-space:pre-wrap;margin:0}
+.sumf{display:flex;gap:8px;justify-content:flex-end;padding:0 18px 18px;flex-wrap:wrap}
 .painlbl{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
 .painlbl small{color:var(--mute);font-weight:400}
 .warn{background:light-dark(#fff4e0,#3a2a0c);border-left:4px solid #d98a00;padding:8px 12px;border-radius:6px;font-size:14px;font-weight:400;margin:4px 0 0}
@@ -147,6 +186,7 @@ svg.chart{width:100%;height:170px;display:block;margin:8px 0 14px}
   </div>
 </header>
 <div class="mini" id="mini" aria-hidden="true"></div>
+<dialog class="sum" id="sum" aria-labelledby="sumt"></dialog>
 <main class="wrap" id="main"><p>Cargando el plan…</p></main>
 <div class="timer" id="timer" hidden role="status" aria-live="polite"><span id="tleft">Descanso 1:30</span><button id="tplus" class="plus" type="button" aria-label="Añadir 30 segundos">+30 s</button><button id="tstop" type="button">Saltar</button></div>
 <script>
@@ -219,6 +259,10 @@ function plan(s){
   const night = {letter:n, ...D.nights[n], lv};
   return {w, info, mo, tbl, gym, night};
 }
+
+// ---------- semáforo (los registros antiguos de 0-10 se convierten: 0-3 verde, 4-5 amarillo, 6+ rojo)
+const LIGHT = {g:{n:'Verde', t:'Bien', h:'Sin dolor o leve: sigue'}, y:{n:'Amarillo', t:'Molestias', h:'Baja peso o recorrido'}, r:{n:'Rojo', t:'Dolor', h:'Para ese ejercicio'}};
+function lightOf(v){ if (v in LIGHT) return v; if (v === '' || v == null) return ''; const n = +v; return isNaN(n) ? '' : n <= 3 ? 'g' : n <= 5 ? 'y' : 'r'; }
 
 // ---------- registro del día
 function day(s){ return days[s] || (days[s] = {c:{}, s:{}, pain:'', note:''}); }
@@ -343,9 +387,9 @@ function renderDay(){
   });
   h += '</section>';
   h += '<section class="block"><div class="bh"><h2>Cómo te has sentido</h2></div><div class="extra" style="margin-top:12px">'
-    + '<div role="group" aria-labelledby="painl"><div class="painlbl" id="painl">Dolor de espalda o cuello <small>0 nada · 10 máximo</small></div><div class="pain">'+[...Array(11).keys()].map(v => '<button type="button" class="p'+(v<4?1:v<6?2:3)+'" data-pain="'+v+'" aria-pressed="'+(String(d.pain)===String(v))+'" aria-label="Dolor '+v+'">'+v+'</button>').join('')+'</div></div>'
+    + '<div role="group" aria-labelledby="painl"><div class="painlbl" id="painl">Espalda y cuello hoy</div><div class="pain">'+Object.entries(LIGHT).map(([k,v]) => '<button type="button" class="c'+k+'" data-pain="'+k+'" aria-pressed="'+(lightOf(d.pain)===k)+'" aria-label="'+v.n+': '+v.t+'"><i class="l'+k+'"></i><b>'+v.t+'</b><small>'+v.h+'</small></button>').join('')+'</div></div>'
     + '<label for="note">Notas del día<textarea id="note" placeholder="Molestias, cambios de ejercicio, sensaciones…">'+esc(d.note)+'</textarea></label></div>'
-    + '<p class="intro">Semáforo: 0-3 sigue · 4-5 baja peso o recorrido · más de 5, hormigueo, dolor que baja por brazo o pierna, dolor hacia los ojos o mandíbula cargada: para ese ejercicio.</p></section>';
+    + '<p class="intro">Marca rojo también si hay hormigueo, dolor que baja por el brazo o la pierna, dolor hacia los ojos o la mandíbula cargada.</p></section>';
   h += '<p class="status" id="status">'+esc(lastStatus)+'</p>';
   m.innerHTML = h;
   refresh();
@@ -379,6 +423,9 @@ function renderProgress(){
     + '<div class="stat"><b>'+avg(last28)+' %</b><span>últimos 28 días</span></div>'
     + '<div class="stat"><b>'+gymDone+' / '+gymTot+'</b><span>sesiones de gimnasio hechas</span></div>'
     + '<div class="stat"><b>'+streak+'</b><span>días seguidos cumpliendo (≥80 %)</span></div></div>';
+  h += '<section class="block"><div class="bh"><h2>Calendario</h2><small>toca un día para ver el resumen</small></div>'
+    + '<div class="legend"><span><i class="lg"></i>Bien</span><span><i class="ly"></i>Molestias</span><span><i class="lr"></i>Dolor</span><span><i class="lnone"></i>Hecho sin semáforo</span><span><b>12</b> día de gimnasio</span></div>'
+    + calendar(all, today)+'</section>';
   // historial por ejercicio
   const names = new Set();
   for (const d of Object.values(days)) for (const v of Object.values(d.s || {})) if (v.sets?.some(x => x.ok)) names.add(v.n);
@@ -402,6 +449,46 @@ function renderProgress(){
   if (list.length) { if (!list.includes(exSel)) exSel = list[0]; document.getElementById('exsel').value = exSel; renderHist(); }
 }
 let exSel = '';
+function calendar(all, today){
+  const first = all[0], last = all[all.length-1];
+  let h = '<div class="cal">', d = parse(first); d.setDate(1);
+  while (ymd(d) <= last) {
+    const y = d.getFullYear(), mo = d.getMonth(), n = new Date(y, mo+1, 0).getDate();
+    const name = d.toLocaleDateString('es-ES', {month:'long'}).replace(/^./, c => c.toUpperCase())+' '+y;
+    h += '<div class="mon"><h3>'+esc(name)+'</h3><div class="mg">'+DS.map(x => '<b>'+x+'</b>').join('')+'<span></span>'.repeat(dow(ymd(d)));
+    for (let i=1;i<=n;i++) {
+      const s = ymd(new Date(y, mo, i)), inPlan = s >= first && s <= last, rec = days[s];
+      const l = rec ? lightOf(rec.pain) : '', act = !l && rec && (pct(s) > 0 || rec.note) ? 'lnone' : '';
+      const cls = [l ? 'l'+l : act, inPlan && gymLetter(s) ? 'gym' : '', s === today ? 'tdy' : ''].filter(Boolean).join(' ');
+      h += '<button type="button"'+(cls?' class="'+cls+'"':'')+(inPlan ? ' data-sum="'+s+'"' : ' disabled')+' aria-label="'+esc(nice(s))+(l ? ', '+LIGHT[l].t : act ? ', hecho' : '')+'"><span>'+i+'</span></button>';
+    }
+    h += '</div></div>';
+    d = new Date(y, mo+1, 1);
+  }
+  return h+'</div>';
+}
+function openSum(s){
+  const p = plan(s), d = days[s] || {c:{}, s:{}, pain:'', note:''}, l = lightOf(d.pain), dlg = document.getElementById('sum');
+  const li = (ok, t, sub) => '<li class="'+(ok?'':'no')+'"><i>'+(ok?'✓':'·')+'</i><span>'+t+(sub?'<small>'+sub+'</small>':'')+'</span></li>';
+  let b = '';
+  if (l) b += '<div class="light"><i class="l'+l+'"></i>'+LIGHT[l].n+' · '+LIGHT[l].t+'</div>';
+  if (!p.out) {
+    if (p.gym) {
+      b += '<h3>Gimnasio '+p.gym.letter+' · '+GYMT[p.gym.letter]+'</h3><ul>'+li(!!d.c.wu, 'Calentamiento');
+      for (const e of p.gym.ex) {
+        const ok = (d.s[e.key]?.sets || []).filter(x => x.ok);
+        b += li(ok.length > 0, esc(e.name), ok.length ? ok.map(x => esc((x.kg ? x.kg+' kg × ' : '')+(x.r || '–'))).join(' · ') : 'sin hacer');
+      }
+      b += li(!!d.c.cd, cardioOf(p.w) ? 'Cardio zona 2' : 'Vuelta a la calma')+'</ul>';
+    }
+    b += '<h3>Hábito del fisio</h3><ul>'+li(!!d.c.bd, esc(D.base.name))+'</ul>';
+    b += '<h3>Noche '+p.night.letter+' · '+esc(p.night.title)+'</h3><ul>'+p.night.items.map((e,i) => li(!!d.c['n'+i], esc(e.name))).join('')+'</ul>';
+  }
+  b += '<h3>Notas</h3>'+(d.note ? '<p class="note">'+esc(d.note)+'</p>' : '<p class="intro">Sin notas.</p>');
+  dlg.innerHTML = '<div class="sumh"><div style="flex:1"><h2 id="sumt">'+esc(nice(s))+'</h2><p>'+(p.out ? 'Fuera del plan' : 'Semana '+p.w+' · '+Math.round(pct(s)*100)+' % hecho')+'</p></div><button type="button" id="sumx" aria-label="Cerrar">✕</button></div>'
+    + '<div class="sumb">'+b+'</div><div class="sumf"><button class="btn ghost" type="button" id="sumx2" onclick="this.closest(\'dialog\').close()">Cerrar</button><button class="btn" type="button" data-go="'+s+'">Abrir el día</button></div>';
+  dlg.showModal(); dlg.scrollTop = 0;
+}
 function renderHist(){
   const rows = [];
   for (const k of Object.keys(days).sort()) for (const v of Object.values(days[k].s || {})) {
@@ -478,10 +565,15 @@ document.getElementById('tplus').addEventListener('click', () => restAdd(30));
 document.getElementById('tstop').addEventListener('click', () => { clearInterval(tInt); document.getElementById('timer').hidden = true; });
 
 document.addEventListener('click', ev => {
+  const dlg = document.getElementById('sum');
+  if (ev.target === dlg) { dlg.close(); return; }
   const b = ev.target.closest('button'); if (!b) return;
+  if (b.dataset.go && dlg.open) dlg.close();
   if (b.dataset.go) { sel = b.dataset.go; if (view() !== 'hoy') location.hash = 'hoy'; else { render(); } return; }
   if (b.dataset.t) { const d = day(sel); d.c[b.dataset.t] = !d.c[b.dataset.t]; save(sel); b.setAttribute('aria-pressed', d.c[b.dataset.t]); renderHead('hoy'); refresh(); return; }
-  if (b.dataset.pain) { const d = day(sel), v = b.dataset.pain; d.pain = String(d.pain) === v ? '' : v; save(sel); for (const x of document.querySelectorAll('[data-pain]')) x.setAttribute('aria-pressed', String(d.pain) === x.dataset.pain); return; }
+  if (b.dataset.pain) { const d = day(sel), v = b.dataset.pain; d.pain = lightOf(d.pain) === v ? '' : v; save(sel); for (const x of document.querySelectorAll('[data-pain]')) x.setAttribute('aria-pressed', d.pain === x.dataset.pain); return; }
+  if (b.dataset.sum) { openSum(b.dataset.sum); return; }
+  if (b.id === 'sumx') { document.getElementById('sum').close(); return; }
   if (b.dataset.set) {
     const d = day(sel), key = b.dataset.set, k = +b.dataset.k, p = plan(sel);
     const e = p.gym.ex.find(x => x.key === key);
