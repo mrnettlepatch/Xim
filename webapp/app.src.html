@@ -290,7 +290,9 @@ function lastFor(name, before){
 // ---------- guardado
 const timers = {};
 function save(s){
+  if (s === 'settings') S.u = Date.now(); else if (days[s]) days[s].u = Date.now();
   try { localStorage.setItem(LS, JSON.stringify({S, days})); } catch (e) {}
+  if (SH.url) { queue(s); return; }
   if (mode !== 'nube') { dirty.add(s); return; }
   clearTimeout(timers[s]); timers[s] = setTimeout(() => push(s), 500);
 }
@@ -306,6 +308,77 @@ async function push(s){
   const again = inflight[s].again; delete inflight[s];
   if (again) push(s);
 }
+// ---------- hoja de Google (Apps Script). La dirección y la clave se guardan solo en este navegador.
+const LSH = 'xim-hoja', LSP = 'xim-pendiente';
+let SH = {}; try { SH = JSON.parse(localStorage.getItem(LSH) || '{}') || {}; } catch (e) {}
+let pend = new Set(); try { pend = new Set(JSON.parse(localStorage.getItem(LSP) || '[]')); } catch (e) {}
+let shTimer = null, shBusy = false, shAgain = false;
+function keepPend(){ try { localStorage.setItem(LSP, JSON.stringify([...pend])); } catch (e) {} }
+function queue(id){ pend.add(id); keepPend(); clearTimeout(shTimer); shTimer = setTimeout(flush, 1500); }
+async function call(o){
+  const r = await fetch(SH.url, {method:'POST', body:JSON.stringify({...o, key:SH.key})});
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || 'Error de la hoja');
+  return j;
+}
+function hasData(d){ return !!d && (Object.values(d.c || {}).some(Boolean) || Object.values(d.s || {}).some(v => v.sets?.some(x => x.ok || x.kg || x.r)) || d.pain || d.note); }
+const num = v => { const n = parseFloat(String(v ?? '').replace(',', '.')); return isNaN(n) ? String(v ?? '') : n; };
+function rowOf(k){
+  const d = days[k] || {}, p = plan(k), l = lightOf(d.pain);
+  const ex = Object.values(d.s || {}).map(v => ({n:v.n, ok:(v.sets || []).filter(x => x.ok)})).filter(v => v.ok.length)
+    .map(v => v.n+': '+v.ok.map(x => (x.kg ? x.kg+' kg × ' : '')+(x.r || '–')).join(', '));
+  if (d.c?.wu) ex.unshift('Calentamiento'); if (d.c?.cd) ex.push(cardioOf(p.w) ? 'Cardio zona 2' : 'Vuelta a la calma');
+  return {semana: p.out ? '' : p.w, semaforo: l ? LIGHT[l].t : '', luz: l, pct: p.out ? '' : Math.round(pct(k)*100),
+    gimnasio: !p.out && p.gym ? p.gym.letter+' · '+GYMT[p.gym.letter] : '', ejercicios: ex.join('\n'),
+    noche: p.out ? '' : 'Noche '+p.night.letter+' · '+p.night.items.filter((e,i) => d.c?.['n'+i]).length+' / '+p.night.items.length+(d.c?.bd ? ' · hábito del fisio hecho' : ''),
+    notas: d.note || ''};
+}
+function setsOf(k){ const out = []; for (const v of Object.values(days[k]?.s || {})) (v.sets || []).forEach((x,i) => { if (x.ok) out.push([k, v.n, i+1, num(x.kg), num(x.r)]); }); return out; }
+function hhmm(){ const d = new Date(); return d.getHours()+':'+String(d.getMinutes()).padStart(2,'0'); }
+async function flush(){
+  if (!SH.url || !pend.size) return;
+  if (shBusy) { shAgain = true; return; }
+  shBusy = true; clearTimeout(shTimer);
+  const ids = [...pend], ver = Object.fromEntries(ids.map(id => [id, id === 'settings' ? S.u : days[id]?.u]));
+  try {
+    await call({action:'save', items: ids.map(id => id === 'settings' ? {id, settings:S} : {id, day:days[id] || {}, row:rowOf(id), sets:setsOf(id)})});
+    for (const id of ids) if ((id === 'settings' ? S.u : days[id]?.u) === ver[id]) pend.delete(id);
+    keepPend(); setStatus('Guardado en tu hoja de Google a las '+hhmm()+'.');
+  } catch (e) {
+    setStatus('Sin conexión con la hoja ('+e.message+'). Queda guardado en este navegador y se enviará solo.');
+    shTimer = setTimeout(flush, 30000);
+  }
+  shBusy = false;
+  if (shAgain) { shAgain = false; flush(); }
+}
+// trae los datos de la hoja; en cada día gana la versión más reciente
+async function sheetLoad(){
+  const r = await call({action:'load'});
+  let changed = false;
+  if (r.settings && !pend.has('settings') && (r.settings.u || 0) >= (S.u || 0)) { if (JSON.stringify(S) !== JSON.stringify(r.settings)) { S = r.settings; changed = true; } }
+  else if (!r.settings || (S.u || 0) > (r.settings.u || 0)) pend.add('settings');
+  for (const [k, v] of Object.entries(r.days || {})) {
+    if (pend.has(k)) continue;
+    const l = days[k];
+    if (!l || (v.u || 0) >= (l.u || 0)) { if (JSON.stringify(l) !== JSON.stringify(v)) { days[k] = v; norm(v); changed = true; } }
+    else pend.add(k);
+  }
+  for (const k of Object.keys(days)) if (!(k in (r.days || {})) && hasData(days[k])) pend.add(k);
+  try { localStorage.setItem(LS, JSON.stringify({S, days})); } catch (e) {}
+  keepPend();
+  return changed;
+}
+async function sheetSync(){
+  try {
+    const ch = await sheetLoad();
+    setStatus('Conectado con tu hoja de Google.');
+    const a = document.activeElement;
+    if (ch && !(a && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) render();
+    await flush();
+  } catch (e) { setStatus('No se pudo leer tu hoja de Google ('+e.message+'). Guardando en este navegador.'); }
+}
+addEventListener('online', () => flush());
+document.addEventListener('visibilitychange', () => { if (SH.url && document.visibilityState === 'visible') sheetSync(); });
 function setStatus(t){ const el = document.getElementById('status'); if (el) el.textContent = t; lastStatus = t; }
 let lastStatus = 'Guardando solo en este navegador mientras conecta con tu cuenta…';
 
@@ -532,6 +605,13 @@ function renderSettings(){
     + '<div class="field">Días de gimnasio<div class="gymdays">'
     + ['A','B','C'].map(k => '<label for="gd'+k+'">Día '+k+' · '+GYMT[k]+'<select id="gd'+k+'" data-gd="'+k+'">'+opts(S.gym[k])+'</select></label>').join('')
     + '</div><p class="warn" id="gwarn" role="status">'+gymWarn()+'</p><span class="intro" style="font-weight:400">Deja al menos un día libre entre dos sesiones. Las rutinas de noche se reparten solas: tras el día B toca la D, tras A y C la C, y el resto de días alternan A y B.</span></div>'
+    + '<div class="field">Hoja de Google'+(SH.url
+        ? '<span class="intro" style="font-weight:400">Conectada. Cada cambio se guarda en tu hoja y se sincroniza entre los dispositivos que conectes con la misma dirección y clave.</span><div><button class="btn ghost" type="button" id="shsync">Sincronizar ahora</button> <button class="btn ghost" type="button" id="shoff">Desconectar</button></div>'
+        : '<span class="intro" style="font-weight:400">Guarda tus registros en una hoja de cálculo tuya y úsalos en el móvil y el ordenador. Crea la hoja y el script siguiendo <a href="https://github.com/mrnettlepatch/Xim#guardar-en-una-hoja-de-google" target="_blank" rel="noopener">estos pasos</a> y pega aquí la dirección y la clave.</span>'
+          + '<label class="field" for="shurl" style="margin:0">Dirección de la aplicación web<input id="shurl" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/…/exec" style="border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:10px;min-height:44px;font-weight:400"></label>'
+          + '<label class="field" for="shkey" style="margin:0">Clave (la CLAVE del script)<input id="shkey" type="password" autocomplete="off" style="border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:10px;min-height:44px;font-weight:400"></label>'
+          + '<div><button class="btn" type="button" id="shon">Conectar</button></div>')
+      + '<span id="shmsg" class="intro" role="status"></span></div>'
     + '<div class="field">Copia de seguridad<span class="intro" style="font-weight:400">Copia todos tus registros como texto para guardarlos donde quieras.</span><div><button class="btn ghost" type="button" id="copy">Copiar mis datos</button> <span id="copied" class="intro"></span></div></div>'
     + '<div class="field"><label for="imp">Importar datos</label><span class="intro" style="font-weight:400">Pega aquí una copia hecha con «Copiar mis datos» en otro dispositivo. Se juntan con lo que ya tengas; si un mismo día está en los dos, gana la copia pegada.</span><textarea id="imp" placeholder="{&quot;ajustes&quot;: …}"></textarea><div><button class="btn ghost" type="button" id="doimp">Importar</button> <span id="impmsg" class="intro"></span></div></div>'
     + '<p class="status" id="status">'+esc(lastStatus)+'</p>';
@@ -607,6 +687,21 @@ document.addEventListener('click', ev => {
     } catch (e) { msg.textContent = 'No parece una copia válida de esta app.'; }
     return;
   }
+  if (b.id === 'shon') {
+    const url = document.getElementById('shurl').value.trim(), key = document.getElementById('shkey').value, msg = document.getElementById('shmsg');
+    if (!/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec$/.test(url)) { msg.textContent = 'La dirección debe empezar por https://script.google.com/macros/s/ y terminar en /exec.'; return; }
+    if (!key) { msg.textContent = 'Falta la clave.'; return; }
+    msg.textContent = 'Conectando…'; b.disabled = true;
+    const prev = SH; SH = {url, key};
+    call({action:'ping'}).then(async () => {
+      try { localStorage.setItem(LSH, JSON.stringify(SH)); } catch (e) {}
+      for (const k of Object.keys(days)) if (hasData(days[k])) pend.add(k);
+      keepPend(); await sheetSync(); render();
+    }).catch(e => { SH = prev; b.disabled = false; msg.textContent = 'No se pudo conectar: '+e.message+'.'; });
+    return;
+  }
+  if (b.id === 'shsync') { document.getElementById('shmsg').textContent = 'Sincronizando…'; sheetSync().then(() => { const m = document.getElementById('shmsg'); if (m) m.textContent = lastStatus; }); return; }
+  if (b.id === 'shoff') { SH = {}; pend.clear(); keepPend(); try { localStorage.removeItem(LSH); } catch (e) {} setStatus('Desconectado de la hoja: tus registros se guardan solo en este navegador.'); render(); return; }
   if (b.id === 'copy') {
     navigator.clipboard.writeText(JSON.stringify({ajustes:S, dias:days}, null, 1))
       .then(() => document.getElementById('copied').textContent = 'Copiado.')
@@ -648,7 +743,8 @@ render();
 let db = null, col = '';
 (async () => {
   try {
-    if (!window.claude?.use) { setStatus('Tus registros se guardan solo en este navegador. Usa «Copiar mis datos» en Ajustes para tener una copia o pasarlos a otro dispositivo.'); return; }
+    if (SH.url) { setStatus('Conectando con tu hoja de Google…'); sheetSync(); return; }
+    if (!window.claude?.use) { setStatus('Tus registros se guardan solo en este navegador. Conecta una hoja de Google en Ajustes para no perderlos y usarlos en varios dispositivos.'); return; }
     db = await claude.use('db'); const user = await claude.use('user');
     if (!db || !user) { setStatus('Guardando solo en este navegador.'); return; }
     col = 'data/users/' + await user.id();
