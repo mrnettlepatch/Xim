@@ -140,7 +140,7 @@ svg.chart{width:100%;height:170px;display:block;margin:8px 0 14px}
 .mon h3{margin:0 0 6px;font-size:16px}
 .mg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
 .mg>b{font-size:11px;color:var(--mute);font-weight:600}
-.mg button{background:none;border:0;padding:2px 0;min-height:38px;display:grid;place-items:center}
+.mg button{background:none;border:0;padding:2px 0 8px;min-height:46px;display:grid;place-items:center}
 .mg button span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-variant-numeric:tabular-nums}
 .mg button:disabled{opacity:.3;cursor:default}
 .mg button.gym span{font-weight:800}
@@ -148,7 +148,10 @@ svg.chart{width:100%;height:170px;display:block;margin:8px 0 14px}
 .mg button.lg,.mg button.ly,.mg button.lr{background:none}
 .mg button.lg span{background:var(--g)}.mg button.ly span{background:var(--y)}.mg button.lr span{background:var(--r)}
 .mg button.lnone span{box-shadow:inset 0 0 0 2px var(--mute)}
-.mg button.tdy span{outline:2px solid var(--ink);outline-offset:1px}
+.mg button{position:relative}
+.mg button.tdy::after{content:'';position:absolute;bottom:0;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--acc)}
+.mg button.tdy span{font-weight:800}
+.legend .tdot{width:6px;height:6px;background:var(--acc)}
 dialog.sum{border:0;border-radius:16px;padding:0;width:min(560px,calc(100% - 24px));max-height:86vh;background:var(--bg);color:var(--ink);box-shadow:0 12px 40px rgba(0,0,0,.35)}
 dialog.sum::backdrop{background:rgba(10,14,22,.55)}
 .sumh{background:var(--band);color:#fff;padding:16px 18px;position:sticky;top:0;display:flex;gap:10px;align-items:flex-start}
@@ -908,7 +911,7 @@ function renderProgress(){
     + '<div class="stat"><b>'+gymDone+' / '+gymTot+'</b><span>sesiones de gimnasio hechas</span></div>'
     + '<div class="stat"><b>'+streak+'</b><span>días seguidos cumpliendo (≥80 %)</span></div></div>';
   h += '<section class="block"><div class="bh"><h2>Calendario</h2><small>toca un día para ver el resumen</small></div>'
-    + '<div class="legend"><span><i class="lg"></i>Bien</span><span><i class="ly"></i>Molestias</span><span><i class="lr"></i>Dolor</span><span><i class="lnone"></i>Hecho sin semáforo</span><span><b>12</b> día de gimnasio</span></div>'
+    + '<div class="legend"><span><i class="lg"></i>Bien</span><span><i class="ly"></i>Molestias</span><span><i class="lr"></i>Dolor</span><span><i class="lnone"></i>Hecho sin semáforo</span><span><em style="font-style:normal"><b style="color:var(--ink)">Negrita</b>: día de gimnasio</em></span><span><i class="tdot"></i>Hoy</span></div>'
     + calendar(all, today)+'</section>';
   // historial por ejercicio
   const names = new Set();
@@ -944,7 +947,7 @@ function calendar(all, today){
       const s = ymd(new Date(y, mo, i)), inPlan = s >= first && s <= last, rec = days[s];
       const l = rec ? lightOf(rec.pain) : '', act = !l && rec && (pct(s) > 0 || rec.note) ? 'lnone' : '';
       const cls = [l ? 'l'+l : act, inPlan && gymLetter(s) ? 'gym' : '', s === today ? 'tdy' : ''].filter(Boolean).join(' ');
-      h += '<button type="button"'+(cls?' class="'+cls+'"':'')+(inPlan ? ' data-sum="'+s+'"' : ' disabled')+' aria-label="'+esc(nice(s))+(l ? ', '+LIGHT[l].t : act ? ', hecho' : '')+'"><span>'+i+'</span></button>';
+      h += '<button type="button"'+(cls?' class="'+cls+'"':'')+(inPlan ? ' data-sum="'+s+'"' : ' disabled')+' aria-label="'+esc(nice(s))+(s === today ? ', hoy' : '')+(inPlan && gymLetter(s) ? ', gimnasio' : '')+(l ? ', '+LIGHT[l].t : act ? ', hecho' : '')+'"><span>'+i+'</span></button>';
     }
     h += '</div></div>';
     d = new Date(y, mo+1, 1);
